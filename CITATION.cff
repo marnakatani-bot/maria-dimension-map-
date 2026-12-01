@@ -104,3 +104,13 @@ references:
     publisher:
       name: "Zenodo"
     status: preprint
+  - type: generic
+    title: "鏡面構造：6次元の反転と4次元・8次元の対応――一人称の観測記録にもとづく二つの作業仮説"
+    authors:
+      - family-names: "Nakatani"
+        given-names: "Maria"
+    year: 2026
+    doi: "10.5281/zenodo.24702493"
+    publisher:
+      name: "Zenodo"
+    status: preprint

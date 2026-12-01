@@ -111,6 +111,7 @@ Zenodoで公開している論文の一覧です（正本は各DOIの最新版�
 - 『ワンネスの多層構造：5次元ワンネスと9次元ワンネスの峻別』v1.0.4 — DOI: [10.5281/zenodo.21316593](https://doi.org/10.5281/zenodo.21316593)
 - 『観測先行型方法論：一人称観測者とAI支援形式化の分業』v1.2 — DOI: [10.5281/zenodo.21612651](https://doi.org/10.5281/zenodo.21612651)
 - 『Seed of LifeからFlower of Lifeへ：帰還の螺旋と多観測者展開仮説』v1.1.1 — DOI: [10.5281/zenodo.21767440](https://doi.org/10.5281/zenodo.21767440)
+- 『鏡面構造：6次元の反転と4次元・8次元の対応――一人称の観測記録にもとづく二つの作業仮説』v1.0 — DOI: [10.5281/zenodo.24702493](https://doi.org/10.5281/zenodo.24702493)
 - 補助資料1（動的三面図）: https://marnakatani-bot.github.io/maria-dimension-map-/papers/paper3/seed-projection-light.html
 
 ## 研究を支援する

@@ -22,6 +22,6 @@ ${sections}
 <p><a href="https://multidimension.hatenablog.com/">はてなブログ</a> · <a href="https://note.com/maria_nakatani2">note</a> · <a href="https://substack.com/@dimensionmap">Substack</a></p></section>
 <section><h2>観測アーカイブの追加入口</h2><p><a href="https://observations.dimension-map.com/">独自ドメイン版｜AI巡回観測用</a>。長期保存用の基準URLは<a href="../observations/">GitHub Pages版</a>です。</p></section>
 <footer>© 2026 中谷まり亜（Maria Nakatani）｜<a href="../">公式HUB</a>｜<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。引用・再構成では著者名と原典URLを明記してください。</footer></main></body></html>\n`;
-if(doi.length!==8||doi.filter(x=>x.label).length!==8)throw new Error('Expected eight existing DOI links; inspect HUB markup before generating');
+if(doi.length!==9||doi.filter(x=>x.label).length!==9)throw new Error('Expected nine existing DOI links; inspect HUB markup before generating');
 fs.mkdirSync(new URL('research/',root),{recursive:true});fs.writeFileSync(new URL('research/index.html',root),html);
-console.log(`Generated public research index with ${entries.length+fixed.length-1} local resources and eight existing DOI links.`);
+console.log(`Generated public research index with ${entries.length+fixed.length-1} local resources and nine existing DOI links.`);
