@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>寄りと引きの模型｜意識の次元マッピング｜中谷まり亜</title>
+<meta name="author" content="中谷まり亜（Maria Nakatani）">
+<link rel="canonical" href="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html">
+<meta name="description" content="Seed of Lifeに重なる七つの円に、217羽の鳥が均等に並ぶ動く模型。全体を均等に見ているあいだは幾何学的な配置のままで、ビジネスの一羽にフォーカスすると同じ動きが近くの鳥から順に渡り、群れ全体が3次元の円へ移る。寄りと引きのつまみ、同調した鳥の割合の折れ線つき。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="寄りと引きの模型｜意識の次元マッピング｜中谷まり亜">
+<meta property="og:description" content="全体を均等に見ると群れは七つの円に等しく並び、一羽にフォーカスすると全体が3次元の円へ移る。視座が向きを決めることを確かめる動く模型。">
+<meta property="og:url" content="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://marnakatani-bot.github.io/maria-dimension-map-/images/og-seed-of-life.jpg">
+<meta property="og:image:alt" content="Seed of Lifeの図形｜意識の次元マッピング">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10111d);--ink:light-dark(#22232b,#f1eff9);--sub:light-dark(#54555f,#b9b7cc);--line:light-dark(#dcdce5,#36374f);--d3:light-dark(#c8323c,#ffb3b8);--soft:light-dark(#f3f1f8,#1b1c2f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 8px;font-weight:700}
+h2{font-size:20px;line-height:1.4;margin:0 0 6px;font-weight:700}
+p{margin:0;text-wrap:pretty;word-break:auto-phrase}
+.w{max-width:1160px;margin:auto;padding-inline:max(4vw,16px)}
+button{font:500 15px/1.3 inherit;font-family:inherit;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px;cursor:pointer;word-break:keep-all}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#foc[aria-pressed=true]{background:var(--d3);border-color:var(--d3)}
+:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{padding-block:clamp(20px,3vw,36px) 14px}
+header p{max-width:44em;color:var(--sub)}
+#view{display:grid;gap:16px 32px;align-items:start}
+#stage{display:block;width:100%;height:min(94vw,560px);border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+#mode{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+#zoom{width:100%;height:44px;margin:6px 0 0;accent-color:var(--ink);touch-action:pan-y}
+.marks{display:grid;grid-template-columns:repeat(3,1fr);font-size:14px;color:var(--sub)}
+.marks span:nth-child(2){text-align:center}.marks span:last-child{text-align:right}
+.marks .on{color:var(--ink);font-weight:700}
+.hid{position:absolute;clip-path:inset(50%)}
+#side{display:grid;gap:16px}
+#num{display:grid;gap:2px}
+#num div{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px;line-height:1.4;padding-block:3px}
+#num b{font-size:24px;line-height:1.2;font-variant-numeric:tabular-nums}
+#num svg{display:block;width:26px;height:8px}
+#track{display:block;width:100%;height:clamp(190px,26vw,260px)}
+#cap{font-size:14px;color:var(--sub);line-height:1.6}
+.btn{display:flex;flex-wrap:wrap;gap:8px}
+#read{padding-block:clamp(32px,5vw,60px);display:grid;gap:30px 40px}
+#read p{max-width:40em}
+#bars{display:grid;gap:9px;margin-top:12px}
+#bars div{display:grid;grid-template-columns:9em minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:15px;line-height:1.4}
+#bars span{height:16px;border-radius:3px;background:var(--sub);min-width:2px}
+#bars div:first-child span{background:var(--d3)}
+#bars b{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+#ease{width:min(100%,360px);height:44px;accent-color:var(--ink);display:block}
+footer{background:var(--soft);padding-block:20px;font-size:14px;color:var(--sub);line-height:1.7}
+@media(min-width:760px){#read{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:940px){#view{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr)}#stage{height:600px}}
+</style>
+</head>
+<body>
+<header class="w">
+<h1>寄りと引きの模型</h1>
+<p>全体を均等に見ているあいだ、鳥は七つの円に同じ数ずつ並んでいます。ビジネスの一羽にフォーカスすると、群れはいつのまにか3次元の円へ移っていきます。</p>
+</header>
+<main>
+<section id="view" class="w">
+<div>
+<canvas id="stage" role="img" aria-label="重なり合う七つの円の中に並んだ鳥が、一羽へのフォーカスをきっかけに3次元の円へ集まる図"></canvas>
+<div id="mode" role="group" aria-label="見方">
+<button id="even" aria-pressed="true">全体を均等に見る</button>
+<button id="foc" aria-pressed="false">ビジネスの一羽に<wbr>フォーカスする</button>
+</div>
+<label for="zoom" class="hid">見る範囲（寄りから引きへ）</label>
+<input type="range" id="zoom" min="0" max="1000" value="1000">
+<div class="marks" id="marks"><span>寄り（一羽）</span><span>一つの円</span><span>引き（七つの円）</span></div>
+</div>
+<div id="side">
+<div id="num">
+<div><svg viewBox="0 0 26 8"><path d="M0 4H26" stroke="var(--d3)" stroke-width="4"/></svg>同調した鳥<b id="n1">0%</b></div>
+<div><svg viewBox="0 0 26 8"><path d="M0 4H26" stroke="var(--ink)" stroke-width="4"/></svg>3次元の円にいる鳥<b id="n2">28%</b></div>
+<div><svg viewBox="0 0 26 8"><path d="M0 4H26" stroke="var(--sub)" stroke-width="3" stroke-dasharray="6 4"/></svg>一羽と群れの動きの差（違和感）<b id="n3">100%</b></div>
+</div>
+<div>
+<canvas id="track" role="img" aria-label="同調した鳥、3次元の円にいる鳥、一羽と群れの動きの差の、直近60秒の折れ線"></canvas>
+<p id="cap">直近60秒の折れ線です。色のついた範囲が、一羽にフォーカスしているあいだです。</p>
+</div>
+<div class="btn">
+<button id="again">はじめから見る</button>
+<button id="play">止める</button>
+</div>
+</div>
+</section>
+
+<section id="read" class="w">
+<div>
+<h2>均等な配置では、向きが0になる</h2>
+<p>217羽の鳥が、Seed of Lifeの格子に並んでいます。どの円にも61羽（28％）ずつ入り、重なりにいる鳥はそれぞれの円に数えました。となりどうしで場所を入れ替わっても同じ数が行き来するので、群れの重心は9次元の円の中心から動きません。</p>
+</div>
+<div>
+<h2>一羽の動きが、近くから順に渡る</h2>
+<p>ビジネスの鳥は、均等に見ているあいだも3次元の円の中で8の字を描いています。フォーカスすると、同じ動きが近くの鳥から順に渡っていきます。鳥をつなぐ線は、どの鳥から渡されたかの記録です。たどると、すべてビジネスの一羽に着きます。</p>
+</div>
+<div>
+<h2>移り終わるころ、違和感は消えている</h2>
+<p>100回の計算の平均では、約9秒で半分の鳥が同調し、約21秒で9割が3次元の円に入りました。25秒を過ぎると、一羽と群れの動きの差は1割を切ります。違う動きが目立たなくなるころには、全体の移動も終わっています。</p>
+</div>
+<div>
+<h2>全体が動くときに、そろっていたもの</h2>
+<p>フォーカスして50〜60秒後に、3次元の円にいた鳥の割合です。となりへ渡らないとき、円の縁が壁のとき、均等に見ているときは、はじめの割合のままでした。</p>
+<div id="bars"></div>
+</div>
+<div>
+<h2>Claudeが決めた設定</h2>
+<p>鳥の数、見る相手が近くの7羽であること、動きの速さ、同調の渡りやすさは、Claudeが決めました。フォーカスした鳥のいる円へ全体が向かうことは、著者の回答（2026-12-24）をそのまま規則にしています。均等な見方へ戻すと元の配置に並び直すところは、まだ観測と照らし合わせていません。</p>
+</div>
+<div>
+<h2>渡りやすさを変える</h2>
+<p>渡りやすさを下げると、同調は途中で止まり、群れの一部だけが3次元の円へ移ります。</p>
+<label for="ease" id="easel" style="display:block;margin-top:12px;font-weight:500">同調の渡りやすさ</label>
+<input type="range" id="ease" min="0" max="160" value="120">
+</div>
+</section>
+</main>
+<footer><div class="w">中谷まり亜「意識の次元マッピング」の圏論化案のための模型です。もとになった観測は中谷まり亜（2026-12-24）、模型と設定はClaude Opus 5.6が作りました。鳥の動きは計算でつくったもので、観測データではありません。くわしい説明は<a href="./" style="color:inherit">意識の次元マッピングの圏論化｜提案 v1</a>にあります。<a href="../../" style="color:inherit">公式HUBへ</a></div></footer>
+
+<script>
+const main=()=>{
+const $=i=>document.getElementById(i),PI=Math.PI,TAU=2*PI,clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),mix=(a,b,t)=>a+(b-a)*t,ease=t=>t*t*(3-2*t);
+const SEED=20261224,K2=.3,KB=.8,VS=.6,LO=.01,NZ=.12,SW=6,T0=6;let KS=1.2;
+// ---- 群れの決まり ----
+const DIM=[3,4,5,6,7,8,9],ANG=[90,30,-30,-90,-150,150];   // 公式図と同じ置き方：外側は上から右回りに3〜8、中心が9
+const CX=DIM.map((d,k)=>k<6?Math.cos(ANG[k]*PI/180):0),CY=DIM.map((d,k)=>k<6?Math.sin(ANG[k]*PI/180):0);
+const inside=(x,y,k)=>(x-CX[k])**2+(y-CY[k])**2<=1+1e-6;
+const HX=[],HY=[];                                         // 均等な配置：三角格子の点。どの円にも61羽ずつ入る
+for(let m=-12;m<=12;m++)for(let n=-12;n<=12;n++){const x=n*Math.sqrt(3)/8,y=m/4+n/8;for(let k=0;k<7;k++)if(inside(x,y,k)){HX.push(x);HY.push(y);break}}
+const N=HX.length,NB=7,B=HX.findIndex((x,i)=>Math.abs(x)<1e-6&&Math.abs(HY[i]-1.5)<1e-6); // B：ビジネスの一羽（3次元の円だけに入る場所）
+let r0=SEED;const U=()=>{r0=r0+0x6D2B79F5|0;let t=Math.imul(r0^r0>>>15,1|r0);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296},G=()=>Math.sqrt(-2*Math.log(U()+1e-12))*Math.cos(TAU*U());
+const F=()=>new Float32Array(N),QX=F(),QY=F(),X=F(),Y=F(),VX=F(),VY=F(),WX=F(),WY=F(),C=F(),AT=F(),S=new Uint8Array(N),PA=new Int16Array(N).fill(-1),H=new Int16Array(N),OW=new Int16Array(N);
+const NBH=HX.map((x,i)=>HX.map((q,j)=>j).filter(j=>j!==i&&Math.hypot(HX[j]-x,HY[j]-HY[i])<.26)); // となり合う場所
+let focus=false,clock=0;
+const nd=new Float64Array(NB),ni=new Int16Array(NB),RP=.42;let fx=0,fy=0;
+function look(i){let m=0;fx=fy=0;const x=X[i],y=Y[i];for(let j=0;j<N;j++)if(j!==i){const a=X[j]-x,b=Y[j]-y,r2=a*a+b*b;
+  if(r2<RP*RP){const r=Math.sqrt(r2)+1e-6,q=1-r/RP;fx-=a/r*q*q;fy-=b/r*q*q}
+  if(m<NB||r2<nd[m-1]){let p=m<NB?m++:NB-1;while(p>0&&nd[p-1]>r2){nd[p]=nd[p-1];ni[p]=ni[p-1];p--}nd[p]=r2;ni[p]=j}}}
+const BW=1.3,BA=.22,BC=.09;                                 // ビジネスの一羽が描く8の字
+function drop(i){for(let j=0;j<N;j++)if(PA[j]===i)PA[j]=PA[i];PA[i]=-1;S[i]=0}
+function swap(){const h=Math.floor(U()*N),q=NBH[h],g=q[Math.floor(U()*q.length)],i=OW[h],j=OW[g];if(i===B||j===B||S[i]||S[j])return; // となりどうしの入れ替わり（同じ量の行き来）
+ if(Math.hypot(QX[i]-HX[h],QY[i]-HY[h])+Math.hypot(QX[j]-HX[g],QY[j]-HY[g])>.16)return;OW[h]=j;OW[g]=i;H[i]=g;H[j]=h}
+function place(){const sx=BA*Math.sin(BW*clock),sy=BC*Math.sin(2*BW*clock);for(let i=0;i<N;i++){X[i]=QX[i]+C[i]*sx;Y[i]=QY[i]+C[i]*sy}} // 同調した鳥は、一羽と同じ8の字の揺れを重ねる
+function step(dt){
+ clock+=dt;if(U()<dt*SW)swap();
+ for(let i=0;i<N;i++){
+  if(i===B){S[B]=focus?1:0;continue}
+  if(focus){look(i);
+   if(!S[i]){let s=0,b=0;for(let k=0;k<NB;k++){const j=ni[k];if(j===B)b=1;else s+=S[j]}
+    if(U()<dt*(KB*b+KS*s/NB)){S[i]=1;AT[i]=clock;const q=[];for(let k=0;k<NB;k++)if(S[ni[k]])q.push(ni[k]);PA[i]=b?B:q[Math.floor(U()*q.length)]}}
+   else if(U()<dt*LO)drop(i)}
+  else if(S[i]&&U()<dt*.5)drop(i);
+  WX[i]+=-WX[i]*dt/1.2+NZ*Math.sqrt(dt)*G();WY[i]+=-WY[i]*dt/1.2+NZ*Math.sqrt(dt)*G();
+  const a=HX[H[i]]-QX[i],b=HY[H[i]]-QY[i],e=Math.hypot(a,b)+1e-6,v=Math.min(.6,2.4*e);let ux,uy;
+  if(S[i]&&focus){const c=1-QY[i],d=Math.hypot(QX[i],c)+1e-6,q=clamp((d-.1)/.7),w=clamp((clock-AT[i])/T0);     // その場で同じ動きを始め、少しずつ一羽のいる円へ向かう
+   ux=WX[i]*.7+(1-w)*v*.5*a/e+w*(K2*fx-VS*q*QX[i]/d);uy=WY[i]*.7+(1-w)*v*.5*b/e+w*(K2*fy+VS*q*c/d)}
+  else{ux=WX[i]*.25+v*a/e;uy=WY[i]*.25+v*b/e}
+  const h=Math.min(1,dt/.3);VX[i]+=(ux-VX[i])*h;VY[i]+=(uy-VY[i])*h;QX[i]+=VX[i]*dt;QY[i]+=VY[i]*dt;C[i]+=(S[i]-C[i])*Math.min(1,dt/.6);
+ }
+ place();
+}
+const share=k=>{let n=0;for(let i=0;i<N;i++)n+=(X[i]-CX[k])**2+(Y[i]-CY[k])**2<=1.09;return n/N}; // 縁のゆらぎを含めて数える
+for(let i=0;i<N;i++){QX[i]=HX[i];QY[i]=HY[i];H[i]=OW[i]=i}C[B]=1;place();
+// ---- 見る範囲と見方 ----
+const Z=$('zoom');let z=1,auto=null,run=!matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cam={x:0,y:0,s:5.15};
+const span=()=>1.05*Math.pow(5.15/1.05,z),level=()=>z<.25?0:z<.75?1:2;
+// 直近60秒の記録（0.25秒ごと）
+const REC=.25,CAP=241,REG=[];let since=0,df=1;
+const LX=F(),LY=F(),UX=F(),UY=F(),A=F(),ID=F();for(let i=0;i<N;i++)A[i]=ID[i]=TAU*U();
+const ma=[1,1];                                             // 一羽と群れの動きの差をならす
+function record(){let s=0;for(let i=0;i<N;i++)s+=S[i];REG.push([s/N,share(0),df,focus]);if(REG.length>CAP)REG.shift()}
+function advance(t){while(t>1e-6){const d=Math.min(.05,t);LX.set(X);LY.set(Y);step(d);t-=d;since+=d;let ax=0,ay=0;
+  for(let i=0;i<N;i++){UX[i]=(X[i]-LX[i])/d;UY[i]=(Y[i]-LY[i])/d;ax+=UX[i]/N;ay+=UY[i]/N;const v=Math.hypot(UX[i],UY[i]),g=v>.09?Math.atan2(UY[i],UX[i]):ID[i];let e=g-A[i];e-=TAU*Math.round(e/TAU);A[i]+=e*Math.min(1,d*(v>.09?6:1.5))}
+  const k=d/2.4;ma[0]+=((UX[B]-ax)**2+(UY[B]-ay)**2-ma[0])*k;ma[1]+=(UX[B]**2+UY[B]**2-ma[1])*k;df=Math.min(1,Math.sqrt(ma[0]/ma[1]));
+  if(clock-tr>.06){TRL.push([X[B],Y[B]]);tr=clock;if(TRL.length>64)TRL.shift()}
+  if(since>=REC-1e-6){record();since=0}}}
+const TRL=[];let tr=0;
+// ---- 描く ----
+const cv=$('stage'),g=cv.getContext('2d'),tv=$('track'),h=tv.getContext('2d'),FT='"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif';
+const LIGHT=['#fbd3d5','#fde2c8','#fbf0c4','#ebecee','#d0efed','#d6e5fb','#ebdcf6'],DARK=['#5c1c2a','#5d3212','#51400a','#3a3d44','#0b4343','#1a3468','#40205b'],
+ INKL=['#a81f29','#9a4400','#6f5300','#4e5156','#085f5b','#174c9b','#5f2084'],INKD=['#ffb3b8','#ffc794','#f5dc7e','#d5d7dc','#8fe3df','#a9c9ff','#dcb8f5'];
+let dark=false,col={},disc=null,dpr=1,W=0,Hh=0,TW=0,TH=0;
+const css=n=>{const e=document.createElement('i');e.style.color=`var(${n})`;document.body.append(e);const v=getComputedStyle(e).color;e.remove();return v};
+function theme(){
+ col={bg:css('--bg'),ink:css('--ink'),sub:css('--sub'),line:css('--line'),d3:css('--d3')};
+ const t=document.createElement('canvas').getContext('2d',{willReadFrequently:true});t.fillStyle=col.bg;t.fillRect(0,0,1,1);const p=t.getImageData(0,0,1,1).data;dark=p[0]+p[1]+p[2]<300;
+ disc=document.createElement('canvas');disc.width=disc.height=1500;const d=disc.getContext('2d'),u=300;
+ d.fillStyle=col.bg;d.fillRect(0,0,1500,1500);d.globalCompositeOperation=dark?'screen':'multiply';
+ for(let k=0;k<7;k++){const x=750+CX[k]*u,y=750-CY[k]*u,q=d.createRadialGradient(x,y,0,x,y,1.14*u),c=dark?DARK[k]:LIGHT[k],none=dark?'#000':'#fff';q.addColorStop(0,c);q.addColorStop(.72,c);q.addColorStop(1,none);d.fillStyle=q;d.beginPath();d.arc(x,y,1.14*u,0,TAU);d.fill()}
+}
+function size(){dpr=Math.min(2,devicePixelRatio||1);W=cv.clientWidth;Hh=cv.clientHeight;cv.width=W*dpr;cv.height=Hh*dpr;TW=tv.clientWidth;TH=tv.clientHeight;tv.width=TW*dpr;tv.height=TH*dpr}
+const BIRD=new Path2D('M1 0C.88 .05 .8 .13 .6 .15C.5 .5 .16 .92 -.34 1.08C-.2 .78 -.16 .46 -.36 .19L-.98 .2L-.9 0L-.98 -.2L-.36 -.19C-.16 -.46 -.2 -.78 -.34 -1.08C.16 -.92 .5 -.5 .6 -.15C.8 -.13 .88 -.05 1 0Z');
+const SM=new Float32Array(7).fill(61/N);let mx=0,my=0;
+function draw(){
+ const s=Math.min(W,Hh)/cam.s,sx=x=>W/2+(x-cam.x)*s,sy=y=>Hh/2-(y-cam.y)*s,far=ease(clamp((z-.6)/.25)),near=1-ease(clamp(z/.45));
+ g.setTransform(dpr,0,0,dpr,0,0);g.globalAlpha=1;g.fillStyle=col.bg;g.fillRect(0,0,W,Hh);
+ g.imageSmoothingQuality='high';g.drawImage(disc,sx(-2.5),sy(2.5),5*s,5*s);
+ g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
+ g.lineCap='butt';const L=Math.max(.085*s,7)*mix(1,.72,near),text=(t,x,y,c,f)=>{g.font=f;g.globalAlpha=.8;g.strokeStyle=col.bg;g.lineWidth=5;g.strokeText(t,x,y);g.globalAlpha=1;g.fillStyle=c;g.fillText(t,x,y)};
+ // 渡された動きの線（渡した鳥へ向かう）
+ g.strokeStyle=col.d3;for(let i=0;i<N;i++)if(S[i]&&i!==B&&PA[i]>=0){const j=PA[i],a=clock-AT[i];g.globalAlpha=(.16+.7*Math.exp(-a/1.6))*(focus?1:.3);g.lineWidth=mix(1.1,2.2,near)+1.2*Math.exp(-a/1.2);g.beginPath();g.moveTo(sx(X[i]),sy(Y[i]));g.lineTo(sx(X[j]),sy(Y[j]));g.stroke()}
+ // ビジネスの一羽の跡
+ if(focus&&TRL.length>2){g.lineWidth=2.4;for(let i=1;i<TRL.length;i++){g.globalAlpha=.55*i/TRL.length;g.beginPath();g.moveTo(sx(TRL[i-1][0]),sy(TRL[i-1][1]));g.lineTo(sx(TRL[i][0]),sy(TRL[i][1]));g.stroke()}}
+ g.globalAlpha=1;
+ for(let i=0;i<N;i++){if(i===B)continue;const x=sx(X[i]),y=sy(Y[i]);if(x<-40||y<-40||x>W+40||y>Hh+40)continue;g.save();g.translate(x,y);g.rotate(-A[i]);g.scale(L/2,L/2*(.82+.18*near*Math.sin(tt*9+i*2.4)));g.fillStyle=C[i]>.5?col.d3:col.ink;g.fill(BIRD);g.restore()}
+ {const x=sx(X[B]),y=sy(Y[B]),q=focus?1.7:1;if(focus){g.globalAlpha=.82;g.fillStyle=col.bg;g.beginPath();g.arc(x,y,L*1.25,0,TAU);g.fill();g.globalAlpha=1}g.save();g.translate(x,y);g.rotate(-A[B]);g.scale(L/2*q,L/2*q*(.82+.18*Math.sin(tt*9)));g.fillStyle=focus?col.d3:col.ink;g.fill(BIRD);g.restore();
+  if(focus){g.strokeStyle=col.d3;g.lineWidth=2.4;g.beginPath();g.arc(x,y,L*1.25,0,TAU);g.stroke();text('ビジネス',x,y-L*1.25-13,(dark?INKD:INKL)[0],`700 ${clamp(.06*s,15,18)}px ${FT}`)}}
+ // 次元の名前と、円ごとの割合
+ for(let k=0;k<7;k++){const q=k<6?mix(1.46,2.31,far):0,x=sx(CX[k]*q),y=sy(k<6?CY[k]*q-(k===0?.24*(1-far):0):-.3),f=clamp(.13*s,14,22),c=(dark?INKD:INKL)[k],t=DIM[k]+'次元'+(far>.5?' '+Math.round(SM[k]*100)+'%':'');text(t,x,y,c,`700 ${f}px ${FT}`)}
+ // 群れの重心
+ if(far>.02){const x0=sx(0),y0=sy(0),x1=sx(mx),y1=sy(my),d=Math.hypot(x1-x0,y1-y0);g.globalAlpha=far;g.lineCap='round';
+  if(d>26){const a=Math.atan2(y1-y0,x1-x0);g.strokeStyle=col.bg;g.lineWidth=11;g.beginPath();g.moveTo(x0,y0);g.lineTo(x1-13*Math.cos(a),y1-13*Math.sin(a));g.stroke();g.strokeStyle=g.fillStyle=col.ink;g.lineWidth=6;g.beginPath();g.moveTo(x0,y0);g.lineTo(x1-13*Math.cos(a),y1-13*Math.sin(a));g.stroke();g.save();g.translate(x1,y1);g.rotate(a);g.beginPath();g.moveTo(6,0);g.lineTo(-16,-12);g.lineTo(-16,12);g.closePath();g.lineWidth=3;g.strokeStyle=col.bg;g.stroke();g.fill();g.restore()}
+  else{g.fillStyle=col.bg;g.beginPath();g.arc(x1,y1,10,0,TAU);g.fill();g.strokeStyle=col.ink;g.lineWidth=4;g.beginPath();g.arc(x1,y1,8,0,TAU);g.stroke()}
+  if(d>40){g.textAlign='left';text('重心の移動',(x0+x1)/2+14,(y0+y1)/2+10,col.ink,`700 14px ${FT}`);g.textAlign='center'}else text('群れの重心',x1,y1-20,col.ink,`500 14px ${FT}`)}
+ g.globalAlpha=1;
+}
+function chart(){
+ const n=REG.length,x=i=>6+(i+CAP-n)/(CAP-1)*(TW-44),y=v=>TH-12-v*(TH-24);
+ h.setTransform(dpr,0,0,dpr,0,0);h.clearRect(0,0,TW,TH);
+ h.fillStyle=col.d3;h.globalAlpha=dark?.2:.1;for(let i=0;i<n;i++)if(REG[i][3]){let j=i;while(j<n-1&&REG[j+1][3])j++;h.fillRect(x(i),y(1),Math.max(1,x(j)-x(i)),y(0)-y(1));i=j}h.globalAlpha=1;
+ h.font=`500 13px ${FT}`;h.textAlign='left';h.textBaseline='middle';h.fillStyle=col.sub;h.strokeStyle=col.line;h.lineWidth=1;
+ for(const v of [0,.5,1]){h.beginPath();h.moveTo(6,y(v));h.lineTo(TW-38,y(v));h.stroke();h.fillText(v*100+'%',TW-34,y(v))}
+ h.lineJoin='round';const path=(k,c,w,dash=[])=>{h.setLineDash(dash);h.strokeStyle=c;h.lineWidth=w;h.beginPath();REG.forEach((r,i)=>i?h.lineTo(x(i),y(r[k])):h.moveTo(x(i),y(r[k])));h.stroke();h.setLineDash([])};
+ path(2,col.sub,2.2,[6,4]);path(1,col.ink,3.2);path(0,col.d3,3.2);
+}
+function readout(){
+ mx=0;my=0;for(let i=0;i<N;i++){mx+=X[i]/N;my+=Y[i]/N}
+ for(let k=0;k<7;k++)SM[k]+=(share(k)-SM[k])*.4;
+ let s=0;for(let i=0;i<N;i++)s+=S[i];$('n1').textContent=Math.round(s/N*100)+'%';$('n2').textContent=Math.round(SM[0]*100)+'%';$('n3').textContent=Math.round(df*100)+'%';
+ const lv=level();[...$('marks').children].forEach((e,i)=>e.className=i===lv?'on':'');
+}
+let last=0,tick=0,tt=0;
+function frame(t){
+ const dt=Math.min(.05,(t-last)/1000||0);last=t;
+ if(auto&&run){auto.t+=dt;let a=auto.t,v=1;for(const [d,from,to] of auto.k){if(a<=d){v=mix(from,to,ease(a/d));break}a-=d;v=to}z=v;Z.value=z*1000;if(!auto.on&&auto.t>auto.at){auto.on=true;look2(true)}if(auto.t>auto.k.reduce((q,e)=>q+e[0],0))auto=null}
+ if(run){tt+=dt;advance(dt)}
+ const q=ease(clamp(z/.5)),p=ease(clamp((z-.5)/.5)),tx=focus?mix(mix(X[B],0,q),0,p):0,ty=focus?mix(mix(Y[B],1,q),0,p):0,f=1-Math.exp(-dt*(z<.1?5:4));
+ cam.x+=(tx-cam.x)*f;cam.y+=(ty-cam.y)*f;cam.s+=(span()-cam.s)*(1-Math.exp(-dt*8));
+ draw();if(t-tick>120){tick=t;readout();chart()}
+ requestAnimationFrame(frame);
+}
+const look2=v=>{focus=v;TRL.length=0;$('foc').setAttribute('aria-pressed',v);$('even').setAttribute('aria-pressed',!v)},stop=()=>{auto=null},label=()=>$('play').textContent=run?'止める':'動かす';
+Z.addEventListener('input',()=>{stop();z=Z.value/1000});Z.addEventListener('pointerdown',stop);
+$('foc').onclick=()=>{stop();look2(true)};$('even').onclick=()=>{stop();look2(false)};
+const intro=()=>{auto={t:0,at:4,on:false,k:[[4,1,1],[3.5,1,0],[11,0,0],[6,0,1],[4,1,1]]}};
+const reset=()=>{look2(false);for(let i=0;i<N;i++){QX[i]=HX[i];QY[i]=HY[i];H[i]=OW[i]=i;S[i]=0;PA[i]=-1;C[i]=i===B?1:0;VX[i]=VY[i]=0}place();REG.length=0;ma[0]=ma[1]};
+$('again').onclick=()=>{run=true;label();reset();z=1;Z.value=1000;intro()};
+$('play').onclick=()=>{run=!run;label()};
+const el=()=>$('easel').textContent='同調の渡りやすさ：'+(KS<.02?'渡らない':KS<.45?'渡りにくい':KS<.9?'ふつう':'渡りやすい');
+$('ease').addEventListener('input',e=>{KS=e.target.value/100;el()});el();
+// 本計算の結果（フォーカスして50〜60秒後、3次元の円にいる鳥の割合の平均）
+const BARS=[['となりへ渡る',98],['となりへ渡らない',28],['円の縁が壁',28],['均等に見ている',28]];
+$('bars').innerHTML=BARS.map(([n,v])=>`<div>${n}<span style="width:${v}%"></span><b>${v}%</b></div>`).join('');
+new ResizeObserver(()=>{size();draw();chart()}).observe($('view'));
+const re=()=>{theme();draw();chart()};new MutationObserver(re).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',re);
+theme();size();label();advance(6);readout();draw();chart();
+if(run)intro();
+document.fonts?.ready.then(()=>{draw();chart()});
+requestAnimationFrame(frame);
+};
+// 文字を先に出してから、群れの計算を始める
+requestAnimationFrame(()=>setTimeout(main,0));
+</script>
+</body>
+</html>
