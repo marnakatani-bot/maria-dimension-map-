@@ -24,6 +24,10 @@
   {"path":"research-dialogues/paper-07/revisions.html","label":"Research Dialogue 007・改訂記録","group":"研究対話","source":"research-dialogues/paper-07/revisions.md"},
   {"path":"research-dialogues/paper-07/sources.html","label":"Research Dialogue 007・出典","group":"研究対話","source":"research-dialogues/paper-07/sources.md"},
   {"path":"research-dialogues/category-theory/","label":"意識の次元マッピングの圏論化｜提案 v1（研究中）","group":"研究対話","source":"research-dialogues/category-theory/README.md"},
+  {"path":"research-dialogues/category-theory/now.html","label":"「いま」の図｜圏論のはじまり2（研究中）","group":"研究対話","source":"research-dialogues/category-theory/now.md"},
+  {"path":"research-dialogues/category-theory/void-mirror.html","label":"無と鏡面｜圏論のはじまり3（研究中）","group":"研究対話","source":"research-dialogues/category-theory/void-mirror.md"},
+  {"path":"research-dialogues/category-theory/question.html","label":"揺らぎと問い｜圏論のはじまり4（研究中）","group":"研究対話","source":"research-dialogues/category-theory/question.md"},
+  {"path":"research-dialogues/category-theory/seven-boxes.html","label":"次元を箱にした図｜圏論のはじまり5（研究中）","group":"研究対話","source":"research-dialogues/category-theory/seven-boxes.md"},
   {"path":"papers/paper3/paper3-v1.0.1.html","label":"論文③ v1.0.1・公開原稿","group":"公開論文","source":"papers/paper3/paper3-v1.0.1.md"},
   {"path":"papers/paper3/paper3-v1.0.1.pdf","label":"論文③ v1.0.1・PDF","group":"公開論文"},
   {"path":"papers/paper4/paper4-v1.0.4.pdf","label":"論文④ v1.0.4・PDF","group":"公開論文"},
@@ -31,5 +35,8 @@
   {"path":"papers/paper6/paper6-v1.0.4.pdf","label":"論文⑥ v1.0.4・PDF","group":"公開論文"},
   {"path":"seed-crystal/seed-crystal_v0.1.html","label":"Seed Crystal v0.1","group":"公開実装"},
   {"path":"seed-crystal/seed-projection-light.html","label":"Seed of Life・光の投影","group":"公開実装"},
-  {"path":"research-dialogues/category-theory/model.html","label":"寄りと引きの模型｜群れの向きを視座が決める（圏論化の提案）","group":"公開実装"}
+  {"path":"research-dialogues/category-theory/model.html","label":"寄りと引きの模型｜群れの向きを視座が決める（圏論化の提案）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-now.html","label":"中心と媒体の模型｜6次元で「いま」が消える（圏論のはじまり2）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-void-mirror.html","label":"無と鏡面の模型｜無を空っぽの図で確かめる（圏論のはじまり3・4）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-seven-boxes.html","label":"砂時計とSeed of Lifeの模型｜一周して3次元に帰る（圏論のはじまり5）","group":"公開実装"}
 ]

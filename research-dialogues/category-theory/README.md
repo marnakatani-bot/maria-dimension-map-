@@ -4,8 +4,9 @@
 - **研究主体・著者**：中谷まり亜（Maria Nakatani、ORCID [0009-0007-9877-2058](https://orcid.org/0009-0007-9877-2058)）｜観測、理論、採否の判断
 - **AI Research支援**：Claude Opus 5.6｜圏論との対応づけの提案、作図、計算、文章
 - **一次情報**：本文で「著者の観測」「著者の回答」と記した箇所と、リンク先の著者の記録
-- **動く模型**：[寄りと引きの模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html)
-- **作成日**：2026年12月24日
+- **続きの研究メモ**：[「いま」の図](now.md)、[無と鏡面](void-mirror.md)、[揺らぎと問い](question.md)、[次元を箱にした図](seven-boxes.md)
+- **動く模型**：[寄りと引き](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html)、[中心と媒体](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-now.html)、[無と鏡面](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-void-mirror.html)、[砂時計とSeed of Life](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html)
+- **作成日**：2026年12月24日（2026年12月25日改訂）
 
 ---
 
@@ -60,7 +61,7 @@ C(a,x)はaからxへ向かう矢印の集まりで、xが「いま」です。�
 
 C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんなかのCが図の全体です。5次元側の膜を無へ入る側、7次元側の膜を無から出る側と読むと、[論文⑩の構想v3](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v3-spacetime-emergence-20261213.md)に残っていた「膜の内部が対称になる理由」に答えが出ます。性質の違う二つの膜が、どちらも図の全体の写しになるためです。無を通る矢印は、どの箱のあいだにも一本ずつありながら何も運ばないので、「無そのものは産まない」（[2026-12-10](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-10_spacetime-emergence-symmetry-6d-mirror.md)）とも合っています。
 
-## 砂時計から向きを外すと、Seed of Lifeになる
+## 砂時計の矢印をまとめ、向きを外すと、Seed of Lifeになる
 
 [RS026](https://marnakatani.substack.com/p/research-sketch-026)では、次元を対象、移り変わりを関係とする図を描くと予告していました。[論文③](https://doi.org/10.5281/zenodo.21278785)の順序で3から9までをつなぐと、砂時計のプロセス図と同じ並びになります。
 
@@ -70,9 +71,9 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 
 入る矢印の本数から出る矢印の本数を引いた値は、6次元だけが0で、離れると一段ごとに2ずつ開いていきます。式にすれば、差＝2×（次元の番号−6）です。構想v3が求めていた「鏡面からの距離と対称性を測る量」の候補になりますが、図の並べ方から出た値なので、観測で確かめるのはこれからです。
 
-どの矢印も往復できるようにすると、七つの次元は対等になり、上下も順番も消えます。残るのは、七つの次元とそのつながりです。著者の「回転するから上も下もない」（[2026-10-26](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)）を、砂時計の図からSeed of Lifeの図への写し方として書けました。
+どの矢印も往復できるようにすると、七つの次元は対等になり、上下も順番も消えます。残るのは、七つの次元とそのつながりです。Seed of Lifeで大きく重なる円の組は12あり、つながった矢印を一本にまとめ、9次元を通って帰る道も加えてから向きを外すと、12組が過不足なくそろいます（[次元を箱にした図](seven-boxes.md)）。著者の「回転するから上も下もない」（[2026-10-26](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)）を、砂時計の図からSeed of Lifeの図への写し方として書けました。
 
-帰還の辺（9→3）を描き足すと、一周して戻る矢印が生まれます。一周が「何もしない」と同じなら円環、違えば螺旋とする論文③の判定基準は、そのまま圏論の式です。螺旋を真上から見ることは、回った回数を忘れる写し方にあたります。
+帰還の辺（9→3）を描き足すと、一周して戻る矢印が生まれます。一周が「何もしない」と同じなら円環、違えば螺旋とする論文③の判定基準は、そのまま圏論の式です。螺旋を真上から見ることは、回った回数を忘れる写し方にあたります。帰ってきた3次元は、もう一周するとまた別の3次元になり、前の3次元と対称になっていました（著者の観測、2026-12-25）。
 
 ## 円を系とみると、縁は膜になる
 
@@ -146,22 +147,22 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 | 膜の内部が対称になる理由 | [論文⑩構想v3](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v3-spacetime-emergence-20261213.md) | 両側とも、図の全体の写しになるため |
 | 鏡面から離れると、非対称は少しずつ増えるのか | 論文⑩構想v3 | 図の上では、一段ごとに2ずつ増える |
 | 345と789は、まとまりで囲うか、一つずつ囲うか | [論文構想v2](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v2-two-papers-20261212.md) | どちらで囲っても、鏡面は保たれる |
-| 砂時計とSeed of Lifeを結ぶ写像・保存関係・反転規則 | [RS022の記録](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/RS022_%E2%91%A2_369%E3%81%AE%E5%B9%BE%E4%BD%95%E5%AD%A6%E3%81%A8%E8%A6%B3%E6%B8%AC%E7%9B%AE%E7%9A%84%E3%81%AB%E3%82%88%E3%82%8B%E4%B8%AD%E5%BF%83%E3%81%AE%E9%81%B8%E6%8A%9E.md)、RS032 | 写像は、向きを外す写し方。保たれるのは、七つの次元とそのつながり。順番を反転させて動かないのは6だけ |
+| 砂時計とSeed of Lifeを結ぶ写像・保存関係・反転規則 | [RS022の記録](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/RS022_%E2%91%A2_369%E3%81%AE%E5%B9%BE%E4%BD%95%E5%AD%A6%E3%81%A8%E8%A6%B3%E6%B8%AC%E7%9B%AE%E7%9A%84%E3%81%AB%E3%82%88%E3%82%8B%E4%B8%AD%E5%BF%83%E3%81%AE%E9%81%B8%E6%8A%9E.md)、RS032 | 写像は、つながった矢印を一本にまとめ、9次元を通って帰る道を加えてから、向きを外す写し方。保たれるのは、七つの次元と、大きく重なる円の12組。順番を反転させて動かないのは6次元だけ（[次元を箱にした図](seven-boxes.md)） |
 | 「同じ構造」の判定基準 | [RS031](https://marnakatani.substack.com/p/airesearch-sketch-031) | 圏同値 |
 | 対称な二つには、境界となるもうひとつが必ず要るか | [2026-12-13のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)の14節 | 無のある図では必ず成り立つ。どんな対称の操作をしても、無の箱は動かない |
 | リーマン予想との六組の対応は、つながり方まで保たれるか | [RS026](https://marnakatani.substack.com/p/research-sketch-026) | 一組目（臨界線と鏡面）は、順番と鏡写しの関係を保つ写し方がある。残り五組は、変数と零点にあたるものを決めてから |
 | 「THE ONE」と個別の境界を、同時に表す図が描けるか | [次元の膜理論](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/%E6%AC%A1%E5%85%83%E3%81%AE%E8%86%9C%E7%90%86%E8%AB%96_%E6%83%85%E5%A0%B1%E5%B7%AE%E7%95%B0%E3%81%A8%E9%81%B8%E6%8A%9E%E7%9A%84%E9%80%81%E5%8F%97%E4%BF%A1%E4%BB%AE%E8%AA%AC.md) | 描ける。七つの円に分けた図を膜の矢印でつなぐと、分ける前の図と同じ構造に戻る |
 | 6次元のゼロは、何もない0か、両極の差分が成立しない0か | [2026-08-30のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/05_%E5%A4%89%E5%AE%B9%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9/%E5%B7%AE%E5%88%86%E3%81%AE%E5%87%9D%E7%B8%AE%E3%81%A8%E3%82%BC%E3%83%AD%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88_6%E6%AC%A1%E5%85%83%E3%81%AE%E5%AE%8C%E5%85%A8%E7%84%A1.md) | 引きで見ると同じ0。寄りで見ると分かれ、著者の記録に合うのは、行き来が釣り合った0 |
-| 回帰・周期・螺旋を、どう見分けるか | [回帰錯視仮説](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/03_%E5%8B%95%E4%BD%9C%E5%8E%9F%E7%90%86/%E5%9B%9E%E5%B8%B0%E9%8C%AF%E8%A6%96%E4%BB%AE%E8%AA%AC_%E5%B1%80%E6%89%80%E7%9B%B4%E7%B7%9A%E3%83%BB%E5%A4%A7%E5%9F%9F%E5%BE%AA%E7%92%B0%E3%83%BB%E8%9E%BA%E6%97%8B%E8%BB%8C%E9%81%93%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E6%83%85%E5%A0%B1%E9%81%8B%E5%8B%95.md) | 差し引きの値を見る。行って戻れば0、一周して戻れば0にならない |
+| 回帰・周期・螺旋を、どう見分けるか | [回帰錯視仮説](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/03_%E5%8B%95%E4%BD%9C%E5%8E%9F%E7%90%86/%E5%9B%9E%E5%B8%B0%E9%8C%AF%E8%A6%96%E4%BB%AE%E8%AA%AC_%E5%B1%80%E6%89%80%E7%9B%B4%E7%B7%9A%E3%83%BB%E5%A4%A7%E5%9F%9F%E5%BE%AA%E7%92%B0%E3%83%BB%E8%9E%BA%E6%97%8B%E8%BB%8C%E9%81%93%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E6%83%85%E5%A0%B1%E9%81%8B%E5%8B%95.md) | 差し引きの値を見る。行って戻れば0、一周して戻れば0にならない。何周めかを消すと、螺旋は輪に見える（[次元を箱にした図](seven-boxes.md)） |
 
 ## 進める順番
 
-最初に書くのは「いま」の図です。箱、矢印、いまの決め方を、残りの三つがすべて使います。
+三つめまでは、研究メモになりました。箱、矢印、いまの決め方は「いま」の図にあり、ほかのメモもこれを使っています。
 
-1. **「いま」の図（3〜8次元）**：合成と余米田の補題を、「圏論のはじまり」の続きの研究メモにする。RS032に残る未接続の点にも、ここで答える。
-2. **無と鏡面（6次元）**：論文⑩の構想に加える。
-3. **次元を箱にした図**：砂時計とSeed of Life、円の重なりと行き来、視座と向き、螺旋、リーマン予想との一組目の対応までを書く。
-4. **構造と影（9次元）**：「同じ」の判定基準を決め、リーマン予想の残り五組と、翻訳や伝達の記録へ広げる。
+1. **[「いま」の図](now.md)（3〜8次元）**：合成と余米田の補題を、「圏論のはじまり」の続きとして書いた。RS032に残る未接続の点にも、ここで答えている。
+2. **[無と鏡面](void-mirror.md)（6次元）**：無を、箱が一つもない図として書いた。無から揺らぎが生じるところは、[揺らぎと問い](question.md)に分けている。
+3. **[次元を箱にした図](seven-boxes.md)**：砂時計とSeed of Life、円の重なり、帰る道と螺旋、リーマン予想との一組目の対応までを書いた。
+4. **構造と影（9次元）**：これから書く。「同じ」の判定基準を決め、リーマン予想の残り五組と、翻訳や伝達の記録へ広げる。
 
 [圏論絵本](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/ai-joint-projects.md#-%E5%9C%8F%E8%AB%96%E7%B5%B5%E6%9C%AC)は、図2の上の四段を最初の見開きに置くと、数式を使わずに8次元まで進めます。情報密度の濃淡と勾配、相転移、現象化のタイムラグは量の変化を扱うので、微分方程式や統計のほうが合います。369の辺の長さと多面体の列は、幾何学で書くのが近道です。
 
@@ -193,17 +194,17 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 
 3次元を「入ってくる矢印」、4次元を「出ていく矢印」とする読み方は、2026-12-24に著者が確認しました。円を系、縁を膜とし、視座が向きを決める書き方は、同じ日の著者の観測と回答をClaudeが図に移したものです。観ている構造と合っているかどうかは著者の観測で決まり、推論では埋まりません。
 
-5次元の視座「宇宙の源」を図のどこに書くかは、まだ決まっていません。七つの円がすべて重なる一点には、均等に見る視座の位置、つまり9次元にあたるという案が出ました。どちらも、記録と照らし合わせれば埋まる可能性があります。
+5次元の視座「宇宙の源」を図のどこに書くかは、二本の道が二本のまま一本に見えるという著者の観測（2026-12-24）から決まりました（[「いま」の図](now.md)）。七つの円がすべて重なる一点には、均等に見る視座の位置、つまり9次元にあたるという案があり、記録と照らし合わせれば埋まる可能性があります。
 
 引きで見た向きを決めているのは視座だと、著者の回答でわかりました。フォーカスをやめたあと、群れが均等な配置へどう戻るかは、まだわかっていません。模型ではすぐに並び直す設定にしましたが、旧い系に引き戻される作用を考えた2026-07-29の仮説（[遷移ヒステリシス](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/05_%E5%A4%89%E5%AE%B9%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9/%E6%AC%A1%E5%85%83%E3%82%B7%E3%83%95%E3%83%88%E3%81%AE%E9%81%B7%E7%A7%BB%E3%83%92%E3%82%B9%E3%83%86%E3%83%AA%E3%82%B7%E3%82%B9%E4%BB%AE%E8%AA%AC_%E6%97%A7%E3%81%84%E7%B3%BB%E3%81%B8%E3%81%AE%E5%BE%A9%E5%B8%B0%E3%81%A8%E5%BF%9C%E7%AD%94%E9%81%85%E5%BB%B6.md)）もあります。著者の観測で決まるところで、推論では埋まりません。
 
-無がなぜ揺らぐのかについては、釣り合った0に残る行き来が揺らぎとして見えている、という候補が出ました。行き来そのものがなぜ起きるのかは、圏論からは出てこないため、まったく不明です。ほかに先行研究がないかどうかは、網羅的な文献調査をすれば埋まります。
+無から揺らぎが生じたのは、問いが生まれたからだと、著者は観ています（2026-12-25、[揺らぎと問い](question.md)）。問いのもとになる最初の差異がなぜ生まれたのかは、圏論からは出てこないため、まったく不明です。ほかに先行研究がないかどうかは、網羅的な文献調査をすれば埋まります。
 
 ## 出典
 
 - 定義：[README](https://github.com/marnakatani-bot/maria-dimension-map-/blob/main/README.md)、[用語集](../../docs/glossary.md)、[各次元の詳しい説明](../../docs/dimensions.md)、[6D FAQ](../../docs/faq-6d.md)
 - 論文：[論文③ 369正三角形](https://doi.org/10.5281/zenodo.21278785)、[論文⑥ ワンネスの多層構造](https://doi.org/10.5281/zenodo.21316593)
-- 一次記録：[2026-12-10のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-10_spacetime-emergence-symmetry-6d-mirror.md)、[2026-12-13のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)（2026-10-26の発言もここに記録されている）。そのほかの資料は、宿題の表にリンクを付けた。2026-12-24の観測と回答は、同じ日のClaudeとの対話による。
+- 一次記録：[2026-12-10のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-10_spacetime-emergence-symmetry-6d-mirror.md)、[2026-12-13のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)（2026-10-26の発言もここに記録されている）。そのほかの資料は、宿題の表にリンクを付けた。2026-12-24と12-25の観測と回答は、同じ日のClaudeとの対話による。
 - 視座・視点・視野の区別：[次元の「眼」](../../docs/eyes.md)
 - 数学：[余米田の補題（nLab）](https://ncatlab.org/nlab/show/co-Yoneda+lemma)、[零対象（nLab）](https://ncatlab.org/nlab/show/zero+object)、[スライス圏の行き先（ProofWiki）](https://proofwiki.org/wiki/Identity_Morphism_is_Terminal_Object_in_Slice_Category)、[Mac Lane, Categories for the Working Mathematician](https://doi.org/10.1007/978-1-4757-4721-8)
 - 検算：小さな図（最大で矢印51本）を使い、余米田の補題は六つ、米田の補題は三つの図で、全部の組を数え上げて定理どおりになることを確かめた。本数の差と、無の箱の性質も同じ方法で確認ずみである。膜でつないだ図は、どの矢印も一つの円に収まる短い矢印の組み合わせとし、箱14個の図で、二歩までの道の本数がもとの図と合うことを数えた。群れの割合は、20,000秒ぶんの計算を8回くり返した平均である。起点を選んだ眺め（スライス圏）の性質は、小さな図60個で数え上げた。図5の模型は、60秒のフォーカスを100回くり返した平均で、条件を一つ外した計算は40回ずつ行った。縁にいる鳥のゆらぎを含めるため、半径の1.04倍までを円の中に数えている。

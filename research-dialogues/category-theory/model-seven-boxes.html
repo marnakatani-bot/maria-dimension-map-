@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>砂時計とSeed of Lifeの模型｜意識の次元マッピング｜中谷まり亜</title>
+<meta name="author" content="中谷まり亜（Maria Nakatani）">
+<link rel="canonical" href="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html">
+<meta name="description" content="意識の次元マッピングの3次元から9次元までを七つの箱にして、一列（砂時計）、輪、Seed of Lifeの三つの形に並べかえる動く模型。箱を押すと折り目や円の重なりが変わる。二つめの図では、9次元を通って3次元に帰る道を、真上からと横からで見比べられ、対称の二つの型を足あとの向きで切り替えられる。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="砂時計とSeed of Lifeの模型｜意識の次元マッピング｜中谷まり亜">
+<meta property="og:description" content="七つの次元を箱にして、砂時計・輪・Seed of Lifeに並べかえる動く模型。9次元を通って3次元に帰る道を、真上からと横からで見比べられる。">
+<meta property="og:url" content="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://marnakatani-bot.github.io/maria-dimension-map-/images/og-seed-of-life.jpg">
+<meta property="og:image:alt" content="Seed of Lifeの図形｜意識の次元マッピング">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10111d);--ink:light-dark(#22232b,#f1eff9);--sub:light-dark(#54555f,#b9b7cc);--line:light-dark(#dcdce5,#36374f);--soft:light-dark(#f3f1f8,#1b1c2f);--dot:light-dark(#cbccd6,#474964);
+--d3:light-dark(#c8323c,#ffb3b8);--d4:light-dark(#b85208,#ffb27a);--d5:light-dark(#8a6600,#ecc94b);--d6:light-dark(#60646a,#b4b8bf);--d7:light-dark(#0c7672,#5fd0cb);--d8:light-dark(#1f62c4,#9ac1ff);--d9:light-dark(#7a2fa6,#d5a6f2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.2;margin:0 0 8px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:20px;line-height:1.4;margin:0 0 6px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+p{margin:0;text-wrap:pretty;word-break:auto-phrase}
+.w{max-width:1160px;margin:auto;padding-inline:max(4vw,16px)}
+button{font-family:inherit;font-size:15px;font-weight:500;line-height:1.3;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{padding-block:clamp(20px,3vw,34px) 6px}
+header p{max-width:46em;color:var(--sub)}
+section{padding-block:clamp(26px,4vw,46px) 0}
+section>p{max-width:44em}
+.g{display:grid;gap:18px 48px;margin-top:16px;align-items:center}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.cnt{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:end}.cnt div{display:grid}
+.big{font-size:34px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.lab{font-size:15px;font-weight:500}
+.say{min-height:7em;margin-top:12px}
+svg{display:block;width:100%;height:auto}
+#bd{margin-top:12px;border:1px solid var(--line);border-radius:14px;touch-action:manipulation}
+#bd .b{cursor:pointer;outline:none}#bd .b rect.f{fill:var(--bg);stroke-width:3}#bd .b:focus-visible rect.f{stroke-width:6}
+#bd .b text{font-weight:700;text-anchor:middle}
+#bd .b.on rect.f{fill:var(--ink);stroke:var(--ink)}#bd .b.on text{fill:var(--bg)}
+#deco,#rings{transition:opacity .35s}
+@media(min-width:900px){.g{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
+</style>
+<header class="w">
+<h1>砂時計と<wbr>Seed of Lifeの模型</h1>
+<p>3次元から9次元までを、七つの箱にしました。並べ方を変えると、砂時計がSeed of Lifeに変わります。</p>
+</header>
+<main>
+<section id="s1" class="w">
+<h2>七つの箱を、三つの形に並べる</h2>
+<p>一列と輪では、箱を押すと折り目が変わり、折って重なる相手が点線で結ばれます。Seed of Lifeでは、押した円がほかの円とどれだけ重なるかがわかります。</p>
+<div class="g">
+<div>
+<div class="row" id="md" role="group" aria-label="並べ方"><button data-m="0">一列（砂時計）</button><button data-m="1">輪</button><button data-m="2">Seed of Life</button></div>
+<svg id="bd" role="group" aria-label="七つの箱の図"></svg>
+</div>
+<div>
+<div class="cnt"><div><span class="big" id="fx"></span><span class="lab">動かない箱</span></div><div><span class="big" id="mv"></span><span class="lab">図を変えない動かし方</span></div></div>
+<p class="say" id="t1" aria-live="polite"></p>
+</div>
+</div>
+</section>
+<style>
+#sp{border:1px solid var(--line);border-radius:14px}
+#sp text{font-weight:700;text-anchor:middle}
+#s2 .row{margin-top:14px}#s2 .cnt{margin-top:18px}
+#s2 label,#s2 .cap{display:block;margin-top:16px;font-size:15px;font-weight:500}
+#s2 .cap+.row{margin-top:6px}
+#vw{display:block;width:100%;height:44px;margin:0;accent-color:var(--ink);touch-action:pan-y}
+.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--sub)}
+</style>
+<section id="s2" class="w">
+<h2>一周して、3次元に帰る</h2>
+<p>3次元から出発して輪を回り、9次元を通って3次元に帰ります。横から見ると、帰るたびに一段上の、別の3次元に着いています。真上から見ると全部が一か所に重なり、また昔に戻ったように見えます。</p>
+<div class="g">
+<svg id="sp" viewBox="0 0 600 480" role="img"></svg>
+<div>
+<div class="row" style="margin-top:0"><button id="go">一周する</button><button id="re">はじめに戻す</button></div>
+<label for="vw">見る角度</label>
+<input type="range" id="vw" min="0" max="100" value="100">
+<div class="ends"><span>真上から（形だけ）</span><span>横から（周回も）</span></div>
+<span class="cap" id="cr">対称の型</span>
+<div class="row" id="ru" role="group" aria-labelledby="cr"><button data-r="0">けんけんの足あと</button><button data-r="1">歩く足あと</button></div>
+<div class="cnt"><div><span class="big" id="n3"></span><span class="lab">見分けられる3次元</span></div><div><span class="big" id="nl"></span><span class="lab">回った数</span></div></div>
+<p class="say" id="t2" aria-live="polite"></p>
+</div>
+</div>
+</section>
+<style>
+#set{padding-bottom:clamp(30px,4vw,50px)}
+footer{background:var(--soft);padding-block:20px;font-size:14px;color:var(--sub);line-height:1.7}
+</style>
+<section id="set" class="w">
+<h2>Claudeが決めた設定</h2>
+<p>箱の順番と、9次元から3次元へ帰る矢印は、著者の論文③によります。折って重なる組と、円の重なりの広さは、図の計算から出たものです。もう一周すると別の3次元になり、前の3次元と対称になることは、著者の観測（2026-12-25）です。足あとの二つの型は、その対称の候補としてClaudeが選んだもので、どちらに合うかは著者の事例で決まります。6次元は観測する主体が成り立たない境目なので、点線の箱にしました。</p>
+</section>
+</main>
+<footer><div class="w">中谷まり亜「意識の次元マッピング」の圏論化案のための模型です。七つの次元の配置、砂時計とSeed of Life、帰る辺、一周ごとの対称性は、著者の原典と記録、観測（論文③、2026-10-26、12-13、12-25）により、数え方と結びつけは案です。模型と文章はClaude Opus 5.6が作りました（2026-12-25）。くわしい説明は<a href="seven-boxes.html" style="color:inherit">次元を箱にした図｜圏論のはじまり5</a>にあります。<a href="../../" style="color:inherit">公式HUBへ</a></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),D=[3,4,5,6,7,8,9],st={m:0,f:6,c:9,r:0,l:0,v:100},cy=n=>(n-3+70)%7+3,C=n=>`var(--d${n})`,calm=matchMedia('(prefers-reduced-motion:reduce)')
+/* 1　並べ方 */
+let W=0,H=0,pos={},raf=0
+const cos=t=>Math.cos(t*Math.PI/180),sin=t=>Math.sin(t*Math.PI/180),AN={3:-90,4:-30,5:30,6:90,7:150,8:210}
+function lay(){
+  const p={},n=W<500
+  if(st.m===0){const g=n?26:46;for(let i=0;i<7;i++)p[cy(st.f-3+i)]=[g+i*(W-2*g)/6,H*.68]}
+  else if(st.m===1){const R=n?128:158;for(const k of D)p[k]=[W/2+R*cos(90+(k-6)*360/7),H/2+4+R*sin(90+(k-6)*360/7)]}
+  else{const r=n?86:106;p[9]=[W/2,H/2];for(const k in AN)p[k]=[W/2+r*cos(AN[k]),H/2+r*sin(AN[k])]}
+  return p
+}
+const bw=()=>W<500?[31,38,36][st.m]:(st.m===2?42:54)
+function arr(a,b,ga,gb,c,o=1,dash='',sw=4){
+  const d=Math.hypot(b[0]-a[0],b[1]-a[1])||1,u=(b[0]-a[0])/d,v=(b[1]-a[1])/d,h=W<500?8:12,x=b[0]-u*gb,y=b[1]-v*gb,s=[a[0]+u*ga,a[1]+v*ga],e=[x-u*h*.9,y-v*h*.9]
+  if(d<ga+gb+h*.6)return''
+  return`<g opacity="${o}"><path d="M${s.map(q=>q.toFixed(1))}L${e.map(q=>q.toFixed(1))}" stroke="${c}" stroke-width="${sw}" fill="none" ${dash?`stroke-dasharray="${dash}" stroke-linecap="round"`:''}/><path d="M${x.toFixed(1)} ${y.toFixed(1)}L${(x-u*h-v*h*.55).toFixed(1)} ${(y-v*h+u*h*.55).toFixed(1)}L${(x-u*h+v*h*.55).toFixed(1)} ${(y-v*h-u*h*.55).toFixed(1)}z" fill="${c}"/></g>`
+}
+function put(p){
+  const w=bw(),g=w/2+(st.m===2?1:W<500&&!st.m?2.5:4),cut=cy(st.f+3)
+  $('arw').innerHTML=D.map(n=>{const t=cy(n+1),back=n===9
+    if(st.m===0&&n===cut)return''
+    if(st.m===2&&back)return''
+    return arr(p[n],p[t],g,g,back||st.m===2&&n===8?C(9):'var(--sub)',1,'',back?6:4)}).join('')
+  for(const n of D){const b=$('b'+n);b.setAttribute('transform',`translate(${p[n][0].toFixed(1)} ${p[n][1].toFixed(1)})`)}
+}
+function lens(a,b,r,c,o){                                            // 二つの円の重なりの形
+  const d=Math.hypot(b[0]-a[0],b[1]-a[1]);if(d>=2*r-.5)return''
+  const h=Math.sqrt(r*r-d*d/4),mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,u=-(b[1]-a[1])/d,v=(b[0]-a[0])/d,p=[mx+u*h,my+v*h],q=[mx-u*h,my-v*h]
+  return`<path d="M${p.map(z=>z.toFixed(1))}A${r} ${r} 0 0 1 ${q.map(z=>z.toFixed(1))}A${r} ${r} 0 0 1 ${p.map(z=>z.toFixed(1))}z" fill="${c}" fill-opacity="${o}"/>`
+}
+const kind=(a,b)=>a===b?0:a===9||b===9?1:Math.min((b-a+6)%6,(a-b+6)%6) // 3〜8の輪での歩数。9はどれとも一本
+function deco(p){
+  const w=bw(),n=W<500,r=n?86:106;let s='',c=''
+  if(st.m<2){
+    for(let k=1;k<4;k++){const a=p[cy(st.f-k)],b=p[cy(st.f+k)]
+      s+=st.m?`<path d="M${a.map(z=>z.toFixed(1))}L${b.map(z=>z.toFixed(1))}"/>`:`<path d="M${a[0].toFixed(1)} ${(a[1]-w/2-6).toFixed(1)}C${a[0].toFixed(1)} ${(a[1]-w/2-k*(n?66:66)).toFixed(1)} ${b[0].toFixed(1)} ${(b[1]-w/2-k*(n?66:66)).toFixed(1)} ${b[0].toFixed(1)} ${(b[1]-w/2-6).toFixed(1)}"/>`}
+    if(st.m){const f=p[st.f],o=[W-f[0],H+8-f[1]];s+=`<path d="M${f.map(z=>z.toFixed(1))}L${o.map(z=>z.toFixed(1))}" stroke-width="2" stroke-dasharray="none" opacity=".5"/>`}
+    else c=`<path d="M${p[cy(st.f-3)][0]-w/2-4} ${p[3][1]-(n?52:74)}L${p[st.f][0]} ${p[3][1]-(n?22:30)}L${p[cy(st.f+3)][0]+w/2+4} ${p[3][1]-(n?52:74)}V${p[3][1]+(n?52:74)}L${p[st.f][0]} ${p[3][1]+(n?22:30)}L${p[cy(st.f-3)][0]-w/2-4} ${p[3][1]+(n?52:74)}z" fill="var(--soft)"/>`
+    s=`<g fill="none" stroke="var(--ink)" stroke-width="3" stroke-dasharray="1 8" stroke-linecap="round">${s}</g>`
+  }else{
+    c=D.map(k=>`<circle cx="${p[k][0].toFixed(1)}" cy="${p[k][1].toFixed(1)}" r="${r}" fill="${C(k)}" fill-opacity="${k===st.c?.13:.03}" stroke="${C(k)}" stroke-width="${k===st.c?4:2}" ${k===6?'stroke-dasharray="7 6"':''}/>`).join('')+D.filter(k=>k!==st.c).map(k=>lens(p[st.c],p[k],r,C(k),st.c===9?.2:.34)).join('')
+    const g=w/2+1
+    s=[3,4,5,6,7].map(k=>arr(p[k],p[9],g,g,C(9))).join('')+arr(p[8],p[3],g,g,C(9),1,'1 8')
+  }
+  $('rings').innerHTML=c;$('deco').innerHTML=s
+}
+function say1(){
+  const f=st.f,pr=[1,2,3].map(k=>`${cy(f-k)}と${cy(f+k)}`).join('、'),c=st.c
+  $('fx').textContent=st.m===2?9:f;$('fx').style.color=C(st.m===2?9:f)
+  $('mv').textContent=['2通り','14通り','12通り'][st.m]
+  let t
+  if(st.m===0)t=`${f}次元で折ると、${pr}が重なります。輪の切れ目は${cy(f+3)}と${cy(f-3)}のあいだです。`+(f===6?'帰る矢印を切って開いた、この並べ方が砂時計にあたります。':'9から3へ帰る矢印は、列の中に残っています。')+'図を変えない動かし方は、何もしないか、裏返すかの2通りです。'
+  else if(st.m===1)t=`9から3へ帰る矢印を足すと、端のない輪になります。${f}次元を折り目にすると${pr}が重なり、動かない箱は${f}次元だけです。どの箱を押しても、動かない箱はいつも一つになります。`
+  else{const o=D.filter(k=>k!==c),L=q=>o.filter(k=>kind(c,k)===q).join('・')
+    t=c===9?'9次元の円は、ほかの六つ全部と、円の面積の39％ずつ重なります。どの次元からも、矢印をまとめると一本で着くためです。回しても裏返しても、9次元の円だけは動きません。':`${c}次元の円は、${L(1)}次元と39％、${L(2)}次元と6％重なり、${L(3)}次元とは9次元の中心の一点で触れます。`+(c===8||c===3?'8から3へは、9次元を通って帰る道です。':'')+'矢印を何本たどるかが、重なりの広さになっています。'}
+  $('t1').textContent=t
+  for(const b of $('md').children)b.setAttribute('aria-pressed',+b.dataset.m===st.m)
+  for(const n of D){const on=st.m===2?n===c:n===f;$('b'+n).classList.toggle('on',on);$('b'+n).setAttribute('aria-pressed',on)}
+}
+function size(){const n=$('bd').clientWidth<500,w=n?360:640,h=n?380:440;if(w===W)return;W=w;H=h;$('bd').setAttribute('viewBox',`0 0 ${W} ${H}`);boxes();pos=lay();put(pos);deco(pos)}
+function boxes(){
+  $('bd').innerHTML=`<g id="rings"></g><g id="deco"></g><g id="arw"></g>`+D.map(n=>`<g class="b" id="b${n}" data-n="${n}" tabindex="0" role="button" aria-label="${n}次元"><rect x="-28" y="-28" width="56" height="56" fill="transparent"/><rect class="f" stroke="${C(n)}" ${n===6?'stroke-dasharray="7 5"':''}/><text fill="${C(n)}">${n}</text></g>`).join('')
+  shape();say1()
+}
+function shape(){const w=bw(),h=st.m===2?w:w*.9;for(const n of D){const r=$('b'+n).children[1],t=$('b'+n).children[2];r.setAttribute('x',-w/2);r.setAttribute('y',-h/2);r.setAttribute('width',w);r.setAttribute('height',h);r.setAttribute('rx',st.m===2?w/2:10);t.setAttribute('font-size',w*.56);t.setAttribute('dy',w*.2)}}
+function move(){
+  cancelAnimationFrame(raf);const from=pos,to=lay();shape();say1();$('deco').style.opacity=$('rings').style.opacity=0
+  const end=()=>{pos=to;put(to);deco(to);$('deco').style.opacity=$('rings').style.opacity=1}
+  if(calm.matches)return end()
+  const t0=performance.now(),go=t=>{const q=Math.min(1,(t-t0)/650),e=q<.5?4*q**3:1-(2-2*q)**3/2,p={};for(const n of D)p[n]=[0,1].map(i=>from[n][i]+(to[n][i]-from[n][i])*e);pos=p;put(p);q<1?raf=requestAnimationFrame(go):end()};raf=requestAnimationFrame(go)
+}
+$('md').onclick=e=>{const b=e.target.closest('button');if(b){st.m=+b.dataset.m;if(!st.m)st.f=6;if(st.m===2)st.c=9;move()}}
+const pick=n=>{if(st.m===2){st.c=n;deco(pos);say1()}else{st.f=n;st.m?(deco(pos),say1()):move()}}
+$('bd').onclick=e=>{const b=e.target.closest('.b');if(b)pick(+b.dataset.n)}
+$('bd').onkeydown=e=>{const b=e.target.closest('.b');if(b&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(+b.dataset.n)}}
+/* 2　一周して帰る */
+const MX=3,X0=300,BY=406
+let t=0,raf2=0,busy=0,R=192,RY=0,UP=0
+const tilt=()=>{const a=(90-st.v*.765)*Math.PI/180,q=Math.min(1,388/(384*Math.sin(a)+265*Math.cos(a)));R=192*q;RY=R*Math.sin(a);UP=106*q*Math.cos(a)}   // 真上90度から、横13.5度まで。はみ出すときは全体を縮める
+const at=u=>{const a=(u%1)*360+90;return[X0-R*cos(a),BY+RY*(sin(a)-1)-UP*u]}
+function track(a,b){let s='';const n=Math.max(2,Math.ceil((b-a)*60));for(let i=0;i<=n;i++){const q=at(a+(b-a)*i/n);s+=(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)}return s}
+const SOLE='M-15 -27C-24 -16 -20 2 -13 14C-8 24 -13 34 -11 45C-8 58 13 59 15 45C17 30 21 15 25 -3C29 -22 20 -37 4 -37C-6 -37 -11 -33 -15 -27Z',TOE=[[-9.5,-51,8.6,11],[5,-54,5.8,8],[15.6,-50,5.2,7],[24,-42.5,4.7,6.2],[30.6,-33,4.1,5.4]]
+const left=k=>st.r&&k%2===1                                       // 歩く型では、一周ごとに左右が替わる
+function foot(k,been,now){                                       // つま先は進む向き。左足は右足の鏡像
+  const m=left(k)?-1:1,off=st.r?m*24*Math.sin((90-st.v*.765)*Math.PI/180):0,y=BY-UP*k+off,z=.74
+  return`<g opacity="${been?1:.38}"><g transform="translate(${X0} ${y.toFixed(1)}) scale(${z} ${z*m}) rotate(90)" fill="${been?'var(--d3)':'var(--bg)'}" stroke="var(--d3)" stroke-width="${been?0:3}" ${been?'':'stroke-dasharray="6 5"'}><path d="${SOLE}"/>${TOE.map(q=>`<ellipse cx="${q[0]}" cy="${q[1]}" rx="${q[2]}" ry="${q[3]}"/>`).join('')}</g><text x="${X0-3}" y="${(y+8.5+m).toFixed(1)}" font-size="24" fill="${been?'var(--bg)':'var(--d3)'}">3</text></g>`
+}
+function spiral(){
+  tilt();const nar=$('sp').clientWidth<460,cr=nar?21:15,fs=nar?24:17,lf=nar?26:19,k=Math.floor(t+1e-6),side=Math.min(1,Math.max(0,(st.v-34)/26)),top=1-Math.min(1,st.v/22),nm=Math.min(1,Math.max(0,(UP-64)/22))
+  let s=`<path d="${track(0,MX)}" fill="none" stroke="var(--dot)" stroke-width="5"/>`,lb=''
+  if(t>0)s+=`<path d="${track(0,t)}" fill="none" stroke="var(--d9)" stroke-width="6" stroke-linejoin="round"/>`
+  for(let i=1;i<7;i++){const q=at(i/7),n=i+3;s+=`<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="${cr}" fill="var(--bg)" stroke="${C(n)}" stroke-width="2.5" ${n===6?'stroke-dasharray="4 4"':''}/><text x="${q[0].toFixed(1)}" y="${(q[1]+fs*.36).toFixed(1)}" font-size="${fs}" fill="${C(n)}">${n}</text>`}
+  for(let j=MX;j>=0;j--)if(j<=k||side>.02){
+    const been=j<=k;s+=been?foot(j,1):`<g opacity="${side.toFixed(2)}">${foot(j,0)}</g>`
+    if(nm>.02)lb+=`<text opacity="${nm.toFixed(2)}" x="${X0-15}" y="${(BY-UP*j+(nar?52:45)).toFixed(1)}" font-size="${lf}" paint-order="stroke" stroke="var(--bg)" stroke-width="8" stroke-linejoin="round" fill="${been?'var(--d3)':'var(--sub)'}">${j?j+'周め':'はじめ'}</text>`}
+  if(top>.02)lb+=[k?`${k+1}つの3次元が`:'3次元から出発し',k?(st.r?'二か所に重なる':'一か所に重なる'):'3次元に帰る'].map((x,i)=>`<text opacity="${top.toFixed(2)}" x="${X0}" y="${BY-192-6+i*(nar?36:29)}" font-size="${nar?27:21}" fill="var(--ink)">${k===1&&st.r?['右足と左足が','となりに並ぶ'][i]:x}</text>`).join('')
+  if(busy){const q=at(t);s+=`<circle cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="13" fill="var(--ink)"/>`}
+  $('sp').innerHTML=s+lb
+}
+function say2(){
+  const l=st.l,flat=st.v<14
+  $('n3').textContent=(flat?(st.r?Math.min(2,l+1):1):l+1)+'つ';$('nl').textContent=l+'周'
+  $('t2').textContent=!l?'はじめの3次元です。「一周する」を押すと、9次元を通って3次元に帰ります。'
+    :flat?(st.r?(l===1?'右足と左足が並びました。裏返ったことは真上からでもわかりますが、一段上がったことは見えません。':'足あとは、右足と左足の二種類だけに見えます。二周すると同じ足に戻るので、また昔に戻ったように見えます。'):`${l}周しても、足あとは一か所に重なって、一つに見えます。何周めかを見なければ、また昔に戻ったように見えます。`)
+    :st.r?(l%2?`${l}周めの3次元です。足の左右が裏返って、一段上にあります。前の足あとを鏡に映した形です。`:`${l}周めの3次元です。もう一度裏返って、はじめと同じ足に戻りました。場所は、はじめより${l}段上です。`)
+    :`${l}周めの3次元です。形も向きも前と同じで、一段上にあります。図の全体を一段ずらすと、ぴったり重なります。`
+  $('sp').setAttribute('aria-label',`${l}周したところを${flat?'真上':'横'}から見た図。${$('t2').textContent}`)
+  $('go').disabled=busy||l>=MX;$('re').disabled=busy||!l;$('vw').value=st.v
+  for(const b of $('ru').children)b.setAttribute('aria-pressed',+b.dataset.r===st.r)
+}
+$('go').onclick=()=>{
+  const a=st.l;st.l++
+  if(calm.matches){t=st.l;spiral();say2();return}
+  busy=1;$('go').disabled=$('re').disabled=true;const t0=performance.now(),go=n=>{const q=Math.min(1,(n-t0)/1900);t=a+q;if(q<1){spiral();raf2=requestAnimationFrame(go)}else{busy=0;t=st.l;spiral();say2()}};raf2=requestAnimationFrame(go)
+}
+$('re').onclick=()=>{cancelAnimationFrame(raf2);busy=0;st.l=0;t=0;spiral();say2()}
+$('vw').oninput=()=>{st.v=+$('vw').value;spiral();if(!busy)say2()}
+$('ru').onclick=e=>{const b=e.target.closest('button');if(b){st.r=+b.dataset.r;spiral();if(!busy)say2();else for(const x of $('ru').children)x.setAttribute('aria-pressed',+x.dataset.r===st.r)}}
+function start(o={}){if(o.st)Object.assign(st,o.st);t=st.l;size();const ro=new ResizeObserver(()=>{size();if(!busy)spiral()});ro.observe($('bd'));spiral();say2()}
+const hot=self.claude?.hot
+hot?.snapshot?.(()=>({st}))
+hot?.ready?hot.ready(start):start(hot?.data??{})
+}
+</script>
+</body>
+</html>
