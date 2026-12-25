@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>構造と影の模型｜意識の次元マッピング｜中谷まり亜</title>
+<meta name="author" content="中谷まり亜（Maria Nakatani）">
+<link rel="canonical" href="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-structure-shadow.html">
+<meta name="description" content="意識の次元マッピングの「構造と影」を確かめる動く模型。10羽を動かすと、どんな並びも一つの等辺の構造の影になることがわかる。右巻きと左巻きのらせんを回すと、影だけでは見分けがつかないこと、影の枚数と対応を変えると、並べ方が一つに決まる条件が見える。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="構造と影の模型｜意識の次元マッピング｜中谷まり亜">
+<meta property="og:description" content="10羽をどこへ動かしても、一つの等辺の構造の影になる。影だけでは右巻きと左巻きの見分けがつかないこと、影と影の間がわかると並びが一つに決まることを、動かして確かめる模型。">
+<meta property="og:url" content="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-structure-shadow.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://marnakatani-bot.github.io/maria-dimension-map-/images/og-seed-of-life.jpg">
+<meta property="og:image:alt" content="Seed of Lifeの図形｜意識の次元マッピング">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10111d);--ink:light-dark(#22232b,#f1eff9);--sub:light-dark(#54555f,#b9b7cc);--line:light-dark(#dcdce5,#36374f);--soft:light-dark(#f3f1f8,#1b1c2f);--dot:light-dark(#cbccd6,#474964);--wall:light-dark(#f1eee9,#1f2135);--shade:light-dark(#55565f,#c9c7da);
+--d3:light-dark(#c8323c,#ffb3b8);--d4:light-dark(#b85208,#ffb27a);--d5:light-dark(#8a6600,#ecc94b);--d6:light-dark(#60646a,#b4b8bf);--d7:light-dark(#0c7672,#5fd0cb);--d8:light-dark(#1f62c4,#9ac1ff);--d9:light-dark(#7a2fa6,#d5a6f2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.2;margin:0 0 8px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:20px;line-height:1.4;margin:0 0 6px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+p{margin:0;text-wrap:pretty;word-break:auto-phrase}
+.w{max-width:1160px;margin:auto;padding-inline:max(4vw,16px)}
+button{font-family:inherit;font-size:15px;font-weight:500;line-height:1.3;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 14px;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:2px}
+header{padding-block:clamp(20px,3vw,34px) 6px}
+header p{max-width:46em;color:var(--sub)}
+section{padding-block:clamp(26px,4vw,46px) 0}
+section>p{max-width:44em}
+.g{display:grid;gap:18px 48px;margin-top:16px;align-items:center}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.cap{display:block;margin:16px 0 6px;font-size:15px;font-weight:500}
+.cnt{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:end;margin-top:18px}.cnt div{display:grid}
+.big{font-size:34px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}
+.lab{font-size:15px;font-weight:500}
+.say{min-height:7em;margin-top:12px}
+svg{display:block;width:100%;height:auto}
+svg text{font-weight:700;text-anchor:middle}
+.pic{border:1px solid var(--line);border-radius:14px}
+#fl .bd{cursor:grab;outline:none;touch-action:none}#fl .bd:active{cursor:grabbing}#fl .bd:focus-visible circle{stroke:light-dark(#1f62c4,#8fb8ff);stroke-width:3}
+#an{display:block;width:100%;height:44px;margin:0;accent-color:var(--ink);touch-action:pan-y}
+#set{padding-bottom:clamp(30px,4vw,50px)}
+footer{background:var(--soft);padding-block:20px;font-size:14px;color:var(--sub);line-height:1.7}
+@media(min-width:900px){.g{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="w">
+<h1>構造と影の模型</h1>
+<p>ひとつの構造から、いろいろな影が落ちます。どの影も同じ構造から来ていること、影だけではわからないこと、影と影の間がわかると決まることを、動かして確かめられます。</p>
+</header>
+<main>
+<section id="s1" class="w">
+<h2>どんな並びも、一つの等辺の構造の影になる</h2>
+<p>10羽のムクドリを、指やマウスで動かしてみてください。どこへ動かしても、その並びは、45本の線がすべて同じ長さの構造から落ちる影です。</p>
+<div class="g">
+<div>
+<div class="row" id="ps" role="group" aria-label="並び方"><button data-p="0">輪</button><button data-p="1">V字</button><button data-p="2">ばらばら</button></div>
+<svg id="fl" class="pic" style="margin-top:12px" viewBox="0 0 600 440" role="group" aria-label="10羽の並び"></svg>
+</div>
+<div>
+<svg id="br" viewBox="0 0 450 250" role="img"></svg>
+<div class="cnt"><div><span class="big" id="kd"></span><span class="lab">影の線の長さ</span></div><div><span class="big" id="tl"></span><span class="lab">光の傾き</span></div></div>
+<p class="say" id="t1" aria-live="polite"></p>
+</div>
+</div>
+</section>
+<section id="s2" class="w">
+<h2>影を全部集めると、本物か鏡像か、まで絞れる</h2>
+<p>右巻きと左巻きは、鏡に映しあった別々の構造です。回しながら、壁に落ちる影を見比べてください。</p>
+<div class="g">
+<svg id="hx" class="pic" viewBox="0 0 600 470" role="img"></svg>
+<div>
+<div class="row"><button id="pl"></button><button id="hd"></button></div>
+<label class="cap" for="an" id="al"></label>
+<input type="range" id="an" min="0" max="360" value="0">
+<span class="cap" id="dc">回す向き</span>
+<div class="row" id="dr" role="group" aria-labelledby="dc"><button data-d="0">右巻きは右へ、左巻きは左へ</button><button data-d="1">どちらも右へ</button></div>
+<div class="cnt"><div><span class="big" id="eq"></span><span class="lab">二つの影</span></div></div>
+<p class="say" id="t2" aria-live="polite"></p>
+</div>
+</div>
+</section>
+<section id="s3" class="w">
+<h2>影と影の間がわかると、並びは一つに決まる</h2>
+<p>壁に落ちた影だけから、鳥の並びを当てます。影の枚数をふやすか、どの影が同じ鳥のものかを教えてもらうと、合う並べ方が減っていきます。</p>
+<div class="g">
+<svg id="wl" class="pic" viewBox="0 0 600 480" role="img"></svg>
+<div>
+<span class="cap" id="c1" style="margin-top:0">並び</span>
+<div class="row" id="wh" role="group" aria-labelledby="c1"><button data-w="0">5羽の群れ</button><button data-w="1">正三角形</button></div>
+<span class="cap" id="c2">影の枚数</span>
+<div class="row" id="ks" role="group" aria-labelledby="c2"><button data-k="1">1枚</button><button data-k="2">2枚</button><button data-k="3">3枚</button><button data-k="4">4枚</button></div>
+<span class="cap" id="c3">どの影が同じ鳥か</span>
+<div class="row" id="kn" role="group" aria-labelledby="c3"><button data-n="0">わからない</button><button data-n="1">わかる</button></div>
+<div class="cnt"><div><span class="big" id="ct"></span><span class="lab">合う並べ方</span></div><button id="nx">ほかの並べ方を見る</button></div>
+<p class="say" id="t3" aria-live="polite"></p>
+</div>
+</div>
+</section>
+<section id="set" class="w">
+<h2>Claudeが決めた設定</h2>
+<p>構造が変わらないまま影が変わること、どの影も移ろいも等しく尊いこと、塊としても一羽ずつとしても観えることは、著者の観測です（2026-10-17、10-28、12-25）。10羽と5羽という数、鳥の位置、らせんの巻き数、光の向きは、Claudeが決めました。線の長さ、光の傾き、合う並べ方の数は、動かすたびに計算しています。10羽の構造は正9単体という図形で、9は羽の数から1を引いた数です。視座としての9次元とは、別に数えています。</p>
+</section>
+</main>
+<footer><div class="w">中谷まり亜「意識の次元マッピング」の圏論化案のための模型です。著者の観測と図形との結びつけは案です。模型と文章はClaude Opus 5.6が作りました（2026-12-25）。くわしい説明は<a href="structure-shadow.html" style="color:inherit">構造と影｜圏論のはじまり6</a>にあります。<a href="../../" style="color:inherit">公式HUBへ</a></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)'),f1=v=>v.toFixed(1),press=(id,k,v)=>{for(const b of $(id).children)b.setAttribute('aria-pressed',+b.dataset[k]===v)}
+const st={p:0,b:null,a:0,d:0,h:0,w:0,k:2,n:0,i:0}
+const BIRD='M-11,-3.5 Q-5.5,-9 0,0 Q5.5,-9 11,-3.5 Q5,-4.5 0,4 Q-5,-4.5 -11,-3.5Z'
+/* 1　10羽と、45本の線 */
+const PRE=[
+  [...Array(10)].map((_,i)=>{const a=Math.PI/2+i*Math.PI/5;return[300+172*Math.cos(a),222-172*Math.sin(a)]}),
+  [[0,0],...[1,2,3,4,5].map(k=>[-k,.55*k]),...[1,2,3,4].map(k=>[-k,-.55*k])].map(([x,y])=>[480+x*72,220-(y-.275)*72]),
+  [[.467,.726],[.887,.367],[-.181,-.084],[-.611,-.726],[-.329,.359],[.958,-.594],[1,-.145],[.017,.675],[-1,.543],[.504,-.23]].map(([x,y])=>[300+x*228,222-y*228])
+]
+st.b=PRE[0].map(q=>[...q]);st.p=0
+function lengths(b){const d=[];for(let i=0;i<10;i++)for(let j=i+1;j<10;j++)d.push(Math.hypot(b[i][0]-b[j][0],b[i][1]-b[j][1]));return d.sort((p,q)=>q-p)}
+function kinds(d){let k=1;for(let i=1;i<d.length;i++)if(d[i-1]-d[i]>1e-6*d[0])k++;return k}
+function tilt(b){                                                // 等辺の構造をこの並びへ落とす光の傾き。並びの広がりの、いちばん狭い向きと広い向きの比で決まる
+  const mx=b.reduce((s,q)=>s+q[0],0)/10,my=b.reduce((s,q)=>s+q[1],0)/10;let a=0,c=0,e=0
+  for(const[x,y]of b){a+=(x-mx)**2;c+=(x-mx)*(y-my);e+=(y-my)**2}
+  const r=Math.hypot((a-e)/2,c),m=(a+e)/2;return Math.acos(Math.min(1,Math.sqrt(Math.max(0,m-r)/(m+r))))*180/Math.PI
+}
+function flock(){
+  const b=st.b;let s=''
+  for(let i=0;i<10;i++)for(let j=i+1;j<10;j++)s+=`M${f1(b[i][0])} ${f1(b[i][1])}L${f1(b[j][0])} ${f1(b[j][1])}`
+  $('fl').querySelector('path.ln').setAttribute('d',s)
+  $('fl').querySelectorAll('.bd').forEach((g,i)=>g.setAttribute('transform',`translate(${f1(b[i][0])} ${f1(b[i][1])})`))
+  const d=lengths(b),n=kinds(d),t=tilt(b),nar=innerWidth<500,fs=nar?21:17
+  let o=`<text x="225" y="22" font-size="${fs}" fill="var(--d9)">構造の45本は、いつも同じ長さ</text>`,v=`<text x="225" y="146" font-size="${fs}" fill="var(--ink)">影の45本を、長い順に並べると</text>`
+  for(let i=0;i<45;i++){const h=82*d[i]/d[0];o+=`<rect x="${10*i+1.5}" y="34" width="7" height="82" rx="1.5" fill="var(--d9)"/>`;v+=`<rect x="${10*i+1.5}" y="${f1(242-h)}" width="7" height="${f1(h)}" rx="1.5" fill="var(--shade)"/>`}
+  $('br').innerHTML=o+v;$('br').setAttribute('aria-label',`構造の線は45本とも同じ長さ。影の線の長さは${n}種類`)
+  $('kd').textContent=n+'種類';$('tl').textContent=Math.round(t)+'度'
+  const near=t>84
+  $('t1').textContent=near?'一直線に近づくほど、光は壁をかすめるように傾きます。ぴったり一直線の並びだけは、この構造の影になりません。'
+    :st.p===0?'輪に並びました。光はまっすぐ当たっていて、影の線は5種類の長さにそろいます。同じ構造が、整って見える向きです。'
+    :st.p===1?`V字に並びました。同じ構造を回して、光を${Math.round(t)}度傾けると、この影が落ちます。`
+    :st.p===2?'ばらばらに散りました。影の線は45種類の長さに分かれますが、構造の45本は同じ長さのままです。'
+    :`この並びも、同じ構造の影です。動かしたのは鳥ですが、構造は同じまま、見る向きと光の傾き（${Math.round(t)}度）だけが変わったとみても、同じ図になります。`
+  press('ps','p',st.p)
+}
+$('fl').innerHTML='<path class="ln" fill="none" stroke="var(--d9)" stroke-opacity=".34" stroke-width="1.6"/>'+[...Array(10)].map((_,i)=>`<g class="bd" data-i="${i}" tabindex="0" role="button" aria-label="${i+1}羽め。矢印キーで動きます"><circle r="36" fill="transparent"/><path d="${BIRD}" transform="scale(2.1)" fill="var(--ink)" stroke="var(--bg)" stroke-width=".8"/></g>`).join('')
+let grab=-1
+const put=(i,x,y)=>{st.b[i]=[Math.max(24,Math.min(576,x)),Math.max(22,Math.min(420,y))];st.p=3;flock()}
+const loc=e=>{const r=$('fl').getBoundingClientRect();return[(e.clientX-r.left)*600/r.width,(e.clientY-r.top)*440/r.height]}
+$('fl').addEventListener('touchstart',e=>{if(e.target.closest('.bd'))e.preventDefault()},{passive:false})
+$('fl').onpointerdown=e=>{const g=e.target.closest('.bd');if(!g)return;cancelAnimationFrame(rf);grab=+g.dataset.i;try{$('fl').setPointerCapture(e.pointerId)}catch{}}
+$('fl').onpointermove=e=>{if(grab>=0)put(grab,...loc(e))}
+$('fl').onpointerup=$('fl').onpointercancel=()=>{grab=-1}
+$('fl').onkeydown=e=>{const g=e.target.closest('.bd'),m={ArrowLeft:[-10,0],ArrowRight:[10,0],ArrowUp:[0,-10],ArrowDown:[0,10]}[e.key];if(g&&m){e.preventDefault();const q=st.b[+g.dataset.i];put(+g.dataset.i,q[0]+m[0],q[1]+m[1])}}
+let rf=0
+$('ps').onclick=e=>{const b=e.target.closest('button');if(!b)return;cancelAnimationFrame(rf);const n=+b.dataset.p,from=st.b,to=PRE[n].map(q=>[...q]);press('ps','p',n)
+  const end=()=>{st.b=to;st.p=n;flock()};if(calm.matches)return end()
+  const t0=performance.now(),go=t=>{const q=Math.min(1,(t-t0)/700),z=q<.5?4*q**3:1-(2-2*q)**3/2;if(q<1){st.b=from.map((p,i)=>p.map((v,j)=>v+(to[i][j]-v)*z));st.p=3;flock();press('ps','p',n);rf=requestAnimationFrame(go)}else end()};rf=requestAnimationFrame(go)}
+/* 2　右巻きと左巻き */
+const TN=1.6*Math.PI,NP=160,TT=[...Array(NP+1)].map((_,i)=>-TN+2*TN*i/NP)
+const turn=s=>(st.d===0&&s<0?1:-1)*st.a*Math.PI/180                // 上から見て右へ回すとマイナス
+const pts=s=>{const a=turn(s);return TT.map(t=>[Math.cos(s*t+a),Math.sin(s*t+a),t/TN])}
+function solid(cx,cy,s,c){
+  const P=pts(s),X=p=>f1(cx+62*p[0])+' '+f1(cy-82*p[2]);let runs=[],a=0
+  for(let i=1;i<=NP;i++)if(P[i][1]<0!==P[a][1]<0){runs.push([a,i]);a=i}
+  runs.push([a,NP]);let back='',front=''
+  for(const[u,v]of runs){const m=P[(u+v)>>1][1]<0,d='M'+P.slice(Math.max(0,u-(m?1:0)),Math.min(NP,v+(m?1:0))+1).map(X).join('L')
+    if(m)front+=`<path d="${d}" stroke="var(--bg)" stroke-width="24"/><path d="${d}" stroke="${c}" stroke-width="15" stroke-linecap="round"/>`
+    else back+=`<path d="${d}" stroke="${c}" stroke-opacity=".34" stroke-width="15" stroke-linecap="round"/>`}
+  return`<g fill="none" stroke-linejoin="round">${back}${front}</g>`
+}
+function helix(){
+  const nar=innerWidth<500,fs=nar?26:20,L=pts(1),M=pts(-1);let s='',df=0
+  for(let i=0;i<=NP;i++)df=Math.max(df,Math.abs(L[i][0]-M[i][0]))
+  const same=df<1e-9
+  for(const[cx,g,nm,c,P]of[[150,1,'右巻き','var(--d3)',L],[450,-1,'左巻き','var(--d8)',M]]){
+    s+=st.h?`<rect x="${cx-92}" y="50" width="184" height="190" rx="16" fill="var(--soft)" stroke="var(--line)" stroke-width="2" stroke-dasharray="8 7"/><text x="${cx}" y="166" font-size="60" fill="var(--sub)">？</text><text x="${cx}" y="34" font-size="${fs}" fill="var(--sub)">どちら巻き？</text>`
+      :`<text x="${cx}" y="34" font-size="${fs}" fill="${c}">${nm}</text>${solid(cx,145,g,c)}`
+    s+=`<rect x="${cx-92}" y="${262}" width="184" height="164" rx="12" fill="var(--wall)"/><polyline points="${P.map(p=>f1(cx+56*p[0])+','+f1(344-64*p[2])).join(' ')}" fill="none" stroke="var(--shade)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`
+  }
+  s+=`<text x="150" y="${456}" font-size="${nar?22:17}" fill="var(--sub)">壁の影</text><text x="450" y="456" font-size="${nar?22:17}" fill="var(--sub)">壁の影</text><text x="300" y="358" font-size="42" fill="${same?'var(--d7)':'var(--d3)'}">${same?'＝':'≠'}</text>`
+  $('hx').innerHTML=s;$('eq').textContent=same?'同じ':'違う';$('an').value=st.a;$('al').textContent=`回した角度　${Math.round(st.a)}度`
+  return same
+}
+function say2(){
+  $('t2').textContent=st.d?(st.h?'どちらも右へ回しています。どちらへ回したかを知っていれば、影だけでも見分けがつきます。影の波が上へのぼるほうが、右巻きです。'
+      :'どちらも右へ回しています。0度と180度では影が重なりますが、右巻きの波は上へ、左巻きの波は下へ動くので、途中で分かれます。回した向きが、影と影の間にあたります。')
+    :st.h?'壁の影だけになりました。どの瞬間も同じなので、影をいくら集めても、どちらが右巻きかは決まりません。残る候補は、本物と鏡像の二つです。'
+      :'右巻きを右へ、左巻きを左へ回しています。二つの影は、どの瞬間もぴたりと同じです。'
+  $('pl').textContent=play?'止める':'回す';$('hd').textContent=st.h?'立体を見せる':'立体をかくす';$('hd').setAttribute('aria-pressed',!!st.h);press('dr','d',st.d)
+  $('hx').setAttribute('aria-label',`${st.h?'影だけの図':'右巻きと左巻きのらせんと、その影'}。${$('t2').textContent}`)
+}
+let play=0,r2=0,last=0
+const spin=t=>{if(!play)return;st.a=(st.a+(t-last)*.045)%360;last=t;helix();r2=requestAnimationFrame(spin)}
+$('pl').onclick=()=>{play=!play;if(play){last=performance.now();r2=requestAnimationFrame(spin)}else cancelAnimationFrame(r2);say2()}
+$('an').oninput=()=>{play=0;cancelAnimationFrame(r2);st.a=+$('an').value;helix();say2()}
+$('hd').onclick=()=>{st.h=1-st.h;helix();say2()}
+$('dr').onclick=e=>{const b=e.target.closest('button');if(b){st.d=+b.dataset.d;if(st.d&&!play&&Math.abs(Math.sin(st.a*Math.PI/90))<.2)st.a=(st.a+50)%360;helix();say2()}}
+/* 3　影の枚数と対応 */
+const O=[300,240],DW=182,COL=['var(--d3)','var(--d4)','var(--d7)','var(--d8)','var(--d9)']
+const SET=[{b:[[.08,.62],[.30,.18],[.52,.90],[.74,.40],[.95,.08]].map(([x,y])=>[(x-.5)*146,(.5-y)*146]),dir:[270,180,124,39]},
+  {b:[90,210,330].map(a=>[90*Math.cos(a*Math.PI/180),90*Math.sin(a*Math.PI/180)]),dir:[270,210,330,45]}]   // 位置は上向きを正にとる
+const uv=a=>{a*=Math.PI/180;return[[Math.cos(a),Math.sin(a)],[-Math.sin(a),Math.cos(a)]]}
+const sh=(p,a)=>{const n=uv(a)[1];return p[0]*n[0]+p[1]*n[1]}
+const perms=n=>{if(!n)return[[]];const o=[];for(const p of perms(n-1))for(let i=n-1;i>=0;i--)o.push([...p.slice(0,i),n-1,...p.slice(i)]);return o}
+function meet(a,s,b,t){const m=uv(a)[1],n=uv(b)[1],d=m[0]*n[1]-m[1]*n[0];return[(s*n[1]-t*m[1])/d,(m[0]*t-n[0]*s)/d]}
+function fits(){                                                 // 二枚の影の組み合わせを全部つくり、残りの影とも合うものだけを残す
+  const S=SET[st.w],A=S.dir.slice(0,st.k),B=S.b
+  if(st.k<2||st.n)return[B]
+  const s=B.map(p=>sh(p,A[0])),t=B.map(p=>sh(p,A[1])),out=[]
+  for(const q of perms(B.length)){const c=s.map((v,i)=>meet(A[0],v,A[1],t[q[i]]))
+    if(A.slice(2).every(a=>{const x=c.map(p=>sh(p,a)).sort((u,v)=>u-v),y=B.map(p=>sh(p,a)).sort((u,v)=>u-v);return x.every((v,i)=>Math.abs(v-y[i])<1e-6)}))out.push(c)}
+  out.sort((p,q)=>(q===undefined)-(p===undefined));return out
+}
+let F=[],free=0
+function walls(re){
+  const S=SET[st.w],A=S.dir.slice(0,st.k),nar=innerWidth<500,P=q=>[O[0]+q[0],O[1]-q[1]],kn=!!st.n
+  if(re){F=fits();const k=F.findIndex(c=>S.b.every(b=>c.some(q=>Math.hypot(q[0]-b[0],q[1]-b[1])<1e-6)));st.i=Math.max(0,k);free=0}
+  let c=F[st.i%F.length]
+  if(st.k<2&&free)c=c.map((p,i)=>{const u=uv(A[0])[0],r=(Math.sin(free*12.9898+i*78.233)*43758.5453%1)*78;const v=sh(p,A[0]),n=uv(A[0])[1];return[n[0]*v+u[0]*r,n[1]*v+u[1]*r]})
+  let s='',m=''
+  for(const a of A){const[u,n]=uv(a),e=97,w=P([u[0]*DW,u[1]*DW]);s+=`<line x1="${f1(w[0]-n[0]*e)}" y1="${f1(w[1]+n[1]*e)}" x2="${f1(w[0]+n[0]*e)}" y2="${f1(w[1]-n[1]*e)}" stroke="var(--sub)" stroke-width="5" stroke-linecap="round"/>`
+    S.b.forEach((b,i)=>{const v=sh(b,a),q=P([u[0]*DW+n[0]*v,u[1]*DW+n[1]*v]),g=P([-u[0]*104+n[0]*v,-u[1]*104+n[1]*v]),h=kn?P(c[i]):g,l=kn?COL[S.b.length<4?[0,2,3][i]:i]:'var(--ink)'
+      s+=`<line x1="${f1(h[0])}" y1="${f1(h[1])}" x2="${f1(q[0])}" y2="${f1(q[1])}" stroke="${kn?l:'var(--dot)'}" stroke-width="${kn?2.6:2}" ${kn?'':'stroke-dasharray="3 7" stroke-linecap="round"'}/>`
+      m+=`<circle cx="${f1(q[0])}" cy="${f1(q[1])}" r="8" fill="${l}" stroke="var(--bg)" stroke-width="2"/>`})}
+  if(!kn&&st.k===2)for(const x of S.b)for(const y of S.b){const q=P(meet(A[0],sh(x,A[0]),A[1],sh(y,A[1])));s+=`<circle cx="${f1(q[0])}" cy="${f1(q[1])}" r="6.5" fill="var(--bg)" stroke="var(--sub)" stroke-width="2"/>`}
+  if(st.w&&c.length===3&&!(st.k<2&&free)){s+=`<polygon points="${c.map(p=>P(p).map(f1).join(',')).join(' ')}" fill="var(--d9)" fill-opacity=".10" stroke="var(--d9)" stroke-opacity=".55" stroke-width="2.4" stroke-linejoin="round"/>`}
+  const bd=c.map((p,i)=>{const q=P(p),l=kn?COL[S.b.length<4?[0,2,3][i]:i]:'var(--ink)';return`<path d="${BIRD}" transform="translate(${f1(q[0])} ${f1(q[1])}) scale(2.3)" fill="${l}" stroke="var(--bg)" stroke-width=".8"/>`}).join('')
+  $('wl').innerHTML=s+m+bd
+  const n=st.k<2?Infinity:F.length
+  $('ct').textContent=n===Infinity?'限りない':n+'通り';$('nx').disabled=n===1
+  $('t3').textContent=st.k<2?'影は一枚だけです。どの鳥も、点線の上のどこにいても同じ影になるので、合う並べ方は限りなくあります。'
+    :kn?(st.k===2?'影の色から、同じ鳥がわかります。影は二枚のままで、並びが一つに決まりました。':'影の色から、同じ鳥がわかります。並びは、二枚めの影で一つに決まっています。')
+    :st.k===2?`どの影とどの影が同じ鳥のものか、わかりません。合う並べ方は${n}通りあり、いま見えているのは、そのうちの一つです。`
+    :st.w?(st.k===3?'三方向の影に合う並べ方が、まだ二通りあります。上向きの三角形と、上下が反対の三角形です。':'四方向めの影で、並びが一つに決まりました。3羽なら、向きの違う影が4枚あれば、どんな並びでも必ず決まります。')
+    :st.k===3?'三枚めの影で、この群れの並びは一つに決まりました。どの影が同じ鳥かは、わからないままで大丈夫です。':'影をもう一枚ふやしても、答えは同じです。5羽なら、向きの違う影が6枚あれば、どんな並びでも必ず決まります。'
+  $('wl').setAttribute('aria-label',`${S.b.length}羽の並びと、${st.k}枚の影。${$('t3').textContent}`)
+  press('wh','w',st.w);press('ks','k',st.k);press('kn','n',st.n)
+}
+$('wh').onclick=e=>{const b=e.target.closest('button');if(b){st.w=+b.dataset.w;walls(1)}}
+$('ks').onclick=e=>{const b=e.target.closest('button');if(b){st.k=+b.dataset.k;walls(1)}}
+$('kn').onclick=e=>{const b=e.target.closest('button');if(b){st.n=+b.dataset.n;walls(1)}}
+$('nx').onclick=()=>{if(st.k<2)free++;else st.i=(st.i+(F.length>9?37:1))%F.length;walls(0)}
+function start(o={}){if(o.st)Object.assign(st,o.st);const i=st.i;flock();helix();say2();walls(1);if(o.st){st.i=i;walls(0)}
+  let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;flock();helix();walls(0)}})}
+const hot=self.claude?.hot
+hot?.snapshot?.(()=>({st}))
+hot?.ready?hot.ready(start):start(hot?.data??{})
+}
+</script>
+</body>
+</html>

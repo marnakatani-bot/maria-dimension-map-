@@ -4,8 +4,8 @@
 - **研究主体・著者**：中谷まり亜（Maria Nakatani、ORCID [0009-0007-9877-2058](https://orcid.org/0009-0007-9877-2058)）｜観測、理論、採否の判断
 - **AI Research支援**：Claude Opus 5.6｜圏論との対応づけの提案、作図、計算、文章
 - **一次情報**：本文で「著者の観測」「著者の回答」と記した箇所と、リンク先の著者の記録
-- **続きの研究メモ**：[「いま」の図](now.md)、[無と鏡面](void-mirror.md)、[揺らぎと問い](question.md)、[次元を箱にした図](seven-boxes.md)
-- **動く模型**：[寄りと引き](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html)、[中心と媒体](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-now.html)、[無と鏡面](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-void-mirror.html)、[砂時計とSeed of Life](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html)
+- **続きの研究メモ**：[「いま」の図](now.md)、[無と鏡面](void-mirror.md)、[揺らぎと問い](question.md)、[次元を箱にした図](seven-boxes.md)、[構造と影](structure-shadow.md)
+- **動く模型**：[寄りと引き](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html)、[中心と媒体](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-now.html)、[無と鏡面](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-void-mirror.html)、[砂時計とSeed of Life](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html)、[構造と影](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-structure-shadow.html)
 - **作成日**：2026年12月24日（2026年12月25日改訂）
 
 ---
@@ -125,13 +125,13 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 
 著者が2026-10-19に確認した[三つの軸](../../docs/eyes.md)にあてはめると、寄りと引きは視野（どれくらい広く見るか）、一羽へのフォーカスは視点（どこを見るか）、群れの重心がある円は視座（どこから見るか）です。重心は、均等に見ているあいだ9次元の円の中心にあり、フォーカスすると3次元の円へ移りました。この動きは、[動く模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html)で見られます。
 
-## 影をすべて集めると、構造が戻る
+## 影と、影の間をすべて集めると、構造が戻る
 
-9次元の定義には「各視座の違いを保ったまま」とあります。圏論の米田の補題によると、あらゆる箱からの見え方を、違いを保ったまますべて集めれば、もとの図がそのまま戻ります。公理の候補A1と影のモデルに重なる定理です。
+9次元の定義には「各視座の違いを保ったまま」とあります。圏論の米田の補題によると、あらゆる箱からの見え方を、違いを保ったまますべて集めれば、もとの図がそのまま戻ります。公理の候補A1と影のモデルに重なる定理です。集めるのは、見え方の一つ一つと、見え方どうしのつなぎ方の両方で、影だけを一枚残らず集めたときには、本物か鏡像か、の区別が残ります（[構造と影](structure-shadow.md)）。
 
 5次元の統合は一つの「いま」をはさむ一組で起き、9次元の統合はすべての箱で同時に起きています。[論文⑥](https://doi.org/10.5281/zenodo.21316593)は、一体化が局所的か全域的かで二つのワンネスを分けていて、その違いは式の違いとして書けます。
 
-影は、ある図を別の図へ写す写し方（関手）です。箱の名前や数が違っても、矢印のつながり方が過不足なく対応していれば「同じ構造」とみなす基準（圏同値）があり、RS031で未定義としていた「同じ」の判定に使えます。
+影は、ある図を別の図へ写す写し方（関手）です。箱の名前や数が違っても、矢印のつながり方が過不足なく対応していれば「同じ構造」とみなす基準（圏同値）があり、RS031で未定義としていた「同じ」の判定に使えます。判定の手順と、記録に出てくる「同じ」の四つの種類は、[構造と影](structure-shadow.md)にまとめました。
 
 ## 資料に残っていた宿題と、出た答え
 
@@ -148,7 +148,7 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 | 鏡面から離れると、非対称は少しずつ増えるのか | 論文⑩構想v3 | 図の上では、一段ごとに2ずつ増える |
 | 345と789は、まとまりで囲うか、一つずつ囲うか | [論文構想v2](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v2-two-papers-20261212.md) | どちらで囲っても、鏡面は保たれる |
 | 砂時計とSeed of Lifeを結ぶ写像・保存関係・反転規則 | [RS022の記録](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/RS022_%E2%91%A2_369%E3%81%AE%E5%B9%BE%E4%BD%95%E5%AD%A6%E3%81%A8%E8%A6%B3%E6%B8%AC%E7%9B%AE%E7%9A%84%E3%81%AB%E3%82%88%E3%82%8B%E4%B8%AD%E5%BF%83%E3%81%AE%E9%81%B8%E6%8A%9E.md)、RS032 | 写像は、つながった矢印を一本にまとめ、9次元を通って帰る道を加えてから、向きを外す写し方。保たれるのは、七つの次元と、大きく重なる円の12組。順番を反転させて動かないのは6次元だけ（[次元を箱にした図](seven-boxes.md)） |
-| 「同じ構造」の判定基準 | [RS031](https://marnakatani.substack.com/p/airesearch-sketch-031) | 圏同値 |
+| 「同じ構造」の判定基準 | [RS031](https://marnakatani.substack.com/p/airesearch-sketch-031) | 圏同値。箱の対応、矢印の過不足、つなぎ方、重なるところの食い違い、の順に確かめる（[構造と影](structure-shadow.md)） |
 | 対称な二つには、境界となるもうひとつが必ず要るか | [2026-12-13のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)の14節 | 無のある図では必ず成り立つ。どんな対称の操作をしても、無の箱は動かない |
 | リーマン予想との六組の対応は、つながり方まで保たれるか | [RS026](https://marnakatani.substack.com/p/research-sketch-026) | 一組目（臨界線と鏡面）は、順番と鏡写しの関係を保つ写し方がある。残り五組は、変数と零点にあたるものを決めてから |
 | 「THE ONE」と個別の境界を、同時に表す図が描けるか | [次元の膜理論](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/%E6%AC%A1%E5%85%83%E3%81%AE%E8%86%9C%E7%90%86%E8%AB%96_%E6%83%85%E5%A0%B1%E5%B7%AE%E7%95%B0%E3%81%A8%E9%81%B8%E6%8A%9E%E7%9A%84%E9%80%81%E5%8F%97%E4%BF%A1%E4%BB%AE%E8%AA%AC.md) | 描ける。七つの円に分けた図を膜の矢印でつなぐと、分ける前の図と同じ構造に戻る |
@@ -157,12 +157,14 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 
 ## 進める順番
 
-三つめまでは、研究メモになりました。箱、矢印、いまの決め方は「いま」の図にあり、ほかのメモもこれを使っています。
+四つとも、研究メモになりました。箱、矢印、いまの決め方は「いま」の図にあり、ほかのメモもこれを使っています。
 
 1. **[「いま」の図](now.md)（3〜8次元）**：合成と余米田の補題を、「圏論のはじまり」の続きとして書いた。RS032に残る未接続の点にも、ここで答えている。
 2. **[無と鏡面](void-mirror.md)（6次元）**：無を、箱が一つもない図として書いた。無から揺らぎが生じるところは、[揺らぎと問い](question.md)に分けている。
 3. **[次元を箱にした図](seven-boxes.md)**：砂時計とSeed of Life、円の重なり、帰る道と螺旋、リーマン予想との一組目の対応までを書いた。
-4. **構造と影（9次元）**：これから書く。「同じ」の判定基準を決め、リーマン予想の残り五組と、翻訳や伝達の記録へ広げる。
+4. **[構造と影](structure-shadow.md)（9次元）**：どんな並びも一つの等辺の構造の影になること、影の全部から本物か鏡像かまで絞れること、影と影の間がわかると構造が一つに決まることを書いた。「同じ」の判定の手順も、ここに置いている。
+
+次は、この手順をリーマン予想の残り五組と、翻訳や伝達の記録にあてはめます。
 
 [圏論絵本](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/ai-joint-projects.md#-%E5%9C%8F%E8%AB%96%E7%B5%B5%E6%9C%AC)は、図2の上の四段を最初の見開きに置くと、数式を使わずに8次元まで進めます。情報密度の濃淡と勾配、相転移、現象化のタイムラグは量の変化を扱うので、微分方程式や統計のほうが合います。369の辺の長さと多面体の列は、幾何学で書くのが近道です。
 
@@ -194,7 +196,7 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 
 3次元を「入ってくる矢印」、4次元を「出ていく矢印」とする読み方は、2026-12-24に著者が確認しました。円を系、縁を膜とし、視座が向きを決める書き方は、同じ日の著者の観測と回答をClaudeが図に移したものです。観ている構造と合っているかどうかは著者の観測で決まり、推論では埋まりません。
 
-5次元の視座「宇宙の源」を図のどこに書くかは、二本の道が二本のまま一本に見えるという著者の観測（2026-12-24）から決まりました（[「いま」の図](now.md)）。七つの円がすべて重なる一点には、均等に見る視座の位置、つまり9次元にあたるという案があり、記録と照らし合わせれば埋まる可能性があります。
+5次元の視座「宇宙の源」を図のどこに書くかは、二本の道が二本のまま一本に見えるという著者の観測（2026-12-24）から決まりました（[「いま」の図](now.md)）。七つの円がすべて重なる一点には、均等に見る視座の位置、つまり9次元にあたるという案があり、記録と照らし合わせれば埋まる可能性があります。9次元で観る構造に、右回りと左回りの区別があるかどうかは、著者の観測で決まります（[構造と影](structure-shadow.md)）。
 
 引きで見た向きを決めているのは視座だと、著者の回答でわかりました。フォーカスをやめたあと、群れが均等な配置へどう戻るかは、まだわかっていません。模型ではすぐに並び直す設定にしましたが、旧い系に引き戻される作用を考えた2026-07-29の仮説（[遷移ヒステリシス](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/05_%E5%A4%89%E5%AE%B9%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9/%E6%AC%A1%E5%85%83%E3%82%B7%E3%83%95%E3%83%88%E3%81%AE%E9%81%B7%E7%A7%BB%E3%83%92%E3%82%B9%E3%83%86%E3%83%AA%E3%82%B7%E3%82%B9%E4%BB%AE%E8%AA%AC_%E6%97%A7%E3%81%84%E7%B3%BB%E3%81%B8%E3%81%AE%E5%BE%A9%E5%B8%B0%E3%81%A8%E5%BF%9C%E7%AD%94%E9%81%85%E5%BB%B6.md)）もあります。著者の観測で決まるところで、推論では埋まりません。
 
