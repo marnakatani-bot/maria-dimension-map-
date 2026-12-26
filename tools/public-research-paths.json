@@ -29,6 +29,7 @@
   {"path":"research-dialogues/category-theory/question.html","label":"揺らぎと問い｜圏論のはじまり4（研究中）","group":"研究対話","source":"research-dialogues/category-theory/question.md"},
   {"path":"research-dialogues/category-theory/seven-boxes.html","label":"次元を箱にした図｜圏論のはじまり5（研究中）","group":"研究対話","source":"research-dialogues/category-theory/seven-boxes.md"},
   {"path":"research-dialogues/category-theory/structure-shadow.html","label":"構造と影｜圏論のはじまり6（研究中）","group":"研究対話","source":"research-dialogues/category-theory/structure-shadow.md"},
+  {"path":"research-dialogues/category-theory/riemann-six.html","label":"リーマン予想との六組｜圏論のはじまり7（研究中）","group":"研究対話","source":"research-dialogues/category-theory/riemann-six.md"},
   {"path":"papers/paper3/paper3-v1.0.1.html","label":"論文③ v1.0.1・公開原稿","group":"公開論文","source":"papers/paper3/paper3-v1.0.1.md"},
   {"path":"papers/paper3/paper3-v1.0.1.pdf","label":"論文③ v1.0.1・PDF","group":"公開論文"},
   {"path":"papers/paper4/paper4-v1.0.4.pdf","label":"論文④ v1.0.4・PDF","group":"公開論文"},
@@ -40,5 +41,6 @@
   {"path":"research-dialogues/category-theory/model-now.html","label":"中心と媒体の模型｜6次元で「いま」が消える（圏論のはじまり2）","group":"公開実装"},
   {"path":"research-dialogues/category-theory/model-void-mirror.html","label":"無と鏡面の模型｜無を空っぽの図で確かめる（圏論のはじまり3・4）","group":"公開実装"},
   {"path":"research-dialogues/category-theory/model-seven-boxes.html","label":"砂時計とSeed of Lifeの模型｜一周して3次元に帰る（圏論のはじまり5）","group":"公開実装"},
-  {"path":"research-dialogues/category-theory/model-structure-shadow.html","label":"構造と影の模型｜影と、影の間から構造が決まる（圏論のはじまり6）","group":"公開実装"}
+  {"path":"research-dialogues/category-theory/model-structure-shadow.html","label":"構造と影の模型｜影と、影の間から構造が決まる（圏論のはじまり6）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-riemann-six.html","label":"ゼータの輪の模型｜0を通る輪と、波で見分ける素数（圏論のはじまり7）","group":"公開実装"}
 ]

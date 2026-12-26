@@ -4,9 +4,9 @@
 - **研究主体・著者**：中谷まり亜（Maria Nakatani、ORCID [0009-0007-9877-2058](https://orcid.org/0009-0007-9877-2058)）｜観測、理論、採否の判断
 - **AI Research支援**：Claude Opus 5.6｜圏論との対応づけの提案、作図、計算、文章
 - **一次情報**：本文で「著者の観測」「著者の回答」と記した箇所と、リンク先の著者の記録
-- **続きの研究メモ**：[「いま」の図](now.md)、[無と鏡面](void-mirror.md)、[揺らぎと問い](question.md)、[次元を箱にした図](seven-boxes.md)、[構造と影](structure-shadow.md)
-- **動く模型**：[寄りと引き](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html)、[中心と媒体](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-now.html)、[無と鏡面](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-void-mirror.html)、[砂時計とSeed of Life](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html)、[構造と影](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-structure-shadow.html)
-- **作成日**：2026年12月24日（2026年12月25日改訂）
+- **続きの研究メモ**：[「いま」の図](now.md)、[無と鏡面](void-mirror.md)、[揺らぎと問い](question.md)、[次元を箱にした図](seven-boxes.md)、[構造と影](structure-shadow.md)、[リーマン予想との六組](riemann-six.md)
+- **動く模型**：[寄りと引き](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html)、[中心と媒体](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-now.html)、[無と鏡面](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-void-mirror.html)、[砂時計とSeed of Life](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html)、[構造と影](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-structure-shadow.html)、[ゼータの輪](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-riemann-six.html)
+- **作成日**：2026年12月24日（2026年12月26日改訂）
 
 ---
 
@@ -135,7 +135,7 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 
 ## 資料に残っていた宿題と、出た答え
 
-既存の資料に未解決のまま残っていた点のうち、15件に答えの案が出ました。
+既存の資料に未解決のまま残っていた点のうち、16件に答えの案が出ました。
 
 | 残っていた宿題 | 資料 | 圏論で出た答え（案） |
 | --- | --- | --- |
@@ -146,25 +146,27 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 | 公理どうしが矛盾しないか | 公理系v0 | 四つを同時に満たす図（図3の砂時計）があり、この読み方では矛盾しない |
 | 膜の内部が対称になる理由 | [論文⑩構想v3](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v3-spacetime-emergence-20261213.md) | 両側とも、図の全体の写しになるため |
 | 鏡面から離れると、非対称は少しずつ増えるのか | 論文⑩構想v3 | 図の上では、一段ごとに2ずつ増える |
+| 無の領域が、観測のたびにもう一段ミクロな層として現れることに、対応する知見はあるか | 論文⑩構想v3 | 数学では、リーマン予想の零点が候補になる。零点は限りなく続き、上へ行くほど、平均の間隔が限りなく狭くなる（[リーマン予想との六組](riemann-six.md)） |
 | 345と789は、まとまりで囲うか、一つずつ囲うか | [論文構想v2](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v2-two-papers-20261212.md) | どちらで囲っても、鏡面は保たれる |
 | 砂時計とSeed of Lifeを結ぶ写像・保存関係・反転規則 | [RS022の記録](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/RS022_%E2%91%A2_369%E3%81%AE%E5%B9%BE%E4%BD%95%E5%AD%A6%E3%81%A8%E8%A6%B3%E6%B8%AC%E7%9B%AE%E7%9A%84%E3%81%AB%E3%82%88%E3%82%8B%E4%B8%AD%E5%BF%83%E3%81%AE%E9%81%B8%E6%8A%9E.md)、RS032 | 写像は、つながった矢印を一本にまとめ、9次元を通って帰る道を加えてから、向きを外す写し方。保たれるのは、七つの次元と、大きく重なる円の12組。順番を反転させて動かないのは6次元だけ（[次元を箱にした図](seven-boxes.md)） |
 | 「同じ構造」の判定基準 | [RS031](https://marnakatani.substack.com/p/airesearch-sketch-031) | 圏同値。箱の対応、矢印の過不足、つなぎ方、重なるところの食い違い、の順に確かめる（[構造と影](structure-shadow.md)） |
 | 対称な二つには、境界となるもうひとつが必ず要るか | [2026-12-13のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)の14節 | 無のある図では必ず成り立つ。どんな対称の操作をしても、無の箱は動かない |
-| リーマン予想との六組の対応は、つながり方まで保たれるか | [RS026](https://marnakatani.substack.com/p/research-sketch-026) | 一組目（臨界線と鏡面）は、順番と鏡写しの関係を保つ写し方がある。残り五組は、変数と零点にあたるものを決めてから |
+| リーマン予想との六組の対応は、つながり方まで保たれるか | [RS026](https://marnakatani.substack.com/p/research-sketch-026) | 三組（鏡と対称軸、軸の追加、不規則さと波の重なり）は保たれる。二組は、数学・物理の側の相手を替えると保たれる。構造と影は、影のもとになる構造がわかっていない。零点の相手は、著者の記録にある0ポイント（[リーマン予想との六組](riemann-six.md)） |
 | 「THE ONE」と個別の境界を、同時に表す図が描けるか | [次元の膜理論](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/%E6%AC%A1%E5%85%83%E3%81%AE%E8%86%9C%E7%90%86%E8%AB%96_%E6%83%85%E5%A0%B1%E5%B7%AE%E7%95%B0%E3%81%A8%E9%81%B8%E6%8A%9E%E7%9A%84%E9%80%81%E5%8F%97%E4%BF%A1%E4%BB%AE%E8%AA%AC.md) | 描ける。七つの円に分けた図を膜の矢印でつなぐと、分ける前の図と同じ構造に戻る |
 | 6次元のゼロは、何もない0か、両極の差分が成立しない0か | [2026-08-30のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/05_%E5%A4%89%E5%AE%B9%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9/%E5%B7%AE%E5%88%86%E3%81%AE%E5%87%9D%E7%B8%AE%E3%81%A8%E3%82%BC%E3%83%AD%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88_6%E6%AC%A1%E5%85%83%E3%81%AE%E5%AE%8C%E5%85%A8%E7%84%A1.md) | 引きで見ると同じ0。寄りで見ると分かれ、著者の記録に合うのは、行き来が釣り合った0 |
 | 回帰・周期・螺旋を、どう見分けるか | [回帰錯視仮説](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/03_%E5%8B%95%E4%BD%9C%E5%8E%9F%E7%90%86/%E5%9B%9E%E5%B8%B0%E9%8C%AF%E8%A6%96%E4%BB%AE%E8%AA%AC_%E5%B1%80%E6%89%80%E7%9B%B4%E7%B7%9A%E3%83%BB%E5%A4%A7%E5%9F%9F%E5%BE%AA%E7%92%B0%E3%83%BB%E8%9E%BA%E6%97%8B%E8%BB%8C%E9%81%93%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E6%83%85%E5%A0%B1%E9%81%8B%E5%8B%95.md) | 差し引きの値を見る。行って戻れば0、一周して戻れば0にならない。何周めかを消すと、螺旋は輪に見える（[次元を箱にした図](seven-boxes.md)） |
 
 ## 進める順番
 
-四つとも、研究メモになりました。箱、矢印、いまの決め方は「いま」の図にあり、ほかのメモもこれを使っています。
+五つとも、研究メモになりました。箱、矢印、いまの決め方は「いま」の図にあり、ほかのメモもこれを使っています。
 
 1. **[「いま」の図](now.md)（3〜8次元）**：合成と余米田の補題を、「圏論のはじまり」の続きとして書いた。RS032に残る未接続の点にも、ここで答えている。
 2. **[無と鏡面](void-mirror.md)（6次元）**：無を、箱が一つもない図として書いた。無から揺らぎが生じるところは、[揺らぎと問い](question.md)に分けている。
 3. **[次元を箱にした図](seven-boxes.md)**：砂時計とSeed of Life、円の重なり、帰る道と螺旋、リーマン予想との一組目の対応までを書いた。
 4. **[構造と影](structure-shadow.md)（9次元）**：どんな並びも一つの等辺の構造の影になること、影の全部から本物か鏡像かまで絞れること、影と影の間がわかると構造が一つに決まることを書いた。「同じ」の判定の手順も、ここに置いている。
+5. **[リーマン予想との六組](riemann-six.md)**：判定の手順を六組にあてはめた。七つの次元の置き場所が三つの条件で一通りに決まること、零点の相手が0ポイントであること、零点の高さが、相反するものの大きな組から細かい組へという順番に合うことを書いた。
 
-次は、この手順をリーマン予想の残り五組と、翻訳や伝達の記録にあてはめます。
+次は、この手順を翻訳や伝達の記録にあてはめます。
 
 [圏論絵本](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/ai-joint-projects.md#-%E5%9C%8F%E8%AB%96%E7%B5%B5%E6%9C%AC)は、図2の上の四段を最初の見開きに置くと、数式を使わずに8次元まで進めます。情報密度の濃淡と勾配、相転移、現象化のタイムラグは量の変化を扱うので、微分方程式や統計のほうが合います。369の辺の長さと多面体の列は、幾何学で書くのが近道です。
 
