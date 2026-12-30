@@ -1,11 +1,24 @@
 # 意識の次元マッピングの圏論化｜提案 v1
 
+## 研究メモと動く模型の一覧
+
+| 読む | 動かす |
+| --- | --- |
+| **提案 v1（このページ）**<br>3次元から9次元までを、箱と矢印の一枚の図で書く | [寄りと引きの模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html) |
+| [はじまり1　翻訳で変わるものと残るもの](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/06_%E6%95%B0%E7%90%86%E8%A1%A8%E7%8F%BE/category-theory-01-translation-functor.md)<br>言葉を訳したときに保たれる関係と、写りきらないニュアンス | － |
+| [はじまり2　「いま」の図](now.md)<br>人間が観測の中心になる次元と、媒体になる次元の違い | [中心と媒体の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-now.html) |
+| [はじまり3　無と鏡面](void-mirror.md)<br>6次元の無を、空っぽの図として書く | [無と鏡面の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-void-mirror.html) |
+| [はじまり4　揺らぎと問い](question.md)<br>差異から問いが生まれる仕組み | [無と鏡面の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-void-mirror.html)の三つめ |
+| [はじまり5　次元を箱にした図](seven-boxes.md)<br>砂時計とSeed of Lifeは、同じ七つの箱の並べ方の違い | [砂時計とSeed of Lifeの模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html) |
+| [はじまり6　構造と影](structure-shadow.md)<br>影を集めると、もとの構造がどこまで決まるか | [構造と影の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-structure-shadow.html) |
+| [はじまり7　リーマン予想との六組](riemann-six.md)<br>リーマン予想と意識の次元マッピングで、関係の型がそろう六つの組 | [ゼータの輪の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-riemann-six.html) |
+
+## この提案について
+
 - **位置づけ**：研究中の提案（著者未判断）。定義の正本は [README](https://github.com/marnakatani-bot/maria-dimension-map-/blob/main/README.md) と、docs/ の[各次元の詳しい説明](../../docs/dimensions.md)・[用語集](../../docs/glossary.md)・[6D FAQ](../../docs/faq-6d.md)・[構造仮説](../../docs/hypotheses.md)にある。
 - **研究主体・著者**：中谷まり亜（Maria Nakatani、ORCID [0009-0007-9877-2058](https://orcid.org/0009-0007-9877-2058)）｜観測、理論、採否の判断
 - **AI Research支援**：Claude Opus 5.6｜圏論との対応づけの提案、作図、計算、文章
 - **一次情報**：本文で「著者の観測」「著者の回答」と記した箇所と、リンク先の著者の記録
-- **続きの研究メモ**：[「いま」の図](now.md)、[無と鏡面](void-mirror.md)、[揺らぎと問い](question.md)、[次元を箱にした図](seven-boxes.md)、[構造と影](structure-shadow.md)、[リーマン予想との六組](riemann-six.md)
-- **動く模型**：[寄りと引き](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model.html)、[中心と媒体](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-now.html)、[無と鏡面](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-void-mirror.html)、[砂時計とSeed of Life](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html)、[構造と影](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-structure-shadow.html)、[ゼータの輪](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-riemann-six.html)
 - **作成日**：2026年12月24日（2026年12月26日改訂）
 
 ---
