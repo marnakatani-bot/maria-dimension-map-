@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>対の模型｜意識の次元マッピング｜中谷まり亜</title>
+<meta name="author" content="中谷まり亜（Maria Nakatani）">
+<link rel="canonical" href="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-pair.html">
+<meta name="description" content="意識の次元マッピングの圏論化のための動く模型。帯の輪を引っ張ると一周ぶんのねじれが残り、立てると螺旋階段になること、Seed of Lifeの円を少しずつ高くすると螺旋階段になることを確かめる。叶う割合とやろうとする力の坂が平らになる様子と、量子テレポーテーションの四つの答えをどれも受け取ると、向きが自然に整って毎回とどくことも動かせる。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="対の模型｜意識の次元マッピング｜中谷まり亜">
+<meta property="og:description" content="対が生まれて打ち消し合うと、一周ぶんのねじれが残り、螺旋階段の一段上に着く。叶う・叶わないの差分が消えたときの坂の形と、量子テレポーテーションの四つの答えも、動かして確かめる模型。">
+<meta property="og:url" content="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-pair.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://marnakatani-bot.github.io/maria-dimension-map-/images/og-seed-of-life.jpg">
+<meta property="og:image:alt" content="Seed of Lifeの図形｜意識の次元マッピング">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10111d);--ink:light-dark(#22232b,#f1eff9);--sub:light-dark(#54555f,#b9b7cc);--line:light-dark(#dcdce5,#36374f);--soft:light-dark(#f6f4fb,#171829);--gr:light-dark(#ece9f4,#24253c);--dot:light-dark(#8d8e9c,#7f82a0);
+--k1:light-dark(#6f66d6,#a7a0ff);--k2:light-dark(#218f8c,#5fd0cb);--k3:light-dark(#b87413,#f2b958);--k4:light-dark(#c4506b,#ff97ab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.2;margin:0 0 8px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:20px;line-height:1.4;margin:0 0 6px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+p{margin:0;text-wrap:pretty;word-break:auto-phrase}
+.w{max-width:1120px;margin:auto;padding-inline:max(4vw,16px)}
+button{font-family:inherit;font-size:15px;font-weight:500;line-height:1.3;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;min-height:44px;min-width:44px;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:2px}
+header{padding-block:clamp(20px,3vw,34px) 0}
+header p,section>p{max-width:46em}
+header p{color:var(--sub)}
+section{padding-block:clamp(28px,4vw,48px) 0}
+.g{display:grid;gap:16px 44px;margin-top:16px;align-items:center}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.pic{display:block;width:100%;height:clamp(330px,42vw,430px);border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+svg.pic{padding:8px 14px}
+.cap{display:block;margin:0 0 6px;font-size:15px;font-weight:500}
+input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var(--ink);touch-action:pan-y}
+.end{display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin:0 0 12px}
+.num{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;color:var(--sub);margin:14px 0 8px;font-variant-numeric:tabular-nums}
+.num b{color:var(--ink);font-weight:700}
+.say{min-height:5.4em;font-size:17px}
+.big{font-size:30px;font-weight:700;line-height:1.3;font-variant-numeric:tabular-nums}
+.bar{height:14px;border-radius:7px;background:var(--gr);overflow:hidden;margin:8px 0 12px}.bar i{display:block;height:100%;width:0;background:var(--k1)}
+#set{padding-bottom:clamp(30px,4vw,50px)}
+footer{background:var(--soft);padding-block:20px;font-size:14px;color:var(--sub);line-height:1.7}
+@media(min-width:900px){.g{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="w">
+<h1>対の模型</h1>
+<p>対が生まれて打ち消し合うと、もとの場所の一段上にいること。一方通行の世界で、つながりが毎回とどく条件。この二つを、動かして確かめられます。</p>
+</header>
+<main>
+<section id="s1" class="w">
+<h2>帯の輪を引っ張ると、一周ぶんのねじれが残る</h2>
+<p>輪の左の端で対が生まれ、右の端で片方がもとの線と打ち消し合い、もう片方が線の続きになります。両端を引っ張ると、輪はねじれに変わり、立てると螺旋階段になります。</p>
+<div class="g">
+<canvas id="rb" class="pic" role="img" aria-label="帯"></canvas>
+<div>
+<span class="cap" id="lv">観測精度</span>
+<div class="row" role="group" aria-labelledby="lv"><button id="v1" aria-pressed="false">粗い（線だけ）</button><button id="v2" aria-pressed="true">細かい（幅まで）</button></div>
+<input type="range" id="pu" aria-label="進める" min="0" max="100" step="1" value="0" style="margin-top:10px">
+<div class="end" aria-hidden="true"><span>輪にする</span><span>引っ張る</span><span>立てる</span></div>
+<button id="go">動かす</button>
+<div class="num"><span>輪 <b id="wr"></b></span><span>ねじれ <b id="tw"></b></span><span>合計 <b id="su"></b></span></div>
+<p class="say" id="sa" aria-live="polite" aria-atomic="true"></p>
+</div>
+</div>
+</section>
+<section id="s2" class="w">
+<h2>Seed of Lifeを少しずつ高くすると、螺旋階段になる</h2>
+<p>まわりの六つの円を、3次元から順に少しずつ高くしました。まん中の9次元は、下から上までを貫く柱です。黒い点は、いまいる場所を表します。</p>
+<div class="g">
+<canvas id="sl" class="pic" role="img" aria-label="Seed of Lifeの螺旋階段"></canvas>
+<div>
+<span class="cap">見る向き</span>
+<input type="range" id="ti" aria-label="見る向き。左が真上、右がななめ" min="0" max="100" step="1" value="0">
+<div class="end" aria-hidden="true"><span>真上から見る</span><span>ななめから見る</span></div>
+<button id="up">一周のぼる</button>
+<div class="num"><span>いる場所 <b id="pl"></b></span><span>高さ <b id="hi"></b></span></div>
+<p class="say" id="tx" aria-live="polite" aria-atomic="true"></p>
+</div>
+</div>
+</section>
+<section id="s3" class="w">
+<h2>差分が消えると、坂が平らになる</h2>
+<p>横は叶う割合、縦はやろうとする力です。前の3次元と、一周して帰ってきた3次元を切りかえて、見込みを動かしてください。</p>
+<div class="g">
+<svg id="cs" class="pic" role="img" aria-label="叶う割合と、やろうとする力"></svg>
+<div>
+<div class="row" role="group" aria-label="前の3次元と、帰ってきた3次元を切りかえる"><button id="c1" aria-pressed="true">前の3次元</button><button id="c2" aria-pressed="false">帰ってきた3次元</button></div>
+<label class="cap" for="cp" style="margin-top:16px">叶う割合 <b id="cv" style="font-size:20px;font-variant-numeric:tabular-nums"></b></label>
+<input type="range" id="cp" min="0" max="100" step="1" value="50">
+<p class="say" id="ct" aria-live="polite" aria-atomic="true" style="margin-top:8px"></p>
+</div>
+</div>
+</section>
+<section id="s4" class="w">
+<h2>どの答えも受け取ると、向きが自然に整い、毎回とどく</h2>
+<p>量子テレポーテーションでは、二つの粒をまとめて調べた答えが四通りあり、どれも4分の1ずつの割合で出ます。どの答えが出たかによって、矢印のとどく向きが変わります。答えの粒をとどいた側の粒に作用させておくと、読む人も直す人もいないまま、向きが整います。</p>
+<div class="g">
+<svg id="qs" class="pic" role="img" aria-label="四つの答え"></svg>
+<div>
+<div class="row" role="group" aria-label="答えの受け取り方"><button id="q1" aria-pressed="true">①だけを待つ</button><button id="q2" aria-pressed="false">どれも受け取る</button></div>
+<div class="row" style="margin-top:12px"><button id="qa">一回送る</button><button id="qh">100回送る</button></div>
+<div style="margin-top:14px"><span class="big" id="qk"></span><div class="bar"><i id="qb"></i></div></div>
+<p class="say" id="qt" aria-live="polite" aria-atomic="true"></p>
+</div>
+</div>
+</section>
+<section id="set" class="w">
+<h2>Claudeが決めた設定</h2>
+<p>帯の曲がり方、階段の高さ、坂の図は、Claudeの案です。坂では、叶わないほうを叶うほうの約2倍（1.955倍）重く数え、「したい」の高さを0.3と置きました。この高さでは、見込みが56％を超えると「する」側に入ります。高さを0とすると、境目は66％です。四つめの場面の矢印は、量子の状態のうち、一つの平面に入るものだけを描いています。</p>
+</section>
+</main>
+<footer><div class="w">中谷まり亜「意識の次元マッピング」の圏論化案のための模型です。帯のねじれと四つの答えの計算は数学、次元や願いごととの結びつけは案です。模型と文章はClaude Opus 5.6が作りました（2027-01-01）。くわしい説明は<a href="pair.html" style="color:inherit">対が生まれ、打ち消し合い、一段上がる｜圏論のはじまり9</a>にあります。<a href="../../" style="color:inherit">公式HUBへ</a></div></footer>
+<script>
+{
+const DR=[],DK=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches};
+/* 1　帯の輪、ねじれ、螺旋階段 */
+(function(){
+const $=i=>document.getElementById(i),n=252,A=.55,D=14,cl=x=>Math.max(0,Math.min(1,x)),mx=(a,b,m)=>a+(b-a)*m,sm=x=>x*x*(3-2*x);
+let fine=true,run=0;
+const ph=t=>{const q=cl((t/A+1)/2);return 2*Math.PI*q*q*q*(10+q*(-15+6*q))};
+const T=[];for(let i=0;i<=n;i++)T.push(-1+2*i/n);const P=T.map(ph);
+const len=(k,R)=>{let s=0;for(let i=0;i<n;i++)s+=Math.hypot(k*2/n,2*R*Math.sin((P[i+1]-P[i])/2));return s};
+const L=len(.85,1);
+const geo=s=>{const R=Math.sqrt(1-s);let a=0,b=20;for(let i=0;i<50;i++){const m=(a+b)/2;if(len(m,R)<L)a=m;else b=m}return[a,R]};
+const c1=[127,119,221],c2=[240,139,96];
+function draw(){
+const q=+$('pu').value/100,s=cl(q/.5),m=sm(cl((q-.58)/.42)),f=cl((m-.5)/.5),[k0,R]=geo(s),k=mx(k0,2.15,m);
+const c=$('rb'),d=Math.min(window.devicePixelRatio||1,3),W=c.clientWidth||320,H=c.clientHeight||340;c.width=Math.round(W*d);c.height=Math.round(H*d);
+const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);const ink=getComputedStyle($('sa')).color,sub=getComputedStyle($('wr').parentElement).color;
+const S=mx(Math.min(W*.44/(L/2),84)*(1+.85*(1-s)),H/340*58,m),ya=mx(-.62*(1-s)-.12*s,-1.3,m),pi=mx(.34*(1-s)+.2*s,.27,m),be=m*Math.PI/2;
+const cy=Math.cos(ya),sy=Math.sin(ya),cp=Math.cos(pi),sp=Math.sin(pi),cb=Math.cos(be),sb=Math.sin(be);
+const pr=(x0,y0,z)=>{const x=x0*cb-y0*sb,y=x0*sb+y0*cb,x1=x*cy+z*sy,z1=-x*sy+z*cy;return[W/2+x1*S,H/2-(y*cp-z1*sp)*S+6,y*sp+z1*cp]};
+const hw=mx(.24,.66,m),of=mx(0,.66,m),I=[],C=[];let tw=0;
+const at=i=>{const a=mx(P[i],Math.PI*(T[i]+1),m),j=Math.min(n-1,i),dp=mx((P[j+1]-P[j])*n/2,Math.PI,m),co=Math.cos(a),si=Math.sin(a),N=Math.hypot(k,R*dp);return{a,N,u:[R*dp/N,k*si/N,k*co/N],p:[k*T[i],R*co-R*.35,-R*si]}};
+const K=T.map((_,i)=>at(i));
+for(let i=0;i<=n;i++){C.push(pr(...K[i].p));if(i<n)tw+=k/K[i].N*(K[i+1].a-K[i].a)/(2*Math.PI)}
+const ed=(i,j,e)=>{const o=K[i],x=mx(o.p[0],k*T[Math.min(n,j*D+D/2)],f),v=of+hw*e;return pr(x+o.u[0]*v,o.p[1]+o.u[1]*v,o.p[2]+o.u[2]*v)};
+g.lineCap='round';const lw=fine?mx(2.5,7,m):mx(4.5,7,m),sg=(i,j)=>{g.strokeStyle=ink;g.lineWidth=lw;g.beginPath();g.moveTo(C[i][0],C[i][1]);g.lineTo(C[j][0],C[j][1]);g.stroke()};
+if(fine)for(let j=0;j<n/D;j++){const M=f>.02?1:D;for(let b=0;b<M;b++){const i0=j*D+(f>.02?0:b),i1=f>.02?i0+D:i0+1,E=[],G=[];for(let i=i0;i<=i1;i++){E.push(ed(i,j,1));G.push(ed(i,j,-1))}
+const q4=E.concat(G.reverse()),z=q4.reduce((t,p)=>t+p[2],0)/q4.length,mid=K[Math.round((i0+i1)/2)].a,h=(1-Math.cos(mid))/2;
+const a=E[0],b1=E[E.length-1],g0=G[G.length-1],ar=Math.abs((b1[0]-a[0])*(g0[1]-a[1])-(b1[1]-a[1])*(g0[0]-a[0]))/(S*S*2*hw*(L/n)*(i1-i0)+1e-6),sh=mx(.74+.26*cl(ar),1,f);
+I.push([z,()=>{const rg=e=>'rgb('+c1.map((v,x)=>Math.round(mx(v,c2[x],h)*e)).join()+')',col=rg(sh),th=.075*f*S;if(f>.02){g.fillStyle=rg(.62);g.beginPath();q4.forEach((p,x)=>x?g.lineTo(p[0],p[1]+th):g.moveTo(p[0],p[1]+th));g.closePath();g.fill()}g.fillStyle=col;g.strokeStyle=col;g.lineWidth=.8;g.beginPath();q4.forEach((p,x)=>x?g.lineTo(p[0],p[1]):g.moveTo(p[0],p[1]));g.closePath();g.fill();g.stroke();
+if(f>.02){g.strokeStyle='rgba(20,18,40,'+(.55*f)+')';g.lineWidth=1;g.stroke()}else if((i0%D)===0){g.strokeStyle='rgba(20,18,40,.45)';g.lineWidth=1;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(g0[0],g0[1]);g.stroke()}
+if(m<=0)sg(i0,i1)}])}}
+if(!fine||m>0)for(let i=0;i<n;i+=2)I.push([(C[i][2]+C[i+2][2])/2+.02,()=>sg(i,i+2)]);
+I.sort((a,b)=>a[0]-b[0]);I.forEach(x=>x[1]());
+g.fillStyle=ink;[0,n].forEach(i=>{g.beginPath();g.arc(C[i][0],C[i][1],5.5,0,7);g.fill()});
+g.font='13px '+getComputedStyle(c).fontFamily;g.fillStyle=sub;g.textAlign='center';
+const lb=(t,x,y)=>{const w=g.measureText(t).width/2+2;g.fillText(t,Math.max(w,Math.min(W-w,x)),y)};
+const e0=fine?ed(D/2,0,1):C[0],e1=fine?ed(n-D/2,n/D-1,1):C[n],mf=fine?f:0;
+g.globalAlpha=!fine||m<=0?1:f>0?f:Math.max(0,1-m*8);lb('はじめ',mx(C[0][0],e0[0]-30,mf),mx(C[0][1]+mx(-14,24,sm(m)),e0[1]+5,mf));lb('一周あと',mx(C[n][0]+34*(1-s),e1[0]-36,mf),mx(C[n][1]-14,e1[1]+5,mf));
+g.globalAlpha=1;if(fine&&f>0){const e=ed(n/2,n/2/D,1);g.globalAlpha=f;g.textAlign='left';g.fillText('半周',e[0]+12,e[1]+4);g.globalAlpha=1}
+if(s>=1)tw=1;$('wr').textContent=(1-tw).toFixed(2);$('tw').textContent=fine?tw.toFixed(2):'見えない';$('su').textContent=fine?'1.00':'？';
+const st=q>=1?4:m>0?3:s>=1?2:q>0?1:0;
+$('sa').textContent=(fine?['帯が、一回くるりと輪になっています。','輪がほどけたぶんだけ、ねじれが増えていきます。','輪は消えました。その一周ぶんが、ねじれになって残っています。','帯の幅を広げながら、立てています。','立てると、一周ぶんの螺旋階段になりました。']:['線が、一回くるりと輪になっています。','輪がほどけていきます。','輪が消えて、まっすぐな線になりました。元通りに見えます。','線を立てています。','見えるのは一本の柱です。この精度では、元通りに見えます。'])[st];
+c.setAttribute('aria-label',$('sa').textContent);
+}
+const set=v=>{fine=v;[['v1',!v],['v2',v]].forEach(([i,o])=>{$(i).setAttribute('aria-pressed',o)});draw()};
+$('v1').addEventListener('click',()=>set(false));$('v2').addEventListener('click',()=>set(true));
+$('pu').addEventListener('input',()=>{run++;draw()});
+$('go').addEventListener('click',()=>{const me=++run,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;let a=+$('pu').value;if(a>=100)a=0;
+if(rm){$('pu').value=a<54?54:100;draw();return}
+const t0=performance.now(),p1=a<54?2400*(54-a)/54:0,w=a<=54?900:0,a2=Math.max(a,54),p2=2400*(100-a2)/46;
+const st=t=>{if(me!==run)return;const e=t-t0;let v;if(e<p1)v=a+(54-a)*sm(cl(e/p1));else if(e<p1+w)v=54;else v=a2+(100-a2)*cl((e-p1-w)/p2);$('pu').value=v;draw();if(e<p1+w+p2)requestAnimationFrame(st)};requestAnimationFrame(st)});
+DR.push(draw);set(true);
+})();
+
+/* 2　Seed of Lifeの螺旋階段 */
+(function(){
+const $=i=>document.getElementById(i),N=7,dz=.74,TP=2*Math.PI,cl=x=>Math.max(0,Math.min(1,x)),mx=(a,b,m)=>a+(b-a)*m,sm=x=>x*x*(3-2*x);
+const col=[[240,128,142],[245,166,92],[240,205,84],[160,160,172],[74,184,182],[104,154,232]],pu=[150,104,214];
+let pos=0,run=0,busy=false;
+function draw(){
+const t=sm(+$('ti').value/100),c=$('sl'),d=Math.min(window.devicePixelRatio||1,3),W=c.clientWidth||320,H=c.clientHeight||380;c.width=Math.round(W*d);c.height=Math.round(H*d);
+const g=c.getContext('2d');g.setTransform(d,0,0,d,0,0);const ink=getComputedStyle($('tx')).color,sub=getComputedStyle($('pl').parentElement).color,dk=DK();
+const ta=t*1.22,ct=Math.cos(ta),st=Math.sin(ta),az=Math.PI/2*t,ca=Math.cos(az),sa=Math.sin(az),top=(N-1)*dz+.42;
+const ang=j=>Math.PI/2-j*TP/6,un=(x,y,z)=>[x*ca-y*sa,(x*sa+y*ca)*ct+z*st];
+let x0=-1,x1=1,y0=-ct,y1=top*st+ct;for(let j=0;j<N;j++){const u=un(Math.cos(ang(j)),Math.sin(ang(j)),j*dz);x0=Math.min(x0,u[0]-1);x1=Math.max(x1,u[0]+1);y0=Math.min(y0,u[1]-ct);y1=Math.max(y1,u[1]+ct)}
+const mg=mx(4,22,t),S=Math.min((W-8)/(x1-x0),(H-2*mg)/(y1-y0),82+60*(1-t)),ox=W/2-(x0+x1)/2*S,oy=H/2+(y0+y1)/2*S;
+const pr=(x,y,z)=>{const u=un(x,y,z);return[ox+u[0]*S,oy-u[1]*S]};
+const ell=(x,y,z,r)=>{const p=pr(x,y,z);g.beginPath();g.ellipse(p[0],p[1],r*S,Math.max(.01,r*S*ct),0,0,TP)};
+const rgb=(k,a)=>'rgba('+k.join()+','+a+')',lab=(s,x,y,a,w)=>{g.globalAlpha=a;g.fillStyle=ink;g.font=(w?'500 ':'')+'14px '+getComputedStyle(c).fontFamily;g.textAlign='center';g.textBaseline='middle';g.fillText(s,x,y);g.globalAlpha=1};
+// 柱（9次元）は、段と段のあいだの側面だけを下から順に塗る
+const wall=(z0,z1)=>{if(st<.01)return;const a=pr(0,0,z0),b=pr(0,0,z1);g.fillStyle=rgb(pu,.17);g.beginPath();g.ellipse(a[0],a[1],S,S*ct,0,0,Math.PI);g.ellipse(b[0],b[1],S,S*ct,0,Math.PI,0,true);g.closePath();g.fill()};
+const LB=[];
+ell(0,0,0,1);g.strokeStyle=rgb(pu,.5*t);g.lineWidth=1;g.stroke();
+for(let j=0;j<N;j++){const k=col[j%6],x=Math.cos(ang(j)),y=Math.sin(ang(j)),z=j*dz,f=j<6?1:t;
+ell(x,y,z,1);g.fillStyle=rgb(k,(dk?.42:.36)*mx(1,1.25,t)*f);g.fill();g.strokeStyle=rgb(k.map(v=>Math.round(v*(dk?1.05:.82))),.95*f);g.lineWidth=1.4;g.stroke();
+const p=pr(x*1.5,y*1.5,z);LB.push([j%6+3+'D',p[0],p[1],f]);
+wall(z,j<N-1?z+dz:top)}
+ell(0,0,top,1);g.fillStyle=rgb(pu,mx(dk?.42:.34,.22,t));g.fill();g.strokeStyle=rgb(pu.map(v=>Math.round(v*(dk?1.1:.85))),.95);g.lineWidth=1.4;g.stroke();
+LB.forEach(l=>lab(...l));const q=pr(0,0,top);g.font='500 14px '+getComputedStyle(c).fontFamily;g.textAlign='center';g.textBaseline='middle';g.strokeStyle=dk?'rgba(60,44,92,.9)':'rgba(226,214,246,.95)';g.lineWidth=7;g.lineJoin='round';g.strokeText('9D',q[0],q[1]);lab('9D',q[0],q[1],1,1);
+// 歩いたあとと、いまいる場所
+g.strokeStyle=ink;g.lineWidth=2.2;g.lineJoin='round';g.beginPath();for(let u=0;u<=pos+1e-6;u+=.05){const a=pr(Math.cos(ang(u)),Math.sin(ang(u)),u*dz+.04);u?g.lineTo(a[0],a[1]):g.moveTo(a[0],a[1])}g.stroke();
+const P=u=>pr(Math.cos(ang(u)),Math.sin(ang(u)),u*dz+.04);
+if(t>.02&&pos>=6){const a=P(0),b=P(6);g.setLineDash([4,4]);g.lineWidth=1.2;g.globalAlpha=t;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.stroke();g.setLineDash([]);g.globalAlpha=1}
+if(pos>0&&t>.02){const a=P(0);g.globalAlpha=t;g.fillStyle=ink;g.beginPath();g.arc(a[0],a[1],3.5,0,TP);g.fill();g.globalAlpha=1}
+if(t>.5){const a=cl((t-.5)*2.5),e=P(0),h=P(3),v=P(6),q=(s,x,y,al)=>{g.globalAlpha=a;g.fillStyle=sub;g.font='13px '+getComputedStyle(c).fontFamily;g.textAlign=al;g.textBaseline='middle';g.fillText(s,x,y);g.globalAlpha=1};q('はじめ',e[0]-.35*S,e[1]+ct*S+12,'center');q('一周あと',v[0]-.55*S,v[1]-ct*S-9,'center');q('半周',h[0]+S+7,h[1],'left')}
+const m=P(pos);g.fillStyle=ink;g.strokeStyle=dk?'#1f1f1f':'#fff';g.lineWidth=2;g.beginPath();g.arc(m[0],m[1],8,0,TP);g.fill();g.stroke();
+const lp=Math.floor(pos/6+1e-6),see=t>.06,mv=Math.abs(pos-Math.round(pos/6)*6)>1e-6;
+$('pl').textContent=(Math.round(pos)%6+3)+'次元';$('hi').textContent=see?(mv?'のぼっている途中':lp?'一周ぶん上':'はじめの段'):'真上からは見えない';
+$('tx').textContent=mv?(see?'のぼっています。':'3次元から順に回っています。'):lp?(see?'同じ3次元でも、一周ぶん上にいます。':'3次元に戻ってきました。真上からは、もとと同じ場所に見えます。'):(see?'ななめから見ると、螺旋階段です。まん中の柱が9次元です。':'真上から見た、Seed of Lifeです。黒い点は、いま3次元にいます。');
+$('up').textContent=pos>=6&&!busy?'はじめから':'一周のぼる';c.setAttribute('aria-label',$('tx').textContent);
+}
+$('ti').addEventListener('input',draw);
+$('up').addEventListener('click',()=>{if(busy)return;if(pos>=6){pos=0;draw();return}
+const a=pos,t0=performance.now(),D=matchMedia('(prefers-reduced-motion: reduce)').matches?1:3200,me=++run;busy=true;
+const f=n=>{if(me!==run)return;const e=cl((n-t0)/D);pos=a+6*(e<1?e:1);if(e>=1){pos=Math.round(pos);busy=false}draw();if(e<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+DR.push(draw);draw();
+})();
+
+/* 3　差分の坂 */
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',w=.3,la=1.955;let s=1,run=0;
+const M=(p,k)=>w+k*(p-la*(1-p)),mx=(a,b,t)=>a+(b-a)*t;
+const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e};
+function draw(){
+const v=$('cs'),W=v.clientWidth||320,H=v.clientHeight||340,L=10,R=W-10,T=34,B=H-34,lo=-1.8,hi=1.45,X=p=>L+(R-L)*p,Y=m=>B-(B-T)*(m-lo)/(hi-lo),p=+$('cp').value/100;
+v.setAttribute('viewBox','0 0 '+W+' '+H);v.replaceChildren();
+const sub='var(--sub)',ink='var(--ink)',z=Y(0),c='rgb('+[[216,90,48],[127,119,221]].reduce((a,b)=>a.map((q,i)=>Math.round(mx(b[i],q,s)))).join()+')';
+const add=(...a)=>v.appendChild(el(...a)),tx=(x,y,t,an,f)=>add('text',{x,y,'text-anchor':an||'start',fill:f||sub,'font-size':13},t);
+add('rect',{x:L,y:z,width:R-L,height:B-z,fill:'var(--gr)'});
+add('line',{x1:L,y1:z,x2:R,y2:z,stroke:'var(--dot)','stroke-width':1});
+tx(L,T-16,'上ほど、やろうとする力が強い');tx(L+8,z-8,'する');tx(L+8,z+18,'しない');
+tx(L,B+20,'叶わない');tx(X(.5),B+20,'半分','middle');tx(R,B+20,'叶う','end');
+add('line',{x1:X(0),y1:Y(M(0,s)),x2:X(1),y2:Y(M(1,s)),stroke:c,'stroke-width':4,'stroke-linecap':'round'});
+if(s<.02)tx(R-6,Y(w)-12,'したい','end',ink);if(s>.98)tx(R-8,B-14,'叶わないほうが重いと、坂になる','end',ink);
+const y=Y(M(p,s));add('path',{d:'M'+(X(p)-5)+' '+(B+1)+'h10l-5 -8z',fill:ink});
+add('circle',{cx:X(p),cy:y,r:8,fill:ink,stroke:'var(--bg)','stroke-width':2});
+const q=Math.round(p*100);$('cv').textContent=q+'％';
+$('ct').textContent=s>.5?(q>=100?'「意地でも叶える」は、見込みを右の端まで押していくことにあたります。':M(p,1)<0?'前の3次元では、見込みが'+q+'％だと「しない」側に入ります。':'前の3次元でも、見込みが'+q+'％まで上がると「する」側に入ります。'):'帰ってきた3次元では、見込みが'+q+'％でも、やろうとする力は同じ高さです。';
+v.setAttribute('aria-label',$('ct').textContent);
+}
+const go=t=>{const me=++run,a=s,t0=performance.now(),D=matchMedia('(prefers-reduced-motion: reduce)').matches?1:900;
+[['c1',t>0],['c2',t<1]].forEach(([i,o])=>{$(i).setAttribute('aria-pressed',o)});
+const f=n=>{if(me!==run)return;const e=Math.min(1,(n-t0)/D),u=e*e*(3-2*e);s=e<1?mx(a,t,u):t;draw();if(e<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+$('c1').addEventListener('click',()=>go(1));$('c2').addEventListener('click',()=>go(0));$('cp').addEventListener('input',draw);DR.push(draw);
+draw();
+})();
+
+/* 4　四つの答え */
+(function(){
+const $=i=>document.getElementById(i),F=[[1,1,'そのまま'],[1,-1,'上下が逆'],[-1,1,'左右が逆'],[-1,-1,'両方が逆']],MK='①②③④';
+let all=false,n=0,k=0,a=.7,r=-1,e=0,run=0;
+function draw(){
+const v=$('qs'),W=Math.max(260,v.clientWidth-28),H=Math.max(260,v.clientHeight-16),u=Math.min(W/340,H/250,1.5),R=46*u,cy=H/2-16*u,xl=W*.5-118*u,xr=W*.5+118*u,f=13*Math.min(u,1.15);v.setAttribute('viewBox',`0 0 ${W} ${H}`);
+const ar=(x,sx,sy,c,o)=>{const X=Math.sin(a)*sx,Y=-Math.cos(a)*sy,l=Math.hypot(X,Y)||1e-6,t=R*.8,px=x+X*t,py=cy+Y*t,ux=X/l,uy=Y/l,h=11*u*Math.min(1,l*1.6);return `<g opacity="${o}"><line x1="${x-X*t*.55}" y1="${cy-Y*t*.55}" x2="${px-ux*h*.8}" y2="${py-uy*h*.8}" stroke="${c}" stroke-width="${4*u}" stroke-linecap="round"/><path d="M${px} ${py}L${px-ux*h-uy*h*.55} ${py-uy*h+ux*h*.55}L${px-ux*h+uy*h*.55} ${py-uy*h-ux*h*.55}Z" fill="${c}"/></g>`};
+const tx=(x,y,t,c,w)=>`<text x="${x}" y="${y}" font-size="${f}" text-anchor="middle" fill="${c||'var(--sub)'}" font-weight="${w||500}">${t}</text>`;
+let s='';for(const x of[xl,xr])s+=`<circle cx="${x}" cy="${cy}" r="${R}" fill="var(--bg)" stroke="var(--dot)" stroke-width="1.5"/>`;
+s+=ar(xl,1,1,'var(--ink)',1);
+for(let i=0;i<4;i++){const x=W/2+(i%2?1:-1)*23*u,y=cy+(i>1?1:-1)*23*u,on=i===r,c=`var(--k${i+1})`;s+=`<circle cx="${x}" cy="${y}" r="${18*u}" fill="${on?c:'var(--bg)'}" stroke="${c}" stroke-width="${2.5*u}" ${!all&&i?'stroke-dasharray="'+4*u+' '+4*u+'"':''}/><text x="${x}" y="${y+5.5*u}" font-size="${15*u}" text-anchor="middle" font-weight="700" fill="${on?'var(--bg)':c}">${MK[i]}</text>`}
+if(r>=0){const[sx,sy]=F[r],g=all?e:0,ok=all||r===0;s+=ar(xr,sx+(1-sx)*g,sy+(1-sy)*g,ok?`var(--k${r+1})`:'var(--dot)',ok?1:.75)}
+const y=cy+R+24*u;s+=tx(xl,y,'送りたい状態')+tx(W/2,y,'調べた答え')+tx(xr,y,'とどいた状態');
+if(r>=0)s+=tx(xr,cy-R-12*u,all&&e>=1&&r?'向きが整った':F[r][2],'var(--ink)',700);
+v.innerHTML=s;v.setAttribute('aria-label',$('qt').textContent);
+$('qk').textContent=n?`${n}回のうち ${k}回とどいた`:'まだ送っていません';$('qb').style.width=n?k/n*100+'%':'0';
+}
+const one=()=>{a=Math.random()*2*Math.PI;r=Math.floor(Math.random()*4);n++;if(all||r===0)k++};
+const say=t=>{$('qt').textContent=t};
+const mode=m=>{all=m;run++;n=k=0;r=-1;e=0;$('q1').setAttribute('aria-pressed',!m);$('q2').setAttribute('aria-pressed',m);say(m?'四つのどれが出ても受け取ります。とどいた側の向きは、答えに合わせて自然に整います。':'①が出たときだけ、送りたい状態が、そのままとどきます。');draw()};
+$('q1').addEventListener('click',()=>mode(false));$('q2').addEventListener('click',()=>mode(true));
+$('qa').addEventListener('click',()=>{one();const me=++run,q=MK[r];e=0;
+if(r===0)say(`答えは①でした。送りたい状態が、そのままとどいています。`);
+else if(all)say(`答えは${q}で、向きは${F[r][2]}でした。答えに合わせて自然に整い、送りたい状態になります。`);
+else say(`答えは${q}でした。${F[r][2]}の向きです。①を待っているので、もう一回送ります。`);
+draw();if(!all||!r)return;const t0=performance.now(),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm){e=1;draw();return}
+const f=t=>{if(me!==run)return;const x=Math.max(0,Math.min(1,(t-t0-700)/800));e=x*x*(3-2*x);draw();if(x<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+$('qh').addEventListener('click',()=>{run++;for(let i=0;i<100;i++)one();e=1;say(all?'どの答えが出ても、向きが自然に整って、毎回とどきます。':'①だけを待つと、とどくのは、おおよそ4回に1回です。');draw()});
+DR.push(draw);mode(false);
+})();
+const redraw=()=>DR.forEach(f=>f());let rz=0;
+addEventListener('resize',()=>{cancelAnimationFrame(rz);rz=requestAnimationFrame(redraw)});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',redraw);
+new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+document.fonts?.ready.then(redraw);
+}
+</script>
+</body>
+</html>

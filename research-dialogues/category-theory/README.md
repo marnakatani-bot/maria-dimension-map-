@@ -12,6 +12,11 @@
 | [はじまり5　次元を箱にした図](seven-boxes.md)<br>砂時計とSeed of Lifeは、同じ七つの箱の並べ方の違い | [砂時計とSeed of Lifeの模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-seven-boxes.html) |
 | [はじまり6　構造と影](structure-shadow.md)<br>影を集めると、もとの構造がどこまで決まるか | [構造と影の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-structure-shadow.html) |
 | [はじまり7　リーマン予想との六組](riemann-six.md)<br>リーマン予想と意識の次元マッピングで、関係の型がそろう六つの組 | [ゼータの輪の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-riemann-six.html) |
+| [はじまり8　ミクロにもマクロにも限りのない列](endless-row.md)<br>「続く」と「終わる」の組は、内側へも外側へも限りなく並ぶ | [限りのない列の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-endless-row.html) |
+| [はじまり9　対が生まれ、打ち消し合い、一段上がる](pair.md)<br>くくると対ができ、一周すると、もとの場所の一段上に着く | [対の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-pair.html) |
+| [はじまり10　「まだ」という答え](not-yet.md)<br>先への矢印を残すと、「はい」と「いいえ」に「まだ」が加わる | [まだの模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-not-yet.html) |
+| [はじまり11　コピーと対と、二つの正四面体](copy-and-pair.md)<br>くくり方に合えばコピーになり、外れるほど対に近づく | [コピーと対の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-copy-and-pair.html) |
+| [はじまり12　公理系v1（下書き）](axioms-v1.md)<br>三つの公理から、分けた分だけ増える数と、どこを囲っても変わらない関係を導く | [分ける数の模型](https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-axioms-v1.html) |
 
 ## この提案について
 
@@ -19,7 +24,7 @@
 - **研究主体・著者**：中谷まり亜（Maria Nakatani、ORCID [0009-0007-9877-2058](https://orcid.org/0009-0007-9877-2058)）｜観測、理論、採否の判断
 - **AI Research支援**：Claude Opus 5.6｜圏論との対応づけの提案、作図、計算、文章
 - **一次情報**：本文で「著者の観測」「著者の回答」と記した箇所と、リンク先の著者の記録
-- **作成日**：2026年12月24日（2026年12月26日改訂）
+- **作成日**：2026年12月24日（2027年1月2日改訂）
 
 ---
 
@@ -35,6 +40,8 @@
 | A2　差分がゼロになると、三つ目（現象）が現れる | 矢印の合成 |
 | A3　345と789は、6を中心に鏡のように向き合う | 零対象と、向きの反転 |
 | A4　どこを囲うかによって、現れ方が変わる | 図の一部を切り取る操作、まとめる操作 |
+
+四つの候補は、[公理系v1（下書き）](axioms-v1.md)で三つになりました。A3は、A4と著者の観測（2026-12-11）から導けるので、公理から定理に移しています。
 
 ## 七つの次元を、一枚の図で書く
 
@@ -160,18 +167,18 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 | 膜の内部が対称になる理由 | [論文⑩構想v3](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v3-spacetime-emergence-20261213.md) | 両側とも、図の全体の写しになるため |
 | 鏡面から離れると、非対称は少しずつ増えるのか | 論文⑩構想v3 | 図の上では、一段ごとに2ずつ増える |
 | 無の領域が、観測のたびにもう一段ミクロな層として現れることに、対応する知見はあるか | 論文⑩構想v3 | 数学では、リーマン予想の零点が候補になる。零点は限りなく続き、上へ行くほど、平均の間隔が限りなく狭くなる（[リーマン予想との六組](riemann-six.md)） |
-| 345と789は、まとまりで囲うか、一つずつ囲うか | [論文構想v2](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v2-two-papers-20261212.md) | どちらで囲っても、鏡面は保たれる |
+| 345と789は、まとまりで囲うか、一つずつ囲うか | [論文構想v2](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/paper-plan-v2-two-papers-20261212.md) | どちらで囲っても、正反対に向き合う関係は変わらない。どこを囲っても変わらない関係は、一致と正反対の二つだけになる（[公理系v1](axioms-v1.md)の定理3） |
 | 砂時計とSeed of Lifeを結ぶ写像・保存関係・反転規則 | [RS022の記録](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/RS022_%E2%91%A2_369%E3%81%AE%E5%B9%BE%E4%BD%95%E5%AD%A6%E3%81%A8%E8%A6%B3%E6%B8%AC%E7%9B%AE%E7%9A%84%E3%81%AB%E3%82%88%E3%82%8B%E4%B8%AD%E5%BF%83%E3%81%AE%E9%81%B8%E6%8A%9E.md)、RS032 | 写像は、つながった矢印を一本にまとめ、9次元を通って帰る道を加えてから、向きを外す写し方。保たれるのは、七つの次元と、大きく重なる円の12組。順番を反転させて動かないのは6次元だけ（[次元を箱にした図](seven-boxes.md)） |
 | 「同じ構造」の判定基準 | [RS031](https://marnakatani.substack.com/p/airesearch-sketch-031) | 圏同値。箱の対応、矢印の過不足、つなぎ方、重なるところの食い違い、の順に確かめる（[構造と影](structure-shadow.md)） |
-| 対称な二つには、境界となるもうひとつが必ず要るか | [2026-12-13のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)の14節 | 無のある図では必ず成り立つ。どんな対称の操作をしても、無の箱は動かない |
+| 対称な二つには、境界となるもうひとつが必ず要るか | [2026-12-13のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/inspiration/2026-12-13_hourglass-seed-of-life-time.md)の14節 | 無のある図では必ず成り立つ。どんな対称の操作をしても、無の箱は動かない。一列に並んだものを裏返す対称でも、動かないところがいつも一つだけある（[限りのない列](endless-row.md)） |
 | リーマン予想との六組の対応は、つながり方まで保たれるか | [RS026](https://marnakatani.substack.com/p/research-sketch-026) | 三組（鏡と対称軸、軸の追加、不規則さと波の重なり）は保たれる。二組は、数学・物理の側の相手を替えると保たれる。構造と影は、影のもとになる構造がわかっていない。零点の相手は、著者の記録にある0ポイント（[リーマン予想との六組](riemann-six.md)） |
 | 「THE ONE」と個別の境界を、同時に表す図が描けるか | [次元の膜理論](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/02_%E6%A7%8B%E9%80%A0%E5%8E%9F%E7%90%86/%E6%AC%A1%E5%85%83%E3%81%AE%E8%86%9C%E7%90%86%E8%AB%96_%E6%83%85%E5%A0%B1%E5%B7%AE%E7%95%B0%E3%81%A8%E9%81%B8%E6%8A%9E%E7%9A%84%E9%80%81%E5%8F%97%E4%BF%A1%E4%BB%AE%E8%AA%AC.md) | 描ける。七つの円に分けた図を膜の矢印でつなぐと、分ける前の図と同じ構造に戻る |
 | 6次元のゼロは、何もない0か、両極の差分が成立しない0か | [2026-08-30のメモ](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/05_%E5%A4%89%E5%AE%B9%E3%83%97%E3%83%AD%E3%82%BB%E3%82%B9/%E5%B7%AE%E5%88%86%E3%81%AE%E5%87%9D%E7%B8%AE%E3%81%A8%E3%82%BC%E3%83%AD%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88_6%E6%AC%A1%E5%85%83%E3%81%AE%E5%AE%8C%E5%85%A8%E7%84%A1.md) | 引きで見ると同じ0。寄りで見ると分かれ、著者の記録に合うのは、行き来が釣り合った0 |
-| 回帰・周期・螺旋を、どう見分けるか | [回帰錯視仮説](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/03_%E5%8B%95%E4%BD%9C%E5%8E%9F%E7%90%86/%E5%9B%9E%E5%B8%B0%E9%8C%AF%E8%A6%96%E4%BB%AE%E8%AA%AC_%E5%B1%80%E6%89%80%E7%9B%B4%E7%B7%9A%E3%83%BB%E5%A4%A7%E5%9F%9F%E5%BE%AA%E7%92%B0%E3%83%BB%E8%9E%BA%E6%97%8B%E8%BB%8C%E9%81%93%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E6%83%85%E5%A0%B1%E9%81%8B%E5%8B%95.md) | 差し引きの値を見る。行って戻れば0、一周して戻れば0にならない。何周めかを消すと、螺旋は輪に見える（[次元を箱にした図](seven-boxes.md)） |
+| 回帰・周期・螺旋を、どう見分けるか | [回帰錯視仮説](https://github.com/marnakatani-bot/maria-memo/blob/main/theory/03_%E5%8B%95%E4%BD%9C%E5%8E%9F%E7%90%86/%E5%9B%9E%E5%B8%B0%E9%8C%AF%E8%A6%96%E4%BB%AE%E8%AA%AC_%E5%B1%80%E6%89%80%E7%9B%B4%E7%B7%9A%E3%83%BB%E5%A4%A7%E5%9F%9F%E5%BE%AA%E7%92%B0%E3%83%BB%E8%9E%BA%E6%97%8B%E8%BB%8C%E9%81%93%E3%81%A8%E3%81%97%E3%81%A6%E3%81%AE%E6%83%85%E5%A0%B1%E9%81%8B%E5%8B%95.md) | 差し引きの値を見る。行って戻れば0、一周して戻れば0にならない。何周めかを消すと、螺旋は輪に見える（[次元を箱にした図](seven-boxes.md)）。線を帯にして描くと、一周ぶんがねじれとして残る（[対](pair.md)） |
 
 ## 進める順番
 
-五つとも、研究メモになりました。箱、矢印、いまの決め方は「いま」の図にあり、ほかのメモもこれを使っています。
+はじめに立てた五つは、どれも研究メモになりました。箱、矢印、いまの決め方は「いま」の図にあり、ほかのメモもこれを使っています。
 
 1. **[「いま」の図](now.md)（3〜8次元）**：合成と余米田の補題を、「圏論のはじまり」の続きとして書いた。RS032に残る未接続の点にも、ここで答えている。
 2. **[無と鏡面](void-mirror.md)（6次元）**：無を、箱が一つもない図として書いた。無から揺らぎが生じるところは、[揺らぎと問い](question.md)に分けている。
@@ -179,7 +186,15 @@ C/0が無へ入る側の眺め、0/Cが無から出る側の眺め、まんな�
 4. **[構造と影](structure-shadow.md)（9次元）**：どんな並びも一つの等辺の構造の影になること、影の全部から本物か鏡像かまで絞れること、影と影の間がわかると構造が一つに決まることを書いた。「同じ」の判定の手順も、ここに置いている。
 5. **[リーマン予想との六組](riemann-six.md)**：判定の手順を六組にあてはめた。七つの次元の置き場所が三つの条件で一通りに決まること、零点の相手が0ポイントであること、零点の高さが、相反するものの大きな組から細かい組へという順番に合うことを書いた。
 
-次は、この手順を翻訳や伝達の記録にあてはめます。
+そのあとは、公理を置いて、必ず出てくる定理を調べる段階に移りました。
+
+- **[はじまり8　ミクロにもマクロにも限りのない列](endless-row.md)**：「全てにおいて細かい」という著者の観測から、続くものを小さい順に並べた列の並び方が、一通りに決まることを書いた。
+- **[はじまり9　対](pair.md)**：くくると対ができ、打ち消し合いながら一周すると、もとの場所の一段上に着くことを書いた。二つの差分が消えると、もとの状態へ戻る道も消える。逆に、戻る道が消えた世界から考えはじめても、差分が消えるところに行き着く。
+- **[はじまり10　「まだ」という答え](not-yet.md)**：先への矢印を残して答えると、「はい」と「いいえ」に「まだ」が加わることを書いた。桜が咲く条件を一枚の地図に描くと、「まだ」は、その地図を歩いている途中の人の言葉になる。
+- **[はじまり11　コピーと対](copy-and-pair.md)**：「写す」という一つの操作から、コピーと対の両方が出てくることを計算した。くくり方に合うものはコピーになり、外れるものほど対に近づく。二つの粒のあいだにつくれる関係を全部並べると、正四面体の形になる。
+- **[はじまり12　公理系v1（下書き）](axioms-v1.md)**：公理を四つから三つに減らし、分けた分だけ裏返しの数が増えることと、どこを囲っても変わらない関係が一致と正反対の二つであることを導いた。
+
+次は、公理系v1に、「ついたあと」と「つく前」の途中の見え方を、コピーと対の計算を使って加えます。「同じ」の判定の手順を、翻訳や伝達の記録にあてはめる仕事も残っています。
 
 [圏論絵本](https://github.com/marnakatani-bot/maria-memo/blob/main/projects/ai-joint-projects.md#-%E5%9C%8F%E8%AB%96%E7%B5%B5%E6%9C%AC)は、図2の上の四段を最初の見開きに置くと、数式を使わずに8次元まで進めます。情報密度の濃淡と勾配、相転移、現象化のタイムラグは量の変化を扱うので、微分方程式や統計のほうが合います。369の辺の長さと多面体の列は、幾何学で書くのが近道です。
 

@@ -30,6 +30,11 @@
   {"path":"research-dialogues/category-theory/seven-boxes.html","label":"次元を箱にした図｜圏論のはじまり5（研究中）","group":"研究対話","source":"research-dialogues/category-theory/seven-boxes.md"},
   {"path":"research-dialogues/category-theory/structure-shadow.html","label":"構造と影｜圏論のはじまり6（研究中）","group":"研究対話","source":"research-dialogues/category-theory/structure-shadow.md"},
   {"path":"research-dialogues/category-theory/riemann-six.html","label":"リーマン予想との六組｜圏論のはじまり7（研究中）","group":"研究対話","source":"research-dialogues/category-theory/riemann-six.md"},
+  {"path":"research-dialogues/category-theory/endless-row.html","label":"ミクロにもマクロにも限りのない列｜圏論のはじまり8（研究中）","group":"研究対話","source":"research-dialogues/category-theory/endless-row.md"},
+  {"path":"research-dialogues/category-theory/pair.html","label":"対が生まれ、打ち消し合い、一段上がる｜圏論のはじまり9（研究中）","group":"研究対話","source":"research-dialogues/category-theory/pair.md"},
+  {"path":"research-dialogues/category-theory/not-yet.html","label":"「まだ」という答え｜圏論のはじまり10（研究中）","group":"研究対話","source":"research-dialogues/category-theory/not-yet.md"},
+  {"path":"research-dialogues/category-theory/copy-and-pair.html","label":"コピーと対と、二つの正四面体｜圏論のはじまり11（研究中）","group":"研究対話","source":"research-dialogues/category-theory/copy-and-pair.md"},
+  {"path":"research-dialogues/category-theory/axioms-v1.html","label":"公理系v1（下書き）｜くくると対ができ、分けた分だけ数が増える｜圏論のはじまり12（研究中）","group":"研究対話","source":"research-dialogues/category-theory/axioms-v1.md"},
   {"path":"papers/paper3/paper3-v1.0.1.html","label":"論文③ v1.0.1・公開原稿","group":"公開論文","source":"papers/paper3/paper3-v1.0.1.md"},
   {"path":"papers/paper3/paper3-v1.0.1.pdf","label":"論文③ v1.0.1・PDF","group":"公開論文"},
   {"path":"papers/paper4/paper4-v1.0.4.pdf","label":"論文④ v1.0.4・PDF","group":"公開論文"},
@@ -42,5 +47,10 @@
   {"path":"research-dialogues/category-theory/model-void-mirror.html","label":"無と鏡面の模型｜無を空っぽの図で確かめる（圏論のはじまり3・4）","group":"公開実装"},
   {"path":"research-dialogues/category-theory/model-seven-boxes.html","label":"砂時計とSeed of Lifeの模型｜一周して3次元に帰る（圏論のはじまり5）","group":"公開実装"},
   {"path":"research-dialogues/category-theory/model-structure-shadow.html","label":"構造と影の模型｜影と、影の間から構造が決まる（圏論のはじまり6）","group":"公開実装"},
-  {"path":"research-dialogues/category-theory/model-riemann-six.html","label":"ゼータの輪の模型｜0を通る輪と、波で見分ける素数（圏論のはじまり7）","group":"公開実装"}
+  {"path":"research-dialogues/category-theory/model-riemann-six.html","label":"ゼータの輪の模型｜0を通る輪と、波で見分ける素数（圏論のはじまり7）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-endless-row.html","label":"限りのない列の模型｜どこを広げても、同じ並び方（圏論のはじまり8）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-pair.html","label":"対の模型｜一周すると、一段上に着く螺旋階段（圏論のはじまり9）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-not-yet.html","label":"まだの模型｜「はい」と「いいえ」に加わる答え（圏論のはじまり10）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-copy-and-pair.html","label":"コピーと対の模型｜写すと、コピーから対へ近づく（圏論のはじまり11）","group":"公開実装"},
+  {"path":"research-dialogues/category-theory/model-axioms-v1.html","label":"分ける数の模型｜分けても、両端とまん中が残る（圏論のはじまり12）","group":"公開実装"}
 ]

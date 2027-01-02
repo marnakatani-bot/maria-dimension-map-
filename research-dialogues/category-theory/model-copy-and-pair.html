@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>コピーと対の模型｜意識の次元マッピング｜中谷まり亜</title>
+<meta name="author" content="中谷まり亜（Maria Nakatani）">
+<link rel="canonical" href="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-copy-and-pair.html">
+<meta name="description" content="意識の次元マッピングの圏論化のための動く模型。「写す」という一つの操作が、くくり方と合うとコピーになり、合わないと対になる様子を、つまみで動かせる。つくれる二つの全部が正四面体に、鏡に映した側を重ねると星型八面体になる立体を回して見られる。対をまとめて写したときの取り違えと、写しを増やしたときの似かたも確かめる。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="コピーと対の模型｜意識の次元マッピング｜中谷まり亜">
+<meta property="og:description" content="「写す」という一つの操作が、くくり方に合うとコピーになり、外れるほど対に近づく。つくれる関係の全部が入る正四面体と、その鏡像を重ねた星型八面体を、回して確かめる模型。">
+<meta property="og:url" content="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-copy-and-pair.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://marnakatani-bot.github.io/maria-dimension-map-/images/og-seed-of-life.jpg">
+<meta property="og:image:alt" content="Seed of Lifeの図形｜意識の次元マッピング">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10111d);--ink:light-dark(#22232b,#f1eff9);--sub:light-dark(#54555f,#b9b7cc);--line:light-dark(#dcdce5,#36374f);--soft:light-dark(#f6f4fb,#171829);--gr:light-dark(#ece9f4,#24253c);--dot:light-dark(#8d8e9c,#7f82a0);
+--k1:light-dark(#6f66d6,#a7a0ff);--k2:light-dark(#218f8c,#5fd0cb);--k3:light-dark(#b87413,#f2b958);--k4:light-dark(#c4506b,#ff97ab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.2;margin:0 0 8px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:20px;line-height:1.4;margin:0 0 6px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+p{margin:0;text-wrap:pretty;word-break:auto-phrase}
+.w{max-width:1120px;margin:auto;padding-inline:max(4vw,16px)}
+button{font-family:inherit;font-size:15px;font-weight:500;line-height:1.3;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;min-height:44px;min-width:44px;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:2px}
+header{padding-block:clamp(20px,3vw,34px) 0}
+header p,section>p{max-width:46em}
+header p{color:var(--sub)}
+section{padding-block:clamp(28px,4vw,48px) 0}
+.g{display:grid;gap:16px 44px;margin-top:16px;align-items:center}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.pic{display:block;width:100%;height:clamp(330px,42vw,430px);border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+svg.pic{padding:10px 14px}.pic.tall{height:clamp(400px,42vw,440px)}svg [role=button]:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:0;border-radius:8px}
+.cap{display:block;margin:0 0 6px;font-size:15px;font-weight:500}
+input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var(--ink);touch-action:pan-y}
+.end{display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin:0 0 12px}
+.num{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;color:var(--sub);margin:14px 0 8px;font-variant-numeric:tabular-nums}
+.num b{color:var(--ink);font-weight:700}
+.say{min-height:5.4em;font-size:17px}
+.big{font-size:30px;font-weight:700;line-height:1.3;font-variant-numeric:tabular-nums}
+.bar{height:14px;border-radius:7px;background:var(--gr);overflow:hidden;margin:8px 0 12px}.bar i{display:block;height:100%;width:0;background:var(--k1)}
+#set{padding-bottom:clamp(30px,4vw,50px)}
+footer{background:var(--soft);padding-block:20px;font-size:14px;color:var(--sub);line-height:1.7}
+@media(min-width:900px){.g{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="w">
+<h1>コピーと対の模型</h1>
+<p>「写す」という一つの操作から、コピーと対の両方が出てきます。どちらになるかを、動かして確かめられます。</p>
+</header>
+<main>
+<section id="s1" class="w">
+<h2>くくり方とずれるほど、コピーは対に近づく</h2>
+<p>写してできた二つを、上下・左右・前後の三つの向きで調べ、答えが同じか反対かを見比べます。立体の中の赤い点が、その結果です。くくり方は「上下」で、もとの矢印をそこからずらしていきます。</p>
+<div class="g">
+<svg id="sd" class="pic" role="img" tabindex="0" aria-label="正四面体と、いまの二つの位置" style="touch-action:pan-y;cursor:grab"></svg>
+<div>
+<svg id="pn" role="img" aria-label="もとと、写した二つ" style="display:block;width:100%;height:236px"></svg>
+<label class="cap" for="th" style="margin-top:12px">くくり方とのズレ <b id="to">0度</b></label>
+<input type="range" id="th" min="0" max="90" step="1" value="0">
+<div class="row" role="group" aria-label="操作" style="margin-top:6px"><button id="mi" aria-pressed="false">鏡に映した側を重ねる</button><button id="sp">回転を止める</button></div>
+</div>
+</div>
+<p class="say" id="ct" aria-live="polite" aria-atomic="true" style="margin-top:14px"></p>
+</section>
+<section id="s2" class="w">
+<h2>何でも写せたら、だれとだれが対なのかが決まらない</h2>
+<p>どんなものでも同じやり方で写せる「万能のコピー」があるとして、対をまとめて写してみます。黒い点がもと、白い点が写しです。</p>
+<div class="g">
+<svg id="vl" class="pic" role="img" aria-label="対を写した図" style="height:300px"></svg>
+<div>
+<div class="row" role="group" aria-label="写す手順"><button id="v0" aria-pressed="true">対を一つ置く</button><button id="v1" aria-pressed="false">まとめて写す</button><button id="v2" aria-pressed="false">わたしと写しを入れ替える</button></div>
+<p class="say" id="vt" aria-live="polite" aria-atomic="true" style="margin-top:14px"></p>
+</div>
+</div>
+</section>
+<section id="set" class="w">
+<h2>写しを増やすほど、一つ一つは似なくなる</h2>
+<p>どんな向きの粒でも公平に写す装置を、いちばんうまくつくったときの計算です。一つの粒から、いくつの写しをつくるかを選びます。</p>
+<div class="g">
+<svg id="cl" class="pic" role="img" aria-label="写しの似かた" style="height:300px"></svg>
+<div>
+<label class="cap" for="nm">写しの数 <b id="no">2個</b></label>
+<input type="range" id="nm" min="1" max="24" step="1" value="2">
+<p class="num" style="margin-top:10px"><span>もとの向きで調べて、もとと同じ答えになる割合 <b class="big" id="fv">83％</b></span></p>
+<p class="say" id="ft" aria-live="polite" aria-atomic="true"></p>
+</div>
+</div>
+</section>
+</main>
+<footer><div class="w">計算は量子の粒（電子や光の粒）のものです。意識の次元マッピングの粒や対に重ねる読み方は、Claudeの案です。観測・理論：中谷まり亜。計算・作図・文章：Claude Opus 5.6（2027年1月2日）。くわしい説明は<a href="copy-and-pair.html" style="color:inherit">コピーと対と、二つの正四面体｜圏論のはじまり11</a>にあります。<a href="../../" style="color:inherit">公式HUBへ</a></div></footer>
+<script>
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',INK='var(--ink)',SUB='var(--sub)',A='var(--k3)',B='light-dark(#2f7fd6,#7db6ff)',P='var(--k4)';
+const el=(p,n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return p.appendChild(e)};
+const cube=[];for(const x of[-1,1])for(const y of[-1,1])for(const z of[-1,1])cube.push([x,y,z]);
+const our=cube.filter(v=>v[0]*v[1]*v[2]<0),mir=cube.filter(v=>v[0]*v[1]*v[2]>0),oct=[[1,0,0],[0,1,0],[-1,0,0],[0,-1,0],[0,0,1],[0,0,-1]];
+const pairs=(V,f)=>V.flatMap((p,i)=>V.slice(i+1).filter(q=>f(p,q)).map(q=>[p,q])),d2=(p,q)=>p.reduce((s,c,i)=>s+(c-q[i])**2,0);
+const still=document.documentElement.hasAttribute('data-reduce-motion')||matchMedia('(prefers-reduced-motion: reduce)').matches;
+let a=.55,b=.3,spin=!still,M=false,th=0,drag=null,last=0;
+function solid(){
+const s=$('sd'),W=Math.max(280,(s.clientWidth||348)-28),H=Math.max(300,(s.clientHeight||350)-20),S=Math.min(W,H)*.255;s.setAttribute('viewBox','0 0 '+W+' '+H);s.replaceChildren();
+const pr=v=>{const X=v[0]*Math.cos(a)-v[1]*Math.sin(a),Y=v[0]*Math.sin(a)+v[1]*Math.cos(a),d=Y*Math.cos(b)-v[2]*Math.sin(b),u=v[2]*Math.cos(b)+Y*Math.sin(b),f=7/(7+d);return[W/2+X*S*f,H/2-u*S*f,d]};
+const L=(p,q,c,w,o,da)=>{const m=pr(p),n=pr(q);el(s,'line',{x1:m[0],y1:m[1],x2:n[0],y2:n[1],stroke:c,'stroke-width':w,'stroke-opacity':o*(.72-.2*(m[2]+n[2])/2),'stroke-dasharray':da||'none','stroke-linecap':'round'})};
+const F=(t,c,o)=>el(s,'polygon',{points:t.map(v=>pr(v).slice(0,2).join()).join(' '),fill:c,'fill-opacity':o});
+const T=(v,t,c)=>{const q=pr(v),r=q[0]>W/2;el(s,'text',{x:Math.max(4,Math.min(W-4,q[0]+(r?10:-10))),y:Math.min(H-6,q[1]+(q[1]>H/2?20:-11)),'text-anchor':q[0]>W-90?'end':q[0]<90?'start':r?'start':'end',fill:c,'font-size':15,'font-weight':500,stroke:'var(--soft)','stroke-width':4,'paint-order':'stroke'},t)};
+pairs(cube,(p,q)=>d2(p,q)===4).forEach(e=>L(e[0],e[1],'#878787',1,.8));
+our.forEach((_,i)=>F(our.filter((_,j)=>j!==i),A,.09));
+if(M){mir.forEach((_,i)=>F(mir.filter((_,j)=>j!==i),B,.07));
+for(const x of[0,2])for(const y of[1,3])for(const z of[4,5])F([oct[x],oct[y],oct[z]],INK,.07);
+pairs(oct,(p,q)=>d2(p,q)===2).forEach(e=>L(e[0],e[1],INK,1.1,.9));pairs(mir,()=>1).forEach(e=>L(e[0],e[1],B,2,1))}
+pairs(our,()=>1).forEach(e=>L(e[0],e[1],A,2.4,1.15));
+const k=Math.sin(th*Math.PI/180),at=[k,-k,1],q=pr(at),o=pr([0,0,1]),sm=pr([1,1,1]),op=pr([-1,-1,-1]);
+el(s,'line',{x1:o[0],y1:o[1],x2:q[0],y2:q[1],stroke:P,'stroke-width':4,'stroke-linecap':'round'});
+el(s,'circle',{cx:sm[0],cy:sm[1],r:6,fill:'var(--soft)',stroke:B,'stroke-width':2});el(s,'circle',{cx:op[0],cy:op[1],r:5,fill:A});
+T([1,1,1],'三つとも同じ',INK);T([-1,-1,-1],'三つとも反対',INK);
+el(s,'circle',{cx:q[0],cy:q[1],r:8,fill:P,stroke:'var(--soft)','stroke-width':2});
+}
+function panel(){
+const s=$('pn'),W=s.clientWidth||280,t=th*Math.PI/180,c=Math.cos(t),k=Math.sin(t),c1=W-118,c2=W-36;s.setAttribute('viewBox','0 0 '+W+' 236');s.replaceChildren();
+const disc=(x,ang,len,fog)=>{el(s,'circle',{cx:x,cy:44,r:30,fill:P,'fill-opacity':fog,stroke:SUB,'stroke-width':1.2});el(s,'line',{x1:x,y1:10,x2:x,y2:78,stroke:SUB,'stroke-width':1,'stroke-dasharray':'2 4'});
+const X=x+Math.sin(ang)*len*25,Y=44-Math.cos(ang)*len*25;if(len>.04){el(s,'line',{x1:x,y1:44,x2:X,y2:Y,stroke:P,'stroke-width':3.4,'stroke-linecap':'round'});el(s,'circle',{cx:X,cy:Y,r:4.6,fill:P})}};
+el(s,'line',{x1:c1+30,y1:44,x2:c2-30,y2:44,stroke:P,'stroke-width':1+8*k,'stroke-opacity':k});
+disc(36,t,1,0);disc(c1,0,c,.28*k);disc(c2,0,c,.28*k);
+el(s,'path',{d:'M78 44H'+(c1-44)+'m-7 -5l7 5l-7 5',fill:'none',stroke:SUB,'stroke-width':1.4});
+const X=(x,y,v,an,f,z)=>el(s,'text',{x,y,'text-anchor':an||'middle',fill:f||INK,'font-size':z||13},v);
+X((78+c1-44)/2,34,'写す');X(36,94,'もと');X((c1+c2)/2,94,'写した二つ');
+const x0=54,x1=W-16,xm=(x0+x1)/2;X(x0-6,126,'いつも反対','start',SUB,12);X(xm,126,'半々','middle',SUB,12);X(x1+8,126,'いつも同じ','end',SUB,12);
+[['上下',1],['左右',k],['前後',-k]].forEach((r,i)=>{const y=150+i*32;X(2,y+5,r[0],'start',INK,14);el(s,'line',{x1:x0,y1:y,x2:x1,y2:y,stroke:'var(--dot)','stroke-width':1.2});el(s,'line',{x1:xm,y1:y-5,x2:xm,y2:y+5,stroke:'var(--dot)','stroke-width':1.2});el(s,'circle',{cx:xm+(x1-xm)*r[1],cy:y,r:8,fill:P})});
+}
+function say(){
+$('to').textContent=th+'度';
+const m=th<1?'コピーです。もとの矢印は、くくり方の向きとぴったり合っています。写した二つの答えは、上下ではいつも同じ、左右と前後では、同じと反対が半々です。':th>89?'対になりました。もとは、上下で調べると答えが半々の、均一な向きです。写した二つの答えは、上下と左右ではいつも同じ、前後だけがいつも反対で、鏡に映した姿と同じ関係です。':'コピーから対へ移る途中です。左右は「いつも同じ」へ、前後は「いつも反対」へ寄っていきます。一つ一つの矢印が短くなるぶんだけ、二つのつながりは強くなります。';
+$('ct').textContent=m+(M?'青い正四面体は、前後を鏡に映すと現れます。「三つとも同じ」の角があるのは、この青い側だけです。二つが重なるまん中の正八面体には、つながりのない二つが入ります。':'');
+$('pn').setAttribute('aria-label','二つを調べた答え。上下はいつも同じ、左右の同じ寄りは'+Math.round(Math.sin(th*Math.PI/180)*100)+'％、前後の反対寄りも同じ割合');
+}
+const all=()=>{solid();panel();say()};
+$('th').addEventListener('input',e=>{th=+e.target.value;all()});
+$('mi').addEventListener('click',()=>{M=!M;$('mi').setAttribute('aria-pressed',M);all()});
+const lab=()=>$('sp').textContent=spin?'回転を止める':'回す';$('sp').addEventListener('click',()=>{spin=!spin;lab()});lab();
+const sd=$('sd');sd.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];sd.setPointerCapture(e.pointerId)});
+sd.addEventListener('pointermove',e=>{if(!drag)return;a+=(e.clientX-drag[0])*.01;b=Math.max(-1.2,Math.min(1.2,b+(e.clientY-drag[1])*.008));drag=[e.clientX,e.clientY];solid()});
+['pointerup','pointercancel'].forEach(n=>sd.addEventListener(n,()=>drag=null));
+sd.addEventListener('keydown',e=>{const k={ArrowLeft:-.15,ArrowRight:.15}[e.key];if(k){a+=k;e.preventDefault();solid()}});
+window.addEventListener('resize',all);all();
+(function step(t){if(spin&&!drag&&t-last>33){a+=Math.min(t-last,100)*.00035;last=t;solid()}else if(!spin||drag)last=t;requestAnimationFrame(step)})(0);
+})();
+
+</script>
+<script>
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',K='var(--k4)',T='var(--k3)',INK='var(--ink)',SUB='var(--sub)';
+const el=(p,n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return p.appendChild(e)};
+let st=0;
+const say=['わたしと相手が、一つの対になっています。','対が二組になりました。わたしの写しは、わたしとそっくり同じなので、入れ替えても同じはずです。','入れ替えると、わたしの相手は「相手の写し」になりました。写す前と同じだと言うしかないので、だれとだれが対なのかが決まらなくなります。式で追うと、白を黒にする操作も、裏返す操作も、置いたままにするのと同じになり、違いが消えます。'];
+function valley(){
+const s=$('vl'),W=Math.max(300,s.clientWidth-28),H=276;s.setAttribute('viewBox','0 0 '+W+' '+H);s.replaceChildren();
+const gap=Math.min(110,(W-80)/3),x=i=>W/2+(i-1.5)*gap,y=88,U=(a,b,h,c)=>el(s,'path',{d:`M${x(a)} ${y}C${x(a)} ${y+h*1.33} ${x(b)} ${y+h*1.33} ${x(b)} ${y}`,fill:'none',stroke:c,'stroke-width':4,'stroke-linecap':'round'});
+if(st===0)U(0,1,90,K);if(st===1){U(0,1,90,K);U(2,3,90,T)}if(st===2){U(0,3,160,K);U(1,2,66,T)}
+[['わたし','',0],['相手','',0],['わたしの','写し',1],['相手の','写し',1]].forEach((n,i)=>{if(st===0&&i>1)return;el(s,'circle',{cx:x(i),cy:y,r:9,fill:n[2]?'var(--soft)':INK,stroke:INK,'stroke-width':2.4});
+const two=n[1]!=='';el(s,'text',{x:x(i),y:two?40:58,'text-anchor':'middle',fill:INK,'font-size':15},n[0]);if(two)el(s,'text',{x:x(i),y:60,'text-anchor':'middle',fill:INK,'font-size':15},n[1])});
+$('vt').textContent=say[st];[0,1,2].forEach(i=>$('v'+i).setAttribute('aria-pressed',i===st));
+}
+[0,1,2].forEach(i=>$('v'+i).addEventListener('click',()=>{st=i;valley()}));
+let m=2;
+function clones(){
+const s=$('cl'),W=Math.max(300,s.clientWidth-28),H=276,f=(2*m+1)/(3*m),len=2*f-1;s.setAttribute('viewBox','0 0 '+W+' '+H);s.replaceChildren();
+const cols=Math.min(m,m<=6?3:m<=12?4:6),rows=Math.ceil(m/cols),ax=W*.24,w=(W-ax-20)/cols,h=(H-20)/rows,r=Math.min(40,w*.4,h*.4);
+const d=(x,y,r,L,f)=>{el(s,'circle',{cx:x,cy:y,r,fill:K,'fill-opacity':f,stroke:SUB,'stroke-width':1.3});const X=x+Math.sin(.7)*r*.84*L,Y=y-Math.cos(.7)*r*.84*L;el(s,'line',{x1:x,y1:y,x2:X,y2:Y,stroke:K,'stroke-width':Math.max(2,r*.11),'stroke-linecap':'round'});el(s,'circle',{cx:X,cy:Y,r:Math.max(2.4,r*.15),fill:K})};
+d(ax*.42,H/2,Math.min(40,ax*.36),1,0);el(s,'text',{x:ax*.42,y:H/2+62,'text-anchor':'middle',fill:INK,'font-size':15},'もと');
+for(let i=0;i<m;i++)d(ax+20+w*(i%cols+.5),10+h*(Math.floor(i/cols)+.5),r,len,.28*(1-len));
+$('no').textContent=m+'個';$('fv').textContent=Math.round(f*100)+'％';
+$('ft').textContent=m===1?'一つのままなら、写しはつくっていないので、もとと同じです。':'矢印が短いほど、もとの向きがぼやけています。写しを限りなく増やすと、割合は3分の2（約67％）に近づきます。これは、くくって読んだ答えを、そのまま配るやり方と同じ値です。';
+}
+$('nm').addEventListener('input',e=>{m=+e.target.value;clones()});
+const all=()=>{valley();clones()};window.addEventListener('resize',all);all();
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i);addEventListener('input',()=>h?.snapshot(()=>({th:$('th').value,nm:$('nm').value})));h?.ready?.(d=>{for(const k of['th','nm'])if(d?.[k]!=null){$(k).value=d[k];$(k).dispatchEvent(new Event('input',{bubbles:true}))}})</script>
+</body>
+</html>

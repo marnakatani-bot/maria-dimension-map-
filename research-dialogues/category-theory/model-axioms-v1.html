@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分ける数の模型｜意識の次元マッピング｜中谷まり亜</title>
+<meta name="author" content="中谷まり亜（Maria Nakatani）">
+<link rel="canonical" href="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-axioms-v1.html">
+<meta name="description" content="意識の次元マッピングの公理系v1のための動く模型。もともと一つの情報をいくつに分けるかを0から4まで変えると、見え方の数は1、2、4、8、16と増え、両端とまん中だけはどの分け方でも残る。くくり方を変えても成り立つ関係が、一致と正反対の二つだけであることも確かめられる。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="分ける数の模型｜意識の次元マッピング｜中谷まり亜">
+<meta property="og:description" content="もともと一つの情報を、いくつに分けて見るか。分けた分だけ見え方の数が増え、両端とまん中だけは、どの分け方でも残る。分ける数とくくり方を変えて確かめる模型。">
+<meta property="og:url" content="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-axioms-v1.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://marnakatani-bot.github.io/maria-dimension-map-/images/og-seed-of-life.jpg">
+<meta property="og:image:alt" content="Seed of Lifeの図形｜意識の次元マッピング">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10111d);--ink:light-dark(#22232b,#f1eff9);--sub:light-dark(#54555f,#b9b7cc);--line:light-dark(#dcdce5,#36374f);--soft:light-dark(#f6f4fb,#171829);--gr:light-dark(#ece9f4,#24253c);--dot:light-dark(#8d8e9c,#7f82a0);
+--k1:light-dark(#6f66d6,#a7a0ff);--k2:light-dark(#218f8c,#5fd0cb);--k3:light-dark(#b87413,#f2b958);--k4:light-dark(#c4506b,#ff97ab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.2;margin:0 0 8px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:20px;line-height:1.4;margin:0 0 6px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+p{margin:0;text-wrap:pretty;word-break:auto-phrase}
+.w{max-width:1120px;margin:auto;padding-inline:max(4vw,16px)}
+button{font-family:inherit;font-size:15px;font-weight:500;line-height:1.3;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;min-height:44px;min-width:44px;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:2px}
+header{padding-block:clamp(20px,3vw,34px) 0}
+header p,section>p{max-width:46em}
+header p{color:var(--sub)}
+section{padding-block:clamp(28px,4vw,48px) 0}
+.g{display:grid;gap:16px 44px;margin-top:16px;align-items:center}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.pic{display:block;width:100%;height:clamp(330px,42vw,430px);border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+svg.pic{padding:10px 14px}.pic.tall{height:clamp(400px,42vw,440px)}svg [role=button]:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:0;border-radius:8px}
+.cap{display:block;margin:0 0 6px;font-size:15px;font-weight:500}
+input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var(--ink);touch-action:pan-y}
+.end{display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin:0 0 12px}
+.num{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;color:var(--sub);margin:14px 0 8px;font-variant-numeric:tabular-nums}
+.num b{color:var(--ink);font-weight:700}
+.say{min-height:5.4em;font-size:17px}
+.big{font-size:30px;font-weight:700;line-height:1.3;font-variant-numeric:tabular-nums}
+.bar{height:14px;border-radius:7px;background:var(--gr);overflow:hidden;margin:8px 0 12px}.bar i{display:block;height:100%;width:0;background:var(--k1)}
+#set{padding-bottom:clamp(30px,4vw,50px)}
+footer{background:var(--soft);padding-block:20px;font-size:14px;color:var(--sub);line-height:1.7}
+@media(min-width:900px){.g{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="w">
+<h1>分ける数の模型</h1>
+<p>もともと一つの情報を、いくつに分けて見るか。分ける数とくくり方を変えながら、増えるものと、残るものを確かめられます。</p>
+</header>
+<main>
+<section id="s1" class="w">
+<h2>分けた分だけ数が増え、両端とまん中が残る</h2>
+<p>角の一つ一つが、見え方の一通りを表します。左の端は全部がついたあと、右の端は全部がつく前です。「目の例で見る」に切り替えると、錐体（色を受け取る細胞）の種類が違う目で、同じ図を見られます。</p>
+<div class="row" role="group" aria-label="見るもの" style="margin-top:12px"><button id="ma" aria-pressed="true">名前・意味・形で見る</button><button id="mb" aria-pressed="false">目の例で見る</button></div>
+<label class="cap" for="nn" style="margin-top:12px">分ける数 <b id="no">三つ</b></label>
+<input type="range" id="nn" min="0" max="4" step="1" value="3">
+<div class="g" style="margin-top:12px">
+<svg id="cu" class="pic" role="group" aria-label="分けた組み合わせを角に並べた立体" style="height:346px"></svg>
+<div>
+<table style="width:100%;border-collapse:collapse" aria-live="polite"><tbody id="it"></tbody></table>
+<div style="display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);margin-top:8px;padding-top:8px"><span style="color:var(--sub)">組み合わせ</span><span id="co" style="font-weight:500;text-align:right"></span></div>
+<div class="row" style="margin-top:12px"><button id="fl">裏返す</button></div>
+</div>
+</div>
+<p class="say" id="ct" aria-live="polite" aria-atomic="true" style="margin-top:14px;min-height:5.2em"></p>
+</section>
+<section id="s2" class="w">
+<h2>どのくくり方でも残るのは、一致と正反対</h2>
+<p>二人の見え方を見比べたとき、名前・意味・形の一つ一つが「そろう」か「裏返る」かで、関係は8通りあります。二つの項目をひとつにくくると、片方だけが裏返る関係は消えます。</p>
+<div class="row" id="kb" role="group" aria-label="くくり方" style="margin-top:12px"></div>
+<div class="g" style="margin-top:12px">
+<svg id="kq" class="pic" role="img" aria-label="くくり方ごとに残る角" style="height:320px"></svg>
+<ul id="kl" style="list-style:none;margin:0;padding:0;line-height:1.9"></ul>
+</div>
+<p class="say" id="kt" aria-live="polite" aria-atomic="true" style="margin-top:14px;min-height:3.5em"></p>
+</section>
+</main>
+<footer><div class="w">中谷まり亜「意識の次元マッピング」の圏論化案「公理系v1（下書き）」のための模型です。角の数、くくり方、残る関係は数学で、名前・意味・形・時空を項目とすること、両端に345と789を、まん中に6を置くことは案です。頂点の色は人間の目に合わせた見本で、紫外線は紫の輪で表しました。模型と文章はClaude Opus 5.6が作りました（2027-01-02）。くわしい説明は<a href="axioms-v1.html" style="color:inherit">公理系v1（下書き）｜圏論のはじまり12</a>にあります。<a href="../../" style="color:inherit">公式HUBへ</a></div></footer>
+<script>
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',INK='var(--ink)',SUB='var(--sub)',G=[135,135,135],CO=[216,90,48],BL=[55,138,221];
+const el=(p,n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return p.appendChild(e)},set=(e,a)=>{for(const k in a)e.setAttribute(k,a[k])};
+const still=document.documentElement.hasAttribute('data-reduce-motion')||matchMedia('(prefers-reduced-motion: reduce)').matches;
+const KAN=['分ける前','一つ','二つ','三つ','四つ'],EYE=['分ける前','アザラシ','犬','人間','鳥'];
+const IT={A:[[],['名前・意味・形'],['名前','意味・形'],['名前','意味','形'],['名前','意味','形','時空']],B:[[],['明るさ'],['青','黄'],['赤','緑','青'],['赤','緑','青','紫外線']]};
+const T={A:['分ける前は、一点だけです。「ついたあと」も「つく前」も、ここではひとつです。','ひとまとめにくくると、「ついたあと」と「つく前」の両端が同時にできます。6は、両端のちょうどまん中に残ります。','名前だけを分けると、片方だけが裏返った見え方が、あいだに2通り増えます。','名前・意味・形に分けると8通りです。一つだけ裏返った三つは、正三角形に並びます。角を押すと、その見え方の例が出ます。','時空も分けると16通りです。一つだけ裏返った四つは正四面体に並び、まん中には、半分だけ裏返った6通りが入ります。'],
+B:['分ける前の光です。どの色も、ここではひとつです。','アザラシの目は、錐体（色を受け取る細胞）が1種類です。見分けるのは明るさで、両端は黒と白になります。','犬の目は、2種類の錐体で受け取ります。青と黄が、まん中をはさんで向かい合います。','人間の目は、3種類の錐体で受け取ります。赤・緑・青が正三角形に並び、裏返すと、水色・赤紫・黄になります。','鳥の目は、4種類の錐体で受け取ります。紫の輪は、人間に見えない紫外線が加わった印です。黒と白は、どの目にもあります。']};
+const EX={'11':'ふだんの見え方。名前も意味も形もついています。','01':'形と使いみちはわかり、名前だけが抜けています。度忘れのときです。','10':'初めて聞く外国語の単語。名前だけが届いています。','00':'名前も意味も形もつく前の情報です。',
+'111':'リンゴを見ているときの、ふだんの見え方。名前も意味も形もついています。','011':'形と使いみちはわかり、名前だけが抜けています。度忘れのときです。','101':'読めるけれど、意味を知らない漢字。名前と形だけがついています。','110':'「勇気」や「来年」のような言葉。名前と意味だけがついています。','100':'初めて聞く外国語の単語。名前だけが届いています。','010':'言葉にも形にもならないのに、わかっている感じ。意味だけが先にあります。','001':'見つめすぎた文字。線の形だけが残っています。','000':'名前も意味も形もつく前の情報です。',
+'1110':'数学の正三角形。名前と意味と形があり、場所と時刻から離れています。','1101':'カレーのにおい。名前と意味、場所と時刻があり、形だけが抜けています。','0001':'気配。いつ、どこでかだけがわかり、名前も意味も形もつく前です。','1111':'ふだんの見え方。四つともついています。','0000':'四つともつく前の情報です。'};
+const CN={2:{'00':'黒','10':'青','01':'黄','11':'白'},3:{'000':'黒','100':'赤','010':'緑','001':'青','110':'黄','101':'赤紫','011':'水色','111':'白'}};
+let n=3,mode='A',p=[0,0,0],C=[],E=[],S=[],an=null,ph=1.05,last=0,W=340,svg=$('cu'),ring,mid,ax,lb=[],rw=[],TH=35*Math.PI/180,R=116,CY=142;
+const all=k=>Array.from({length:1<<k},(_,i)=>Array.from({length:k},(_,j)=>i>>j&1)),cnt=b=>b.reduce((a,x)=>a+x,0),inv=b=>b.map(x=>1-x),key=b=>b.map(x=>mode==='A'?1-x:x).join('');
+const pos=(b,k)=>{if(!k)return[0,0,0,0];const v=b.map(x=>(2*x-1)/k*Math.sqrt(k)),s=Math.sqrt;return[v.reduce((a,x)=>a+x,0)/s(k),k>1?(v[0]-v[1])/s(2):0,k>2?(v[0]+v[1]-2*v[2])/s(6):0,k>3?(v[0]+v[1]+v[2]-3*v[3])/s(12):0]};
+const mix=(a,b,t)=>a.map((x,i)=>x+(b[i]-x)*t),rgb=a=>'rgb('+a.map(Math.round).join()+')';
+function col(b){const k=b.length;if(mode==='A'){if(!k)return G;const t=(2*cnt(b)-k)/k;return mix(G,t<0?CO:BL,Math.sqrt(Math.abs(t)))}
+if(!k)return G;if(k===1)return b[0]?[250,250,250]:[24,24,24];if(k===2)return b[0]?(b[1]?[250,250,250]:[60,95,215]):(b[1]?[195,160,40]:[24,24,24]);
+const s=cnt(b.slice(0,3));if(s===3)return[250,250,250];if(s===0)return[24,24,24];const M=[[220,50,47],[60,170,70],[50,90,220]];return s===1?M[b.indexOf(1)]:M[b.slice(0,3).indexOf(0)].map(x=>255-x)}
+function build(){
+svg.replaceChildren();C=[];E=[];S=[];lb=[];rw=[];
+ax=el(svg,'line',{stroke:INK,'stroke-width':1.6,'stroke-dasharray':'5 4'});
+const B=all(n),near=(a,b)=>a.reduce((s,x,i)=>s+(x!==b[i]),0);
+B.forEach((a,i)=>B.forEach((b,j)=>{if(j>i&&near(a,b)===1)E.push([i,j,el(svg,'line',{stroke:rgb(G),'stroke-width':1})]);
+if(j>i&&n>1&&near(a,b)===2&&cnt(a)===cnt(b)&&(cnt(a)===1||cnt(a)===n-1))S.push([i,j,el(svg,'line',{stroke:mode==='A'?rgb(n===2?G:cnt(a)===1?CO:BL):INK,'stroke-width':2.6,'stroke-linecap':'round'})])}));
+mid=el(svg,'circle',{r:6,fill:'var(--soft)',stroke:INK,'stroke-width':2});
+B.forEach(b=>{const g=el(svg,'g',n?{role:'button',tabindex:0,style:'cursor:pointer;outline-offset:2px'}:{});const u=el(g,'circle',{fill:'none',stroke:'#7F77DD','stroke-width':3,r:mode==='B'&&b[3]?12:0}),c=el(g,'circle',{r:n===0?11:cnt(b)%n?7:10,stroke:INK,'stroke-width':.8});el(g,'circle',{r:16,fill:'transparent'});
+const pick=()=>{if(an)return;p=b.slice();say('pick')};g.addEventListener('click',pick);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){pick();e.preventDefault()}});
+if(n)g.setAttribute('aria-label',IT[mode][n].map((x,i)=>x+(mode==='A'?(b[i]?' つく前':' ついたあと'):(b[i]?' 届く':' 届かない'))).join('、'));C.push({b,g,c,u})});
+ring=el(svg,'circle',{r:16,fill:'none',stroke:INK,'stroke-width':2.2});
+const tx=(x,o)=>el(svg,'text',Object.assign({'text-anchor':'middle','font-size':14,fill:INK},o||{}),x);
+lb=[tx(mode==='A'?'345':'黒',{'font-weight':500,'font-size':16}),tx(mode==='A'?'789':'白',{'font-weight':500,'font-size':16}),tx(mode==='A'?'6':'灰色',{stroke:'var(--soft)','stroke-width':4,'paint-order':'stroke'})];
+for(let k=0;k<=n;k++)rw.push(tx(String(comb(n,k)),{'font-size':16,'font-weight':k===0||k===n?500:400,fill:k===0||k===n?INK:SUB}));
+W=Math.max(300,(svg.clientWidth||348)-28);svg.setAttribute('viewBox','0 0 '+W+' 326');frame()}
+const comb=(a,k)=>{let r=1;for(let i=0;i<k;i++)r=r*(a-i)/(i+1);return Math.round(r)};
+function frame(){
+const cx=W/2,ct=Math.cos(TH),st=Math.sin(TH),s=an?an.s:0,fl=an&&an.k==='flip',mv=an&&an.k==='n',gm=n===4?1:0,g4=(90-62*gm)*Math.PI/180;
+const P=C.map(o=>{let q=pos(o.b,n);if(mv){const q0=pos(o.b.slice(0,an.m),an.m);q=q.map((x,i)=>an.up?q0[i]+(x-q0[i])*s:x+(q0[i]-x)*s)}
+const f=fl?1-2*s:1,a=q[1]*Math.cos(ph)-q[2]*Math.sin(ph),b=q[1]*Math.sin(ph)+q[2]*Math.cos(ph);return[cx+R*f*(q[0]*ct+a*st),CY-R*f*(b*Math.sin(g4)+q[3]*Math.cos(g4)),f*(a*ct-q[0]*st)]});
+const ln=(L,o)=>L.forEach(([i,j,e])=>set(e,{x1:P[i][0],y1:P[i][1],x2:P[j][0],y2:P[j][1],'stroke-opacity':o}));ln(E,.5);ln(S,.95);
+const k0=n?(mv?(an.m?1:an.up?s:1-s):1):0;set(ax,{x1:cx-R*ct*k0,y1:CY,x2:cx+R*ct*k0,y2:CY});set(mid,{cx,cy:CY,r:n?6:0});
+C.forEach((o,i)=>{const t=P[i];o.g.setAttribute('transform','translate('+t[0].toFixed(1)+' '+t[1].toFixed(1)+')');o.c.setAttribute('fill',rgb(fl?mix(col(o.b),col(inv(o.b)),s):col(o.b)));
+if(o.b.join()===p.join())set(ring,{cx:t[0],cy:t[1]})});
+set(lb[0],{x:cx-R*ct-34,y:CY+6,opacity:n?1:0});set(lb[1],{x:cx+R*ct+34,y:CY+6,opacity:n?1:0});set(lb[2],{x:cx,y:CY+24,opacity:n?1:0});
+rw.forEach((e,k)=>set(e,{x:n?cx+R*ct*(2*k-n)/n:cx,y:300}))}
+function panel(q){$('it').replaceChildren();IT[mode][n].forEach((x,i)=>{const r=document.createElement('tr'),h=document.createElement('th'),d=document.createElement('td');h.scope='row';h.textContent=x;h.style.cssText='text-align:left;font-weight:400;color:var(--sub);padding:3px 0';d.textContent=mode==='A'?(q[i]?'つく前':'ついたあと'):(q[i]?'届く':'届かない');d.style.cssText='text-align:right;font-weight:500';r.append(h,d);$('it').append(r)});
+if(!n){const r=document.createElement('tr'),d=document.createElement('td');d.textContent=mode==='A'?'もともとの情報':'もともとの光';r.append(d);$('it').append(r)}}
+function say(w){panel(p);$('no').textContent=mode==='A'?KAN[n]:EYE[n];
+$('co').textContent=n?Array.from({length:n+1},(_,k)=>comb(n,k)).join('＋')+'＝'+(1<<n)+'通り':'1通り';$('fl').textContent=mode==='A'?'裏返す':'裏返す（ネガにする）';
+let t=T[mode][n];if(w==='flip')t=!n?'一点しかないので、裏返しても同じところに戻ります。':mode==='A'?(n===1?'裏返したのは一回で、ひとまとめのまま裏返りました。':'裏返したのは一回で、'+KAN[n]+'とも裏返りました。まん中の6を通って、反対側へ移っています。'):(n===1?'光を裏返したのは一回で、黒と白が入れ替わりました。':'光を裏返したのは一回で、'+KAN[n]+'とも裏返りました。写真のネガと同じです。まん中の灰色は、裏返しても灰色のままです。');
+if(w==='pick'){const k=key(p);if(mode==='A')t=EX[k]||('ついている：'+(IT.A[n].filter((_,i)=>!p[i]).join('・')||'なし')+'。つく前：'+(IT.A[n].filter((_,i)=>p[i]).join('・')||'なし')+'。');else{const c=n===1?(p[0]?'白':'黒'):n===4?CN[3][p.slice(0,3).join('')]+(p[3]?'に、紫外線が加わった色':''):CN[n][p.join('')];t='この角は、'+c+'です。裏返すと、反対側の角へ移ります。'}}
+$('ct').textContent=t;frame()}
+function go(a,dur,done){if(still){an=a;a.s=1;frame();an=null;done();return}const t0=performance.now();an=a;(function st(t){const u=Math.min(1,Math.max(0,(t-t0)/dur));a.s=u<.5?2*u*u:1-2*(1-u)*(1-u);if(a.mid&&u>=.5){a.mid();a.mid=null}frame();if(u<1)requestAnimationFrame(st);else{an=null;done()}})(t0)}
+let want=3;
+function toN(){if(an||want===n)return;const m=n,up=want>n;if(up){const old=p.slice();n=want;p=old.concat(Array(n-m).fill(m?old[m-1]:0));build();say('n');go({k:'n',m,up:true,s:0},700,()=>{frame();toN()})}
+else{const k=want;go({k:'n',m:k,up:false,s:0},700,()=>{p=p.slice(0,k);n=k;build();say('n');toN()})}}
+$('nn').addEventListener('input',e=>{want=+e.target.value;$('no').textContent=(mode==='A'?KAN:EYE)[want];toN()});
+$('fl').addEventListener('click',()=>{if(an)return;const q=inv(p);go({k:'flip',s:0,mid:()=>panel(q)},1500,()=>{p=q;say('flip')})});
+const sw=m=>{if(an)return;mode=m;$('ma').setAttribute('aria-pressed',m==='A');$('mb').setAttribute('aria-pressed',m==='B');p=Array(n).fill(m==='A'?0:1);build();say('n');mark()};
+const mark=()=>[['ma','A'],['mb','B']].forEach(([i,m])=>{$(i).setAttribute('aria-pressed',mode===m)});
+$('ma').addEventListener('click',()=>sw('A'));$('mb').addEventListener('click',()=>sw('B'));
+window.addEventListener('resize',()=>{W=Math.max(300,(svg.clientWidth||348)-28);svg.setAttribute('viewBox','0 0 '+W+' 326');frame()});
+const tick=t=>{if(!still&&t-last>33){ph+=Math.min(.03,(t-last)*.0003);last=t;if(!an)frame()}requestAnimationFrame(tick)};
+build();say('n');mark();requestAnimationFrame(tick);
+})();
+
+
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',INK='var(--ink)',SUB='var(--sub)',G='#878787',CO='#D85A30',BL='#378ADD';
+const el=(p,n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return p.appendChild(e)};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches,IT=['名前','意味','形'];
+const K=[{t:'三つに分けたまま',g:[0,1,2]},{t:'名前と意味をくくる',g:[0,0,1]},{t:'名前と形をくくる',g:[0,1,0]},{t:'意味と形をくくる',g:[0,1,1]},{t:'三つをひとつにくくる',g:[0,0,0]}];
+let cur=0,ph=1.05,last=0,seen=new Set([0]);
+const B=Array.from({length:8},(_,i)=>[i&1,i>>1&1,i>>2&1]),ok=(b,g)=>b.every((x,i)=>b.every((y,j)=>g[i]!==g[j]||x===y));
+const pos=b=>{const v=b.map(x=>(2*x-1)/Math.sqrt(3)),s=Math.sqrt;return[(v[0]+v[1]+v[2])/s(3),(v[0]-v[1])/s(2),(v[0]+v[1]-2*v[2])/s(6)]};
+const name=b=>{const r=IT.filter((_,i)=>b[i]);return r.length===0?'一致（全部そろう）':r.length===3?'正反対（全部裏返る）':r.join('と')+'だけが裏返る'};
+function draw(){const s=$('kq'),W=Math.max(300,(s.clientWidth||348)-28),H=300,R=104,cx=W/2,cy=146,th=35*Math.PI/180,ct=Math.cos(th),st=Math.sin(th);s.setAttribute('viewBox','0 0 '+W+' '+H);s.replaceChildren();
+const P=B.map(b=>{const q=pos(b),a=q[1]*Math.cos(ph)-q[2]*Math.sin(ph),c=q[1]*Math.sin(ph)+q[2]*Math.cos(ph);return[cx+R*(q[0]*ct+a*st),cy-R*c]}),on=B.map(b=>ok(b,K[cur].g));
+B.forEach((a,i)=>B.forEach((b,j)=>{const d=a.reduce((n,x,k)=>n+(x!==b[k]),0);if(j>i&&d===1)el(s,'line',{x1:P[i][0],y1:P[i][1],x2:P[j][0],y2:P[j][1],stroke:G,'stroke-width':1,'stroke-opacity':cur===0?.6:.25})}));
+if(cur>0&&cur<4){const L=B.map((b,i)=>i).filter(i=>on[i]),e=L.find(i=>B[i].join()==='0,0,0'),f=L.find(i=>B[i].join()==='1,1,1'),m=L.filter(i=>i!==e&&i!==f);el(s,'polygon',{points:[e,m[0],f,m[1]].map(i=>P[i].map(x=>x.toFixed(1)).join()).join(' '),fill:BL,'fill-opacity':.12,stroke:BL,'stroke-width':1.6})}
+el(s,'line',{x1:cx-R*ct,y1:cy,x2:cx+R*ct,y2:cy,stroke:INK,'stroke-width':cur===4?3:1.6,'stroke-dasharray':cur===4?'none':'5 4'});
+B.forEach((b,i)=>{const n=b[0]+b[1]+b[2],e=n%3===0;el(s,'circle',{cx:P[i][0],cy:P[i][1],r:e?10:7,fill:on[i]?(n===0?CO:n===3?BL:G):'var(--soft)',stroke:on[i]?INK:G,'stroke-width':on[i]?.8:1,'stroke-opacity':on[i]?1:.5})});
+el(s,'circle',{cx,cy,r:6,fill:'var(--soft)',stroke:INK,'stroke-width':2});
+el(s,'text',{x:cx-R*ct-18,y:cy+6,'text-anchor':'end','font-size':15,'font-weight':500,fill:INK},'一致');el(s,'text',{x:cx+R*ct+18,y:cy+6,'font-size':15,'font-weight':500,fill:INK},'正反対')}
+function say(){$('kl').replaceChildren();B.slice().sort((a,b)=>(a[0]+a[1]+a[2])-(b[0]+b[1]+b[2])).forEach(b=>{const li=document.createElement('li'),y=ok(b,K[cur].g);li.textContent=(y?'○　':'−　')+name(b);li.style.color=y?'var(--ink)':'var(--sub)';if(y&&(b[0]+b[1]+b[2])%3===0)li.style.fontWeight=600;$('kl').append(li)});
+const c=B.filter(b=>ok(b,K[cur].g)).length;$('kt').textContent=(cur?K[cur].t+'と':'三つに分けたままなら')+'、成り立つ関係は'+c+'通りです。'+(seen.size===5?'五つのくくり方のどれにも残ったのは、一致と正反対の二つでした。':cur===4?'残るのは、両端を結ぶ一本の線だけです。':cur?'くくった二つは、いつも一緒に裏返ります。':'くくり方のボタンを、順に押してみてください。');draw()}
+K.forEach((k,i)=>{const b=document.createElement('button');b.textContent=k.t;b.setAttribute('aria-pressed',i===0);b.addEventListener('click',()=>{cur=i;seen.add(i);[...$('kb').children].forEach((x,j)=>x.setAttribute('aria-pressed',j===i));say()});$('kb').append(b)});
+const tick=t=>{if(!still&&t-last>33){ph+=Math.min(.03,(t-last)*.0003);last=t;draw()}requestAnimationFrame(tick)};window.addEventListener('resize',draw);say();requestAnimationFrame(tick)})();
+
+</script>
+</body>
+</html>

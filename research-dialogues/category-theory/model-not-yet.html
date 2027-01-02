@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>まだの模型｜意識の次元マッピング｜中谷まり亜</title>
+<meta name="author" content="中谷まり亜（Maria Nakatani）">
+<link rel="canonical" href="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-not-yet.html">
+<meta name="description" content="意識の次元マッピングの圏論化のための動く模型。「はい」と「いいえ」のほかに「まだ」という答えが加わる様子を動かせる。時点だけでくくると答えは二つ、先へ出ていく矢印を残すと「まだ」が加わり、現像待ちと未定に分かれる。桜の条件の地図と道、離れきる前の行き来ときっかけ、釣り合ったところのわずかな磁場も確かめる。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="まだの模型｜意識の次元マッピング｜中谷まり亜">
+<meta property="og:description" content="先へ出ていく矢印を残すと、「はい」と「いいえ」に「まだ」が加わる。現像待ちと未定の分かれ目、桜の条件の地図、離れきる前の行き来、釣り合ったところの弱い磁場を、動かして確かめる模型。">
+<meta property="og:url" content="https://marnakatani-bot.github.io/maria-dimension-map-/research-dialogues/category-theory/model-not-yet.html">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://marnakatani-bot.github.io/maria-dimension-map-/images/og-seed-of-life.jpg">
+<meta property="og:image:alt" content="Seed of Lifeの図形｜意識の次元マッピング">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10111d);--ink:light-dark(#22232b,#f1eff9);--sub:light-dark(#54555f,#b9b7cc);--line:light-dark(#dcdce5,#36374f);--soft:light-dark(#f6f4fb,#171829);--gr:light-dark(#ece9f4,#24253c);--dot:light-dark(#8d8e9c,#7f82a0);
+--k1:light-dark(#6f66d6,#a7a0ff);--k2:light-dark(#218f8c,#5fd0cb);--k3:light-dark(#b87413,#f2b958);--k4:light-dark(#c4506b,#ff97ab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.2;margin:0 0 8px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+h2{font-size:20px;line-height:1.4;margin:0 0 6px;font-weight:700;text-wrap:balance;word-break:auto-phrase}
+p{margin:0;text-wrap:pretty;word-break:auto-phrase}
+.w{max-width:1120px;margin:auto;padding-inline:max(4vw,16px)}
+button{font-family:inherit;font-size:15px;font-weight:500;line-height:1.3;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:10px;min-height:44px;min-width:44px;padding:8px 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:2px}
+header{padding-block:clamp(20px,3vw,34px) 0}
+header p,section>p{max-width:46em}
+header p{color:var(--sub)}
+section{padding-block:clamp(28px,4vw,48px) 0}
+.g{display:grid;gap:16px 44px;margin-top:16px;align-items:center}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.pic{display:block;width:100%;height:clamp(330px,42vw,430px);border:1px solid var(--line);border-radius:14px;background:var(--soft)}
+svg.pic{padding:10px 14px}.pic.tall{height:clamp(400px,42vw,440px)}svg [role=button]:focus-visible{outline:3px solid light-dark(#1f62c4,#8fb8ff);outline-offset:0;border-radius:8px}
+.cap{display:block;margin:0 0 6px;font-size:15px;font-weight:500}
+input[type=range]{display:block;width:100%;height:44px;margin:0;accent-color:var(--ink);touch-action:pan-y}
+.end{display:flex;justify-content:space-between;font-size:14px;color:var(--sub);margin:0 0 12px}
+.num{display:flex;flex-wrap:wrap;gap:4px 24px;font-size:15px;color:var(--sub);margin:14px 0 8px;font-variant-numeric:tabular-nums}
+.num b{color:var(--ink);font-weight:700}
+.say{min-height:5.4em;font-size:17px}
+.big{font-size:30px;font-weight:700;line-height:1.3;font-variant-numeric:tabular-nums}
+.bar{height:14px;border-radius:7px;background:var(--gr);overflow:hidden;margin:8px 0 12px}.bar i{display:block;height:100%;width:0;background:var(--k1)}
+#set{padding-bottom:clamp(30px,4vw,50px)}
+footer{background:var(--soft);padding-block:20px;font-size:14px;color:var(--sub);line-height:1.7}
+@media(min-width:900px){.g{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="w">
+<h1>まだの模型</h1>
+<p>「咲きましたか」への答えは、「はい」と「いいえ」のほかに、もう一つあります。「まだ」が、どこから出てきて、どこで変わるのかを、動かして確かめられます。</p>
+</header>
+<main>
+<section id="s1" class="w">
+<h2>先への矢印を残すと、「まだ」が加わる</h2>
+<p>きょうから、四本の道が出ています。右の端の花を押すと、咲く道と、咲かずに終わる道が入れ替わります。</p>
+<div class="g">
+<svg id="tr" class="pic" role="group" aria-label="まだの木"></svg>
+<div>
+<div class="row" role="group" aria-label="見方"><button id="k1" aria-pressed="false">その時点だけでくくる</button><button id="k2" aria-pressed="true">先への矢印を残す</button></div>
+<p class="say" id="tt" aria-live="polite" aria-atomic="true" style="margin-top:14px"></p>
+</div>
+</div>
+</section>
+<section id="s2" class="w">
+<h2>地図の上を歩くと、未定が現像待ちに変わる</h2>
+<p>横は寒さ、縦は暖かさのたまり具合です。二つがそろう場所に着いた日に、桜が咲きます。日付は地図の側にはなく、道を歩く側に現れます。</p>
+<div class="g">
+<svg id="mp" class="pic" role="img" aria-label="桜の地図"></svg>
+<div>
+<div class="row" role="group" aria-label="温室に入れる日"><button id="h0" aria-pressed="true">自然のまま</button><button id="h1" aria-pressed="false">12月10日に温室へ</button><button id="h2" aria-pressed="false">1月24日に温室へ</button></div>
+<label class="cap" for="dy" style="margin-top:16px">歩く日 <b id="dl" style="font-size:20px;font-variant-numeric:tabular-nums"></b></label>
+<input type="range" id="dy" min="0" max="125" step="1" value="20">
+<button id="hn" aria-pressed="false">その日だけでくくる</button>
+<p class="say" id="ds" aria-live="polite" aria-atomic="true" style="margin-top:12px"></p>
+</div>
+</div>
+</section>
+<section id="s3" class="w">
+<h2>条件がそろってからも、行き来がつづく</h2>
+<p>玉が、もとの側と、新しい側を行き来します。底では、新しい側への傾きが少しずつたまっていきます。移りきる直前のゆれ（きっかけ）と、それまでのゆれを比べてください。</p>
+<div class="g">
+<svg id="fl" class="pic tall" role="img" aria-label="行き来と、ゆれと、底の傾き"></svg>
+<div>
+<div class="row" role="group" aria-label="傾き"><button id="a0" aria-pressed="true">傾きがたまる</button><button id="a1" aria-pressed="false">たまらない</button></div>
+<div class="row" style="margin-top:10px" role="group" aria-label="観測の細かさ"><button id="b0" aria-pressed="true">細かく観測</button><button id="b1" aria-pressed="false">粗く観測</button></div>
+<button id="re" style="margin-top:10px">べつの回</button>
+<p class="say" id="ft" aria-live="polite" aria-atomic="true" style="margin-top:12px"></p>
+</div>
+</div>
+</section>
+<section id="s4" class="w">
+<h2>釣り合ったところでは、わずかな磁場で向きが決まる</h2>
+<p>小さな磁石の集まりに、外から弱い磁場をかけます。0のところでは上向きと下向きが釣り合い、全体の向きは未定です。</p>
+<div class="g">
+<svg id="zf" class="pic" role="img" aria-label="磁場と向きの偏り"></svg>
+<div>
+<div class="row" role="group" aria-label="小さな磁石の数"><button id="z0" aria-pressed="false">磁石16個</button><button id="z1" aria-pressed="false">36個</button><button id="z2" aria-pressed="true">64個</button></div>
+<label class="cap" for="zh" style="margin-top:16px">外からの磁場 <b id="zv" style="font-size:20px;font-variant-numeric:tabular-nums"></b></label>
+<input type="range" id="zh" min="-10" max="10" step="1" value="0">
+<p class="say" id="zt" aria-live="polite" aria-atomic="true" style="margin-top:8px"></p>
+</div>
+</div>
+</section>
+<section id="set" class="w">
+<h2>Claudeが決めた設定</h2>
+<p>「現像待ち」は、中谷の記録にある言葉です。「未定」という呼び名と、二つの分け方はClaudeの案で、咲かずに終わる道が残っているあいだを未定、残っていないあいだを現像待ちとしました。桜の地図は、東京の平年の気温から計算しています。寒さの目安46、暖かさの目安23.8は、平年の開花日3月24日に合わせた値で、温室は20度とし、入れた枝はそのまま置きます。三つめの場面の玉の動きと、四つめの磁石（縦横に並べたイジング模型、温度2.0）も、計算による模型です。</p>
+</section>
+</main>
+<footer><div class="w">中谷まり亜「意識の次元マッピング」の圏論化案のための模型です。「まだ」の分かれ方、地図と引き戻しは数学、次元や体験との結びつけは案です。模型と文章はClaude Opus 5.6が作りました（2027-01-02）。くわしい説明は<a href="not-yet.html" style="color:inherit">「まだ」という答え｜圏論のはじまり10</a>にあります。<a href="../../" style="color:inherit">公式HUBへ</a></div></footer>
+<script>
+{
+const DR=[];
+/* 1　まだの木 */
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',INK='var(--ink)',SUB='var(--sub)',C={'はい':['#D4537E','#F4C0D1'],'現像待ち':['#BA7517','#F7CF86'],'未定':['#7F77DD','#CFCBF4'],'いいえ':['#878787','#D5D1CB']};
+const leaf=[true,true,true,false];let all=true;
+const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e};
+const from=n=>n===0?[0,1,2,3]:n===1?[0,1]:n===2?[2,3]:[n-3];
+const ans=n=>{const r=from(n).map(i=>leaf[i]),a=r.filter(Boolean).length;if(n>2)return leaf[n-3]?'はい':'いいえ';if(!all)return'いいえ';return a===r.length?'現像待ち':a?'未定':'いいえ'};
+function draw(){
+const v=$('tr'),W=Math.max(300,(v.clientWidth||368)-28),H=350,X=[W*.1+14,W*.47,W*.84],Y=[[185],[105,265],[62,142,224,304]],P=[[X[0],Y[0][0]],[X[1],Y[1][0]],[X[1],Y[1][1]],...Y[2].map(y=>[X[2],y])];
+const keep=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.i:null;
+v.setAttribute('viewBox','0 0 '+W+' '+H);v.replaceChildren();
+const add=(p,...a)=>p.appendChild(el(...a)),tx=(p,x,y,s,f,w,z)=>add(p,'text',{x,y,'text-anchor':'middle',fill:f||SUB,'font-size':z||13,'font-weight':w||400},s);
+['きょう','あした','あさって'].forEach((s,i)=>tx(v,X[i],16,s));
+[[0,1],[0,2],[1,3],[1,4],[2,5],[2,6]].forEach(([a,b])=>{const[p,q]=P[a],[r,s]=P[b],d=Math.hypot(r-p,s-q),u=(r-p)/d,w=(s-q)/d,x1=p+u*26,y1=q+w*26,x2=r-u*27,y2=s-w*27,g=add(v,'g',{opacity:all?1:.16});
+add(g,'line',{x1,y1,x2:x2-u*7,y2:y2-w*7,stroke:INK,'stroke-width':2.4,'stroke-linecap':'round'});add(g,'path',{d:`M${x2} ${y2}L${x2-u*11-w*5.5} ${y2-w*11+u*5.5}L${x2-u*11+w*5.5} ${y2-w*11-u*5.5}Z`,fill:INK})});
+P.forEach(([x,y],n)=>{const k=ans(n),[c,f]=C[k],g=add(v,'g',n>2?{role:'button',tabindex:0,'data-i':n,'aria-pressed':leaf[n-3],'aria-label':'あさっての道'+(n-2)+'。'+(leaf[n-3]?'咲く':'咲かずに終わる'),style:'cursor:pointer'}:{});
+if(n>2)add(g,'circle',{cx:x,cy:y,r:25,fill:'transparent',stroke:'var(--dot)','stroke-width':1,'stroke-dasharray':'2 4'});
+if(n>2&&leaf[n-3]){for(let i=0;i<5;i++){const a=i*72*Math.PI/180,s=17,cx=x+Math.sin(a)*s*.6,cy=y-Math.cos(a)*s*.6;add(g,'ellipse',{cx,cy,rx:s*.45,ry:s*.58,transform:`rotate(${i*72} ${cx} ${cy})`,fill:f,stroke:c,'stroke-width':1.2})}add(g,'circle',{cx:x,cy:y,r:4.2,fill:'#EF9F27'})}
+else if(n>2){add(g,'circle',{cx:x,cy:y,r:14,fill:f,stroke:c,'stroke-width':2});add(g,'path',{d:`M${x-5.5} ${y-5.5}l11 11M${x-5.5} ${y+5.5}l11 -11`,stroke:'#5E5E5E','stroke-width':2.6,'stroke-linecap':'round'})}
+else{const s=12;add(g,'path',{d:`M${x} ${y-s*1.45}C${x+s} ${y-s*.5} ${x+s*.85} ${y+s*.85} ${x} ${y+s*1.05}C${x-s*.85} ${y+s*.85} ${x-s} ${y-s*.5} ${x} ${y-s*1.45}Z`,fill:f,stroke:c,'stroke-width':2.4})}
+if(n>2){tx(g,x,y+39,k,INK,500)}else{const t=k==='はい'||k==='いいえ'?k:'まだ',w=t===k?50:76;add(g,'rect',{x:x-w/2,y:y+21,width:w,height:t===k?22:39,rx:7,fill:c,opacity:.2});tx(g,x,y+37,t,INK,700,14);if(t!==k)tx(g,x,y+54,k,INK,500,13)}
+if(n>2){const go=()=>{leaf[n-3]=!leaf[n-3];draw()};g.addEventListener('click',go);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})}});
+if(keep){const q=v.querySelector('[data-i="'+keep+'"]');q&&q.focus({preventScroll:true})}
+const a=leaf.filter(Boolean).length,b=4-a,k=ans(0),m=[1,2].map(ans),nm=['上','下'];let s;
+if(!all)s='その時点だけでくくると、きょうの答えは「いいえ」です。先にある花をいくつ咲かせても、答えは同じままです。';
+else if(k==='未定'){const g=m.map((x,i)=>x==='未定'?'':nm[i]+'の枝へ進むと'+(x==='現像待ち'?'現像待ち':'「いいえ」')).filter(Boolean);s='きょうの答えは、未定の「まだ」です。咲く道が'+a+'本、咲かずに終わる道が'+b+'本残っています。'+(g.length?g.join('、')+'に変わります。':'')}
+else s=k==='現像待ち'?'きょうの答えは、現像待ちの「まだ」です。どの道を進んでも、あさってには咲いています。':'きょうの答えは「いいえ」です。咲く道は0本で、この先どこまで進んでも、答えは同じままです。';
+$('tt').textContent=s;
+}
+const pick=o=>{all=o;['k1','k2'].forEach((i,j)=>{const on=(j===1)===o;$(i).setAttribute('aria-pressed',on);0});draw()};
+$('k1').addEventListener('click',()=>pick(false));$('k2').addEventListener('click',()=>pick(true));
+DR.push(draw);pick(true);
+})();
+
+/* 2　桜の地図と、道を歩く人 */
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',INK='var(--ink)',SUB='var(--sub)',C={'はい':['#D4537E','#F4C0D1'],'現像待ち':['#BA7517','#F7CF86'],'未定':['#7F77DD','#CFCBF4'],'いいえ':['#878787','#D5D1CB']};
+const M=[[-46,18],[-15.5,12.5],[15,7.7],[46,5.4],[75.5,6.1],[105,9.4],[135.5,14.3],[166,18.8]];
+const sl=i=>{const a=M[Math.max(0,i-1)],b=M[Math.min(M.length-1,i+1)];return(b[1]-a[1])/(b[0]-a[0])};
+const T=t=>{let i=0;while(i<M.length-2&&t>M[i+1][0])i++;const[a,p]=M[i],[b,q]=M[i+1],h=b-a,u=(t-a)/h,v=u*u,w=v*u;return p*(2*w-3*v+1)+h*sl(i)*(w-2*v+u)+q*(3*v-2*w)+h*sl(i+1)*(w-v)};
+const heat=c=>Math.exp(9500*(c+273.15-288.2)/((c+273.15)*288.2)),cold=c=>Math.max(0,Math.min(1,(12-c)/6));
+const G=[null,9,54],R=G.map(g=>{let c=0,h=0;const o=[];for(let t=-30;t<=125;t++){const q=g!=null&&t>=g?20:T(t);if(c<46)c=Math.min(46,c+cold(q));else h=Math.min(23.8,h+heat(q));if(t>=0)o.push([c/46,h/23.8])}return o});
+const dn=t=>{const d=new Date(Date.UTC(2026,11,1+t));return d.getUTCMonth()+1+'月'+d.getUTCDate()+'日'};
+let g=0,cut=false;
+const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e};
+const kind=t=>{const[c,h]=R[g][t];return h>=1?'はい':c>=1?'現像待ち':G[g]!=null&&t>=G[g]?'いいえ':'未定'};
+function draw(){
+const v=$('mp'),W=Math.max(300,(v.clientWidth||368)-28),H=320,t=+$('dy').value,S=Math.min(236,W-132),L=Math.round((W-S)/2)+(W<480?14:0),B=H-50,Tp=B-S,X=c=>L+S*c,Y=h=>B-S*h,r=R[g],k=kind(t),k2=cut?(k==='はい'?'はい':'いいえ'):k,[c,h]=r[t];
+v.setAttribute('viewBox','0 0 '+W+' '+H);v.replaceChildren();
+const add=(...a)=>v.appendChild(el(...a)),tx=(x,y,s,an,f,w,z)=>add('text',{x,y,'text-anchor':an||'middle',fill:f||SUB,'font-size':z||13,'font-weight':w||400},s);
+add('rect',{x:L,y:Tp,width:S,height:S,fill:'none',stroke:'var(--dot)'});
+for(let i=1;i<4;i++){add('line',{x1:L+S*i/4,y1:Tp,x2:L+S*i/4,y2:B,stroke:'var(--line)'});add('line',{x1:L,y1:Tp+S*i/4,x2:L+S,y2:Tp+S*i/4,stroke:'var(--line)'})}
+if(!cut){add('line',{x1:L,y1:B,x2:L+S,y2:B,stroke:C['未定'][0],'stroke-width':12,opacity:.28,'stroke-linecap':'round'});add('line',{x1:L+S,y1:B,x2:L+S,y2:Tp+20,stroke:C['現像待ち'][0],'stroke-width':12,opacity:.32,'stroke-linecap':'round'});
+if(k==='現像待ち'||k==='はい')tx(L+S*.14,B-13,'未定',null,INK,500);if(k!=='現像待ち')tx(L+S-12,B-S*.5,'現像待ち','end',INK,500);tx(L+S+4,B+22,'たまりきる境目','end',INK,500)}
+let d='M'+X(r[0][0])+' '+Y(r[0][1]);for(let i=1;i<=t;i++)d+='L'+X(r[i][0]).toFixed(1)+' '+Y(r[i][1]).toFixed(1);add('path',{d,fill:'none',stroke:INK,'stroke-width':4,'stroke-linejoin':'round','stroke-linecap':'round'});
+for(let i=0;i<5;i++){const a=i*72*Math.PI/180,s=18,cx=L+S+Math.sin(a)*s*.6,cy=Tp-Math.cos(a)*s*.6;add('ellipse',{cx,cy,rx:s*.45,ry:s*.58,transform:`rotate(${i*72} ${cx} ${cy})`,fill:k==='はい'?C['はい'][1]:'var(--bg)',stroke:C['はい'][0],'stroke-width':1.3})}add('circle',{cx:L+S,cy:Tp,r:4.4,fill:'#EF9F27'});
+tx(L+S,Tp-27,'そろう場所',null,INK,500);tx(L+S*.3,B+40,'寒さのたまり具合 →');const q=tx(0,0,'暖かさのたまり具合 →');q.setAttribute('transform',`translate(${L-14} ${B-S/2}) rotate(-90)`);
+const px=X(c),py=Y(h);if(k!=='はい')add('circle',{cx:px,cy:py,r:10,fill:C[k2][1],stroke:C[k2][0],'stroke-width':3});
+const lb=k2==='はい'||k2==='いいえ'?k2:'まだ（'+k2+'）',w=lb.length*13.5+14,side=px>W/2,bx=k==='はい'?L+S-26-w:side?Math.max(2,px-18-w):px-4,by=k==='はい'?Tp+10:side?py-13:py-48;add('rect',{x:bx,y:by,width:w,height:26,rx:8,fill:'var(--bg)',stroke:C[k2][0],'stroke-width':1.6});tx(bx+w/2,by+18,lb,null,INK,700,13.5);
+$('dl').textContent=dn(t);let s;const nc=Math.round(c*100)+'％',nh=Math.round(h*100)+'％';
+if(cut)s=dn(t)+'だけでくくると、答えは「'+k2+'」です。'+(k2==='はい'?'':'未定のつぼみも、現像待ちのつぼみも、この先も咲かないつぼみも、同じ答えになります。');
+else if(k==='未定')s=dn(t)+'：未定の「まだ」です。寒さは'+nc+'まで来ました。このあと外に置けば咲き、いま温室へ入れると、ここで止まります。';
+else if(k==='現像待ち')s=dn(t)+'：現像待ちの「まだ」です。寒さはたまりきり、暖かさは'+nh+'まで来ました。ここから先は、どの道も、そろう場所に着きます。';
+else if(k==='はい')s=dn(t)+'：「はい」です。寒さと暖かさがそろい、花が咲いています。';
+else s=dn(t)+'：「いいえ」です。温室に入れたので、寒さが'+nc+'のまま止まりました。';
+$('ds').textContent=s;v.setAttribute('aria-label',s);
+}
+const pick=n=>{g=n;['h0','h1','h2'].forEach((i,j)=>{$(i).setAttribute('aria-pressed',j===n);0});draw()};
+['h0','h1','h2'].forEach((i,n)=>$(i).addEventListener('click',()=>pick(n)));
+$('hn').addEventListener('click',()=>{cut=!cut;$('hn').setAttribute('aria-pressed',cut);draw()});
+$('dy').addEventListener('input',draw);DR.push(draw);pick(0);
+})();
+
+/* 3　行き来ときっかけ */
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',T=200,S2=.1225,INK='var(--ink)',SUB='var(--sub)',LINE='var(--dot)',GRY='#878787',AMB='#BA7517',COR='#D85A30',PUR='#7F77DD';
+const G=(x,m)=>{const a=(x+1)**2+S2,b=(x-1)**2+S2,p=a**-.5,q=b**-.5;return(-(x+1)*p/a-m*(x-1)*q/b)/(p+m*q)};
+const rnd=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+let seed=745,stay=false,coarse=false;
+function sim(){
+const r=rnd(seed),X=[],K=[],M=[];let x=-1;
+for(let t=0;t<T;t++){const m=stay?1:Math.pow(30,t/(T-1)),k=.8*Math.sqrt(-2*Math.log(r()+1e-12))*Math.cos(2*Math.PI*r());x=Math.max(-1.9,Math.min(1.9,x+k));for(let i=0;i<220;i++)x+=Math.max(-.05,Math.min(.05,G(x,m)*.02));X.push(x);K.push(k);M.push(m)}
+const near=X.map(v=>v<=0);let flips=0,last=0;for(let t=1;t<T;t++)if(near[t]!==near[t-1])flips++;for(let t=0;t<T;t++)if(near[t])last=t+1;
+return{X,K,M,near,flips,last,gone:last<T}}
+const el=(n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e};
+let D=sim();
+function draw(){
+const v=$('fl'),W=Math.max(300,(v.clientWidth||368)-28),Hh=372,L=78,R=W-8,X=t=>L+(R-L)*t/T,Y=x=>83+39*Math.max(-1,Math.min(1,x)),add=(...a)=>v.appendChild(el(...a)),tx=(x,y,s,an,f,w)=>add('text',{x,y,'text-anchor':an||'end',fill:f||SUB,'font-size':13,'font-weight':w||400},s);
+v.setAttribute('viewBox','0 0 '+W+' '+Hh);v.replaceChildren();
+tx(L-8,49,'もとの側',null,AMB,500);tx(L-8,126,'新しい側',null,INK,500);
+add('line',{x1:L,y1:44,x2:R,y2:44,stroke:LINE,'stroke-dasharray':'2 4'});add('line',{x1:L,y1:122,x2:R,y2:122,stroke:LINE,'stroke-dasharray':'2 4'});
+tx(R,366,'時間 →','end');
+if(coarse){
+const n=8,P=[...Array(n)].map((_,i)=>Math.round((i+.5)*T/n)),q=P.map(t=>[X(t),D.near[t]?44:122]);
+add('path',{d:'M'+q.map(p=>p.join(' ')).join('L'),fill:'none',stroke:INK,'stroke-width':2,'stroke-dasharray':'3 5'});q.forEach(p=>add('circle',{cx:p[0],cy:p[1],r:7,fill:p[1]<80?AMB:INK}));
+add('rect',{x:L,y:150,width:R-L,height:196,rx:8,fill:'var(--gr)'});tx((L+R)/2,252,'ゆれと底の傾きは、隠れている','middle');
+let c=0;for(let i=1;i<n;i++)if(D.near[P[i]]!==D.near[P[i-1]])c++;
+$('ft').textContent='8回だけ観測しました。見えた行き来は'+c+'回、細かく観測すると'+D.flips+'回です。';v.setAttribute('aria-label',$('ft').textContent);return}
+for(let t=0;t<T;){if(D.near[t]){let u=t;while(u<T&&D.near[u])u++;add('rect',{x:X(t),y:44,width:Math.max(1.5,X(u)-X(t)),height:78,fill:AMB,opacity:.2});t=u}else t++}
+add('path',{d:'M'+D.X.map((x,t)=>X(t).toFixed(1)+' '+Y(x).toFixed(1)+'L'+X(t+1).toFixed(1)+' '+Y(x).toFixed(1)).join('L'),fill:'none',stroke:INK,'stroke-width':2,'stroke-linejoin':'round'});
+const B=204,sc=24,lk=D.gone?D.K[D.last]:9;
+tx(L-8,201,'ゆれ',null,INK,500);tx(L-8,218,'（きっかけ）');add('line',{x1:L,y1:B,x2:R,y2:B,stroke:LINE});
+let big=0;D.K.forEach((k,t)=>{const fin=D.gone&&t===D.last,b=D.gone&&t<D.last&&k>=lk;if(b)big++;const h=Math.min(50,Math.abs(k)*sc),w=Math.max(1,(R-L)/T-.6);add('rect',{x:fin?X(t)-1.5:X(t),y:k>0?B:B-h,width:fin?Math.max(4,w+3):w,height:h,fill:fin?COR:b?AMB:GRY,opacity:fin||b?1:.45})});
+const g=t=>G(-1,D.M[t]),Yg=t=>340-62*g(t)/.42;
+tx(L-8,314,'底の傾き',null,PUR,500);tx(L-8,331,'');
+const e=D.gone?D.last:T-1,seg=(a,b)=>{let d='';for(let t=a;t<=b;t++)d+=(t>a?'L':'M')+X(t).toFixed(1)+' '+Yg(t).toFixed(1);return d};add('path',{d:seg(0,e)+'L'+X(e)+' 340L'+X(0)+' 340Z',fill:PUR,opacity:.28});add('path',{d:seg(0,e),fill:'none',stroke:PUR,'stroke-width':3});if(e<T-1)add('path',{d:seg(e,T-1),fill:'none',stroke:PUR,'stroke-width':2,'stroke-dasharray':'3 5',opacity:.7});add('line',{x1:L,y1:340,x2:R,y2:340,stroke:LINE});
+if(D.gone){const x=X(D.last);add('line',{x1:x,y1:26,x2:x,y2:340,stroke:COR,'stroke-width':1.5,'stroke-dasharray':'5 4'});tx(x,18,'移りきった',x>W-50?'end':'middle',COR,500)}
+$('ft').textContent=D.gone?D.flips+'回行き来して、移りきりました。直前のゆれ（赤）と同じか、もっと大きいゆれ（茶）は、それまでに'+big+'回起きています。':'まったく同じゆれを受けても、行き来がつづきます（'+D.flips+'回）。';
+v.setAttribute('aria-label',$('ft').textContent);
+}
+const pick=(ids,i)=>ids.forEach((d,j)=>{$(d).setAttribute('aria-pressed',i===j);0});
+['a0','a1'].forEach((d,i)=>$(d).addEventListener('click',()=>{stay=i===1;pick(['a0','a1'],i);D=sim();draw()}));
+['b0','b1'].forEach((d,i)=>$(d).addEventListener('click',()=>{coarse=i===1;pick(['b0','b1'],i);draw()}));
+$('re').addEventListener('click',()=>{seed=seed*16807%2147483647;D=sim();draw()});
+DR.push(draw);pick(['a0','a1'],0);pick(['b0','b1'],0);draw();
+})();
+
+/* 4　釣り合いと、弱い磁場 */
+(function(){
+const $=i=>document.getElementById(i),NS='http://www.w3.org/2000/svg',INK='var(--ink)',SUB='var(--sub)',PU='#7F77DD',N=[16,36,64];
+const A=[[0,.069,.138,.205,.27,.333,.392,.448,.5,.548,.593],[0,.152,.295,.425,.537,.63,.705,.764,.809,.843,.869],[0,.262,.485,.651,.762,.832,.874,.899,.914,.924,.93]],m=(i,h)=>Math.sign(h)*A[i][Math.abs(h)];
+let n=2;
+const el=(k,a,t)=>{const e=document.createElementNS(NS,k);for(const q in a)e.setAttribute(q,a[q]);if(t!=null)e.textContent=t;return e};
+function draw(){
+const v=$('zf'),W=Math.max(300,(v.clientWidth||368)-28),H=300,h=+$('zh').value,L=W<480?14:60,R=W-(W<480?96:170),cy=150,hh=112,X=x=>(L+R)/2+(R-L)/2*x/10,Y=y=>cy-hh*y;
+v.setAttribute('viewBox','0 0 '+W+' '+H);v.replaceChildren();
+const add=(...a)=>v.appendChild(el(...a)),tx=(x,y,s,an,f,w,z)=>add('text',{x,y,'text-anchor':an||'middle',fill:f||SUB,'font-size':z||13,'font-weight':w||400},s);
+add('line',{x1:L,y1:cy,x2:R,y2:cy,stroke:'var(--dot)'});add('line',{x1:X(0),y1:Y(1),x2:X(0),y2:Y(-1),stroke:'var(--dot)'});
+tx(X(0),Y(1)-10,'全部が上向き');tx(X(0),Y(-1)+20,'全部が下向き');tx(R,cy+18,'磁場 →','end');
+for(const i of[0,1,2].sort((a,b)=>(a===n)-(b===n))){let d='';for(let x=-10;x<=10;x++)d+=(x>-10?'L':'M')+X(x).toFixed(1)+' '+Y(m(i,x)).toFixed(1);add('path',{d,fill:'none',stroke:i===n?PU:'#878787','stroke-width':i===n?4:1.8,opacity:i===n?1:.6,'stroke-linejoin':'round'})}
+const y=m(n,h);add('line',{x1:X(h),y1:cy,x2:X(h),y2:Y(y),stroke:INK,'stroke-width':1.6,'stroke-dasharray':'3 4'});add('circle',{cx:X(h),cy:Y(y),r:8,fill:'#CFCBF4',stroke:PU,'stroke-width':3});
+const nx=(R+W)/2+4,r=W<480?36:52,a=Math.acos(Math.max(-1,Math.min(1,y)));add('circle',{cx:nx,cy,r:r+8,fill:'none',stroke:'var(--dot)'});const s=Math.sin(a),c=Math.cos(a),x2=nx+s*r,y2=cy-c*r;add('line',{x1:nx-s*r*.8,y1:cy+c*r*.8,x2:x2-s*8,y2:y2+c*8,stroke:INK,'stroke-width':4,'stroke-linecap':'round'});add('path',{d:`M${x2} ${y2}L${x2-s*14-c*7} ${y2+c*14-s*7}L${x2-s*14+c*7} ${y2+c*14+s*7}Z`,fill:INK});tx(nx,cy+r+28,'全体の向き');
+$('zv').textContent=(h>0?'+':h<0?'−':'')+(Math.abs(h)/100).toFixed(2);
+const p=Math.abs(y).toFixed(2),t=h===0?'磁場は0です。上向きと下向きが釣り合い、全体の向きは未定です。':'磁場は'+$('zv').textContent+'、向きの偏りは'+(y<0?'下へ':'上へ')+p+'です。'+(n===2?'64個の集まりでは、わずかな磁場で、向きがはっきり決まります。':'磁石の数をふやすと、同じ磁場でも、偏りが大きくなります。');$('zt').textContent=t;v.setAttribute('aria-label',t);
+}
+const pick=i=>{n=i;['z0','z1','z2'].forEach((d,j)=>{$(d).setAttribute('aria-pressed',i===j);0});draw()};
+['z0','z1','z2'].forEach((d,i)=>$(d).addEventListener('click',()=>pick(i)));$('zh').addEventListener('input',draw);DR.push(draw);pick(2);
+})();
+
+const redraw=()=>DR.forEach(f=>f());let rz=0;
+addEventListener('resize',()=>{cancelAnimationFrame(rz);rz=requestAnimationFrame(redraw)});
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',redraw);
+new MutationObserver(redraw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+document.fonts?.ready.then(redraw);
+}
+</script>
+</body>
+</html>
